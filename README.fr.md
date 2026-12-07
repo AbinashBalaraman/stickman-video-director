@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -196,12 +196,12 @@ Vous hésitez encore sur le style ? Retrouvez ci-dessous une présentation déta
 <td><p>DeepTime offre un accès API à l’usage aux principaux modèles d’IA chinois : générez des clips animés et stickman avec Seedance (dès 0,028 $/s en 480p) ou MiniMax H3, ainsi que DeepSeek, GLM, Kimi et Qwen.</p><p>Offre limitée : crédits doublés (1:1) sur les recharges éligibles — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">obtenez jusqu’à 15 $ de crédits API offerts</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt réunit des modèles de génération d’images, de vidéos et d’audio dans une seule API. Comparez la qualité et le coût dans le Playground, puis intégrez le même flux de requêtes à votre projet, sans changer d’outils entre expérimentation et développement.</p><p>Suivez les tâches asynchrones et payez à l’usage, avec un solde commun aux modèles pris en charge. <a href="https://sjolt.ai/">Découvrez SJolt</a> pour explorer les modèles et essayer le Playground.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>Merci à APIMart de sponsoriser ce projet ! APIMart est une plateforme API à bas prix dédiée à la génération d’images et de vidéos par IA. GPT-Image-2 démarre à 0,0085 $ par image (115+ images par dollar) et Nano Banana 2 démarre à 0,012 $ par image (80+ images par dollar), avec une génération rapide et une stabilité durable.</p><p>Une seule API asynchrone couvre les images et les vidéos : soumettez une tâche, recevez un identifiant et récupérez les résultats par callback. Générez des dizaines de milliers d’images par lots sans expiration et changez de modèle sans modifier le code. Paiement à l’usage, sans abonnement mensuel — inscrivez-vous via ce <a href="https://go.apimart.ai/tw-stickman-video-director">lien d’inscription</a> pour commencer.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart est une plateforme API à bas prix dédiée à la génération d’images et de vidéos par IA : GPT-Image-2 à partir de 0,006 $ par image, soit plus de 160 images par dollar. Une API asynchrone commune couvre les images et les vidéos : soumettez une tâche, recevez un identifiant, puis récupérez les résultats par interrogation périodique ou callback. Générez des dizaines de milliers d’images par lots sans expiration et changez de modèle sans modifier le code. Paiement à l’usage, sans abonnement mensuel : <a href="https://go.apimart.ai/tw-stickman-video-director">inscrivez-vous ici</a> pour commencer.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
+<td><p>SJolt réunit des modèles de génération d’images, de vidéos et d’audio dans une seule API. Comparez la qualité et le coût dans le Playground, puis intégrez le même flux de requêtes à votre projet, sans changer d’outils entre expérimentation et développement.</p><p>Suivez les tâches asynchrones et payez à l’usage, avec un solde commun aux modèles pris en charge. <a href="https://sjolt.ai/">Découvrez SJolt</a> pour explorer les modèles et essayer le Playground.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
@@ -826,10 +826,10 @@ Vous n’avez pas besoin d’écrire du code vous-même ni d’acheter un GPU ha
 - [x] **1,000 Stars** : lancement du mode Model Engine + 5 styles visuels de base
 - [x] **3,000 Stars** : lancement du mode Code Engine, du script à la vidéo finale
 - [x] **6,000 Stars** : plus de 10 nouveaux styles visuels de qualité déjà disponibles
-- [ ] **🔥 10,000 Stars** :
+- [x] **10,000 Stars** :
   - Plus de 1,000 prompts de scripts YouTube communs aux modes A et B
   - [Bibliothèque audio B](skills/directing-stickman-videos/references/b-audio-library.md) : déjà disponible — 774 effets et transitions, 31 musiques et 85 jingles courts, avec licences, prêts à l’emploi
-- [ ] **20,000 Stars** :
+- [ ] **🔥 20,000 Stars** :
   - Channel Autopilot — indiquez votre niche et obtenez en une seule fois une semaine de vidéos prêtes à publier, avec miniatures et titres
   - Lancement de Stickman AI Studio — une application de bureau open source : collez un script, choisissez un style, prévisualisez et ajustez chaque scène sur une timeline visuelle, puis lancez le rendu. Aucun terminal nécessaire
   - D’autres surprises nous attendent — découvrons-les ensemble
