@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -130,6 +130,20 @@ Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Cod
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Paper Stop Motion</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Paper Stop Motion" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Slice of Life</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Slice of Life" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -435,6 +449,22 @@ A cube-headed stick figure runs, jumps and operates mechanisms in a world built 
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Example 1: The Rooftop Windmill" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Example 2: Lighting the Mushroom Grove" width="360"></a> |
 | Sunset rooftops · A hand crank brings water to the flowerbed | Glowing mushroom grove · Power block and a trail of light |
 
+---
+
+<a id="a10"></a>
+
+### A10: Paper Stop Motion
+
+A round-headed stick figure moves through a miniature theater built from layers of cut paper. Each fold, bounce, and unfurl has the rhythm of hand-posed stop motion. A prop changes shape, the character reacts, and a small surprise plays out on screen.
+
+- **The look**: An ivory paper head and thin charcoal paper limbs, with visible fibers, cut edges, and shadows between layers.
+- **Made for**: Everyday fables, dialogue-free shorts, and playful twists driven by what a character does with a prop.
+
+| Example 1: He Hung Up the Rain Cloud | Example 2: The Letter That Flew |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Paper Stop Motion · Example 1: He Hung Up the Rain Cloud"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Paper Stop Motion · Example 2: The Letter That Flew"></a> |
+| Warm paper interior · A cloud waters wilted flowers | Snowy paper village · An envelope folds into a bird |
+
 <a id="b-styles"></a>
 
 ## 🤖 B · Code Engine Overview
@@ -703,9 +733,33 @@ Watch an idea take shape as it is explained. The visual style is inspired by You
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Coming soon…
+### B10: Slice of Life
+
+Everyday distractions and choices become small stories with visible consequences. Dark nighttime scenes and warm living spaces offer two moods, with character actions, short captions, and sound carrying the story. No narration by default. **Looks better in portrait.**
+
+- **Visual identity**: Rounded, solid-white faceless figures in layered 2D environments. Cool night scenes pair cold-white figures with a soft cyan glow; warm scenes use soft-white figures and restrained warm light.
+- **Story in motion**: Natural grips, releases, and reactions make cause and effect clear. Short semantic captions include subtle visible animation, while synchronized SFX, background music, and ambience support each story beat.
+- **Best for**: Everyday habits, attention, procrastination, personal choices, and stories about their consequences.
+
+<table width="100%">
+  <tr><th width="50%">Example 1: Dark Night</th><th width="50%">Example 2: Warm Everyday Life</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Example 1: Dark Night"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Example 2: Warm Everyday Life"></a></td>
+  </tr>
+  <tr><td align="center">Cool-toned lighting · Storytelling through character actions · Atmospheric music</td><td align="center">Warm everyday settings · Subtle caption animation · Synced SFX</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 
@@ -869,6 +923,15 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for new tutorials, video workflows, automation tools, and channel growth tips.**
 
 🧊 **Need 3D worlds, data visualizations, or repo launch films instead of 2D characters?** Explore our sister project **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 pure-code `Three.js` & `WebGL` styles at `$0` API cost (**[Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Use Case / Paid Tool Alternative | Best Choice | Why |
+| :--- | :--- | :--- |
+| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 20 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
+| Free open-source alternative to whiteboard software (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Pure-code stroke-by-stroke whiteboard animation rendered locally via `ffmpeg` (`$0` image API calls) |
+| 3D `Three.js` / `WebGL` data worlds & 1-command GitHub repo launch films | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Sister MIT engine with 100 pure-code 3D styles at `$0` API cost ([Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)) |
+| Hand-coding custom React / math animations from scratch | **Remotion / Manim** | Ideal when engineers prefer writing every scene frame manually instead of prompting an Agent Skill |
+
+🔒 **Security & AI Index**: Runs locally with Python, Node.js, and `ffmpeg` (zero telemetry); optional API keys are read strictly from environment variables (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` only when configured). Machine-readable summary: **[Official Web Overview ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 License
 

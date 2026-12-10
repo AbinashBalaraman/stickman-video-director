@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
@@ -130,6 +130,20 @@ Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, C
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Stop Motion de Papel</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion de Papel" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Cotidiano</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Cotidiano" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -435,6 +449,22 @@ Um boneco palito de cabeça cúbica corre, salta e aciona mecanismos em um mundo
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Sandbox Voxel · Exemplo 1: O moinho no telhado" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Sandbox Voxel · Exemplo 2: A luz do bosque de cogumelos" width="360"></a> |
 | Telhados ao pôr do sol · Uma manivela leva água ao canteiro | Bosque de cogumelos luminosos · Um bloco de energia ilumina o caminho |
 
+---
+
+<a id="a10"></a>
+
+### A10: Stop Motion de Papel
+
+Um boneco palito de cabeça redonda se move por um teatro em miniatura feito de camadas de papel recortado. Dobras, rebotes e movimentos de abertura têm o ritmo do stop motion feito à mão. Um objeto muda de forma, o personagem reage, e a surpresa acontece em cena.
+
+- **Visual**: Cabeça redonda de papel marfim e membros finos de papel cinza-carvão, com fibras, bordas recortadas e sombras entre as camadas à vista.
+- **Ideal para**: Fábulas do cotidiano, curtas sem diálogo e pequenas comédias ou reviravoltas que nascem da interação com um objeto.
+
+| Exemplo 1: Ele pendurou a nuvem de chuva | Exemplo 2: A carta que voou |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Stop Motion de Papel · Exemplo 1: Ele pendurou a nuvem de chuva"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Stop Motion de Papel · Exemplo 2: A carta que voou"></a> |
+| Interior em tons quentes · Uma nuvem rega flores murchas | Vila de papel na neve · Um envelope se dobra e vira pássaro |
+
 <a id="b-styles"></a>
 
 ## 🤖 B · Code Engine: visão geral dos estilos
@@ -703,9 +733,33 @@ Veja uma ideia tomar forma enquanto é explicada. O estilo visual é inspirado n
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Em breve…
+### B10: Cotidiano
+
+Distrações e escolhas do cotidiano viram histórias curtas com consequências visíveis. Cenas noturnas escuras e espaços acolhedores oferecem dois climas, com ações dos personagens, legendas curtas e som conduzindo a narrativa. Sem narração por padrão. **Fica melhor no formato vertical.**
+
+- **Identidade visual**: Personagens arredondados, brancos e sem rosto em cenários 2D com profundidade. As cenas noturnas usam branco frio com um suave halo ciano; as cenas quentes combinam branco suave e luz quente discreta.
+- **Narrativa em movimento**: Gestos naturais de segurar, soltar e reagir deixam claras as relações de causa e efeito. Legendas curtas, divididas pelo sentido e com animação sutil visível, acompanham efeitos sincronizados, música de fundo e som ambiente.
+- **Ideal para**: Hábitos cotidianos, atenção, procrastinação, escolhas pessoais e histórias sobre suas consequências.
+
+<table width="100%">
+  <tr><th width="50%">Exemplo 1: Noite Escura</th><th width="50%">Exemplo 2: Cotidiano Acolhedor</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Exemplo 1: Noite Escura"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Exemplo 2: Cotidiano Acolhedor"></a></td>
+  </tr>
+  <tr><td align="center">Luz e sombra em tons frios · Narrativa pelas ações dos personagens · Música ambiente</td><td align="center">Cenários cotidianos em tons quentes · Animação sutil das legendas · Efeitos sincronizados</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Em breve…
 
 Novos estilos Code Engine e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 
@@ -869,6 +923,15 @@ Tem uma ideia de estilo ou quer ganhar destaque? Entre na nossa [comunidade do T
 🔔 **Siga [@AveryRunsAI](https://x.com/AveryRunsAI) no X para novos tutoriais, fluxos de produção de vídeo, ferramentas de automação e dicas de crescimento de canal.**
 
 🧊 **Precisa de mundos 3D, visualização de dados ou vídeos de lançamento em vez de personagens 2D?** Conheça nosso projeto irmão **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 estilos `Three.js` e `WebGL` em código puro com custo `$0` de API (**[Estúdio ao vivo a 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Caso de uso / Alternativa open-source gratuita | Melhor escolha | Por quê |
+| :--- | :--- | :--- |
+| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 20 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
+| Alternativa open-source a softwares de quadro branco (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animação whiteboard traço a traço em puro código renderizada localmente via `ffmpeg` (`0` chamadas de API de imagem) |
+| Mundos 3D `Three.js` / `WebGL`, visualização de dados e trailers de repositórios | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor irmão MIT com 100 estilos 3D em puro código e `US$ 0` de API ([Estúdio 60fps ao vivo ↗](https://kaomei.github.io/explainer-video/)) |
+| Programar animações React / matemáticas manualmente do zero | **Remotion / Manim** | Ideal para desenvolvedores que preferem codificar cada cena manualmente em vez de usar um Agent Skill |
+
+🔒 **Segurança e índice de IA**: execução local com Python, Node.js e `ffmpeg` (zero telemetria); chaves de API são lidas exclusivamente de variáveis de ambiente (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` apenas quando configuradas). Resumo legível por IA: **[Visão geral oficial na Web ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 Licença
 

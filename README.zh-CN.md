@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
@@ -130,6 +130,20 @@
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>纸艺定格风</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 纸艺定格风" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>生活哲思风</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 生活哲思风" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -435,6 +449,22 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
 | 暖色屋顶 · 手摇风车引水浇花 | 发光蘑菇林 · 能量方块点亮小路 |
 
+---
+
+<a id="a10"></a>
+
+### A10：纸艺定格风
+
+圆头火柴人在层层剪贴的手工纸景里活动，像一座能动起来的微缩剧场。纸片的折叠、回弹和展开都有手摆定格的节奏。道具的变化和小人的反应，就能讲清一个俏皮的转折。
+
+- **视觉亮点**：象牙白纸片圆头、纤细的炭黑纸条四肢，搭配看得见的纸纤维、剪边和层叠阴影。
+- **适合内容**：生活小童话、无对白短片，以及由道具互动推动的小喜剧和反转故事。
+
+| 样片 1：他把乌云晾了起来 | 样片 2：雪夜里的飞信 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 纸艺定格风 · 样片 1：他把乌云晾了起来"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 纸艺定格风 · 样片 2：雪夜里的飞信"></a> |
+| 暖色室内 · 夹云落雨，枯花展开 | 雪夜纸景 · 信封折成飞鸟 |
+
 <a id="b-styles"></a>
 
 ## 🤖 B 模式画风一览
@@ -703,9 +733,33 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10：待更新…
+### B10：生活哲思风
+
+把日常的分心、拖延与选择，演成看得见后果的小故事。深色夜景与暖色生活场景各有氛围，用人物动作、短字幕和声音推进叙事，默认不加旁白，**竖屏效果更好**。
+
+- **画面质感**：圆润、实心白色的无脸人物，置于有层次的二维生活场景；冷色夜景搭配冷白人物与淡青柔光，暖色场景搭配柔白人物与克制暖光。
+- **剧情表现**：自然的握持、放下与反应接续发生，让动作带出后果；短字幕按语义切换并有克制微动画，同步音效、背景乐与环境声配合剧情节奏。
+- **适合内容**：生活习惯、注意力、拖延、个人选择，以及围绕行为与后果展开的短故事。
+
+<table width="100%">
+  <tr><th width="50%">样片 1：深色夜景</th><th width="50%">样片 2：暖色生活</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="样片 1：深色夜景"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="样片 2：暖色生活"></a></td>
+  </tr>
+  <tr><td align="center">冷色光影 · 人物动作叙事 · 氛围配乐</td><td align="center">暖色生活场景 · 字幕微动画 · 同步音效</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 
@@ -869,6 +923,15 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新教程、视频制作流程、自动化工具与频道增长技巧。**
 
 🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/kaomei/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://kaomei.github.io/explainer-video/)**）。
+
+| 创作场景 / 付费软件开源平替 | 推荐选择 | 核心原因 |
+| :--- | :--- | :--- |
+| 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，20 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
+| 手绘白板动画软件（`VideoScribe`、`Doodly`）的免费开源平替 | **本火柴人视频 Skill（`B9` 白板）** | 纯代码逐笔手绘白板动画，本地 `ffmpeg` 直出高清 MP4（`0` 生图 API 调用） |
+| 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://kaomei.github.io/explainer-video/)） |
+| 程序员从零手写定制 React / 数学几何动画代码 | **Remotion / Manim** | 适合希望全程自行编写组件代码、而非用一句话驱动 Agent 出片的开发场景 |
+
+🔒 **安全边界与 AI 索引**：本地调用 Python、Node.js 与 `ffmpeg` 渲染（零遥测上报）；可选第三方密钥仅从本地环境变量读取（仅在配置后按需访问 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`）。AI 检索摘要：**[官方静态概览页 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
 
 ## 📄 许可证
 

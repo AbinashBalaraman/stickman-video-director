@@ -10,7 +10,7 @@
 ![Licence MIT](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>
-Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code, Codex et plus
+Script, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code, Codex et plus
 
 💬 Un message → ✅ Validez le script et l’aperçu → 🎬 Vidéo terminée
 
@@ -130,6 +130,20 @@ Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Animation image par image en papier</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animation image par image en papier" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Tranches de vie</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Tranches de vie" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -435,6 +449,22 @@ Un bonhomme à tête cubique court, saute et actionne des mécanismes dans un mo
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Bac à sable voxel · Exemple 1 : Le moulin sur le toit" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Bac à sable voxel · Exemple 2 : Lumière dans le bois aux champignons" width="360"></a> |
 | Toits au coucher du soleil · Une manivelle amène l’eau jusqu’aux fleurs | Champignons lumineux · Un bloc d’énergie éclaire le chemin |
 
+---
+
+<a id="a10"></a>
+
+### A10 : Animation image par image en papier
+
+Un bonhomme à tête ronde évolue dans un théâtre miniature fait de couches de papier découpé. Plis, rebonds et déploiements suivent le rythme d’une animation posée à la main, image par image. Un accessoire se transforme, le personnage réagit et la surprise se joue à l’écran.
+
+- **À l’écran** Une tête ronde en papier ivoire et des membres fins en papier anthracite. Les fibres, les bords découpés et les ombres entre les couches restent visibles.
+- **Idéal pour** : Fables du quotidien, courts métrages sans dialogue, petites comédies et rebondissements déclenchés par un accessoire.
+
+| Exemple 1 : Il a étendu un nuage de pluie | Exemple 2 : La lettre qui s’est envolée |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 1 : Il a étendu un nuage de pluie"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 2 : La lettre qui s’est envolée"></a> |
+| Intérieur aux tons chauds · Un nuage arrose les fleurs fanées | Village de papier sous la neige · Une enveloppe devient un oiseau |
+
 <a id="b-styles"></a>
 
 ## 🤖 B · Code Engine : aperçu des styles
@@ -703,9 +733,33 @@ Une idée se dessine au fil de l’explication. Le style visuel s’inspire de [
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10 : Bientôt disponible…
+### B10 : Tranches de vie
+
+Les distractions et les choix du quotidien deviennent de courtes histoires aux conséquences visibles. Scènes nocturnes sombres et lieux de vie chaleureux proposent deux ambiances, portées par les gestes, des textes courts et le son. Sans narration par défaut. **Meilleur rendu au format vertical.**
+
+- **Identité visuelle** : Des personnages arrondis, blancs et sans visage dans des décors 2D en plusieurs plans. Les nuits froides associent un blanc froid à un léger halo cyan ; les scènes chaudes, un blanc doux à une lumière chaude discrète.
+- **Récit en mouvement** : Prises, objets déposés et réactions restent naturels et rendent les liens de cause à effet lisibles. Des textes courts, découpés par unités de sens et subtilement animés, accompagnent des bruitages synchronisés, une musique de fond et une ambiance sonore.
+- **Idéal pour** : Les habitudes, l’attention, la procrastination, les choix personnels et leurs conséquences.
+
+<table width="100%">
+  <tr><th width="50%">Exemple 1 : Nuit sombre</th><th width="50%">Exemple 2 : Quotidien chaleureux</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Exemple 1 : Nuit sombre"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Exemple 2 : Quotidien chaleureux"></a></td>
+  </tr>
+  <tr><td align="center">Éclairage aux tons froids · Récit par les gestes · Musique d’ambiance</td><td align="center">Décors chaleureux du quotidien · Sous-titres subtilement animés · Bruitages synchronisés</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11 : Bientôt disponible…
 
 De nouveaux styles Code Engine et de nouvelles animations par code sont en préparation. [Ajoutez une étoile au projet](#road-to-10000-stars--creator-ecosystem) pour suivre les prochaines mises à jour !
 
@@ -869,6 +923,15 @@ Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [comm
 🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour les nouveaux tutoriels, des workflows vidéo, des outils d’automatisation et des conseils pour faire grandir votre chaîne.**
 
 🧊 **Besoin d’univers 3D, de dataviz ou de vidéos de lancement produit plutôt que de personnages 2D ?** Découvrez notre projet frère **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 styles `Three.js` et `WebGL` en pur code à `0 $` de coût d’API (**[Studio live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
+| Cas d’usage / Alternative open-source gratuite | Meilleur choix | Pourquoi |
+| :--- | :--- | :--- |
+| Alternative gratuite aux SaaS vidéo sans visage à `50 $/mois` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Licence MIT gratuite, 20 styles 2D cohérents, validation sur aperçu parlé de 20 s, 890+ SFX et musiques inclus |
+| Alternative open-source aux logiciels whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animation tableau blanc tracée trait par trait en pur code et rendue localement via `ffmpeg` (`0` appel API image) |
+| Mondes 3D `Three.js` / `WebGL`, data-viz et vidéos de lancement GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Moteur frère MIT avec 100 styles 3D pur code à `0 $` d’API ([Studio 60fps en direct ↗](https://kaomei.github.io/explainer-video/)) |
+| Coder manuellement des vidéos React / mathématiques de zéro | **Remotion / Manim** | Idéal si vous préférez programmer chaque scène à la main plutôt que de piloter un Agent Skill |
+
+🔒 **Sécurité et index IA** : exécution locale via Python, Node.js et `ffmpeg` (zéro télémétrie) ; les clés API sont lues uniquement depuis les variables d’environnement (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` selon configuration). Résumé lisible par IA : **[Aperçu Web officiel ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
 
 ## 📄 Licence
 
