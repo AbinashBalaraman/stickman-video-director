@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check eight-language parity against the approved Chinese A/B layout.
+"""Check localized README parity against the approved Chinese A/B layout.
 
 Wording is localized, not required to be a literal translation. These checks
 protect navigation, structure, examples, pinned media and setup boundaries.
@@ -23,6 +23,7 @@ navigation = (
     ("en", "🇺🇸 EN"), ("zh-CN", "🇨🇳 简中"), ("ja", "🇯🇵 日本語"),
     ("ko", "🇰🇷 한국어"), ("fr", "🇫🇷 FR"), ("pt-BR", "🇧🇷 PT-BR"),
     ("tr", "🇹🇷 TR"), ("id", "🇮🇩 ID"), ("es", "🇪🇸 ES"),
+    ("ar-EG", "🇪🇬 العربية"),
 )
 expected_files = {"README.md", *(f"docs/i18n/README.{locale}.md" for locale, _ in navigation if locale != "en")}
 assert {p.name for p in root.glob("README*.md")} == {"README.md"}
@@ -50,50 +51,56 @@ approved_localized_hero = {
         '**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>\n脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等',
         '💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片',
         '**告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**',
-        '[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)',
+        '[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [视频发布包](#thumbnail-publishing-kit) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)',
         '*⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*'),
     'ja': ('**自動化された棒人間アニメーションで、顔出しなしチャンネルを規模化・量産へ。**',
         '**AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>\n台本・音声・字幕・効果音までおまかせ · 実戦検証済みの20画風 · Claude Code・Codex 対応',
         '💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画',
         '**面倒な動画編集・アニメ付けは不要。月額50ドルのSaaS税もゼロ。毎日投稿を、もっと楽に。**',
-        '[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)',
+        '[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [サムネイル](#thumbnail-publishing-kit) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)',
         '*⭐ 次のスタイル追加や新機能を見逃さないよう、ぜひ Star をお願いします！*'),
     'ko': ('**자동화된 스틱맨 애니메이션으로 얼굴 없는 유튜브 채널을 대량 양산하세요.**',
         '**AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>\n대본·내레이션·자막·사운드까지 한 번에 · 검증된 20가지 스타일 · Claude Code, Codex 등 지원',
         '💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상',
         '**복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**',
-        '[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)',
+        '[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [썸네일](#thumbnail-publishing-kit) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)',
         '*⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*'),
     'pt-BR': ('**Escale sua rede de canais dark com animações automatizadas de boneco-palito.**',
         '**Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>\nRoteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, Codex e mais',
         '💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto',
         '**Chega de sofrer no After Effects. Sem taxa de US$ 50/mês em SaaS. Poste todo dia sem esgotamento.**',
-        '[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)',
+        '[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)',
         '*⭐ Deixe uma estrela no projeto para acompanhar os próximos estilos e novidades.*'),
     'fr': ("**Industrialisez votre réseau de chaînes sans visage grâce à l'animation automatisée.**",
         '**Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>\nScript, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code, Codex et plus',
         '💬 Un message → ✅ Validez le script et l’aperçu → 🎬 Vidéo terminée',
         '**Oubliez les galères sur After Effects. Fini la taxe SaaS à 50 $/mois. Publiez quotidiennement sans épuisement.**',
-        '[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)',
+        '[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniatures](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)',
         '*⭐ Ajoutez une étoile au projet pour ne manquer aucun nouveau style ni mise à jour.*'),
     'tr': ('**Yüzsüz kanal ağınızı otomatik çöp adam animasyonlarıyla ölçeklendirin.**',
         '**Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>\nSenaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, Codex ve dahası',
         '💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video',
         "**Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**",
-        '[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)',
+        '[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Küçük resim](#thumbnail-publishing-kit) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)',
         '*⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*'),
     'id': ('**Skalakan jaringan channel tanpa wajah Anda dengan animasi stickman otomatis.**',
         '**Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>\nNaskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Codex & lainnya',
         '💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi',
         '**Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**',
-        '[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)',
+        '[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)',
         '*⭐ Berikan Star pada repositori ini untuk mendapatkan rilis gaya dan fitur terbaru.*'),
     'es': ('**Escala tu canal sin rostro con animaciones automatizadas de stickman.**',
         '**Manda un mensaje a tu agente de IA y recibe un video de stickman terminado.**<br>\nGuion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Code, Codex y más',
         '💬 Un mensaje → ✅ Aprueba el guion y la vista previa → 🎬 Video terminado',
         '**Sin After Effects. Sin impuesto SaaS de $50/mes. Publica a diario sin agotarte.**',
-        '[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)',
+        '[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)',
         '*⭐ Dale una estrella al proyecto para no perderte los próximos estilos y novedades.*'),
+    'ar-EG': ('**وسّع قناتك التي لا يظهر فيها وجهك بفيديوهات الرجل العصوي (stickman) المؤتمتة.**',
+        '**أرسل رسالة واحدة إلى وكيل الذكاء الاصطناعي (AI agent)، واستلم فيديو رجل عصوي جاهزًا.**<br>\nسيناريو وتعليق صوتي وترجمة نصية وصوت · 20 نمطًا مجرّبًا فعليًا · لـ Claude Code وCodex وغيرهما',
+        '💬 رسالة واحدة → ✅ وافق على السيناريو والمعاينة → 🎬 فيديو جاهز',
+        '**بلا After Effects. بلا اشتراك SaaS بـ 50 دولارًا شهريًا. انشر كل يوم دون إنهاك.**',
+        '[البدء السريع](#quick-start) · [دليل X](https://x.com/AveryRunsAI/status/2124444676937621723) · [الصور المصغرة](#thumbnail-publishing-kit) · [الأسئلة الشائعة](#faq) · [خريطة الطريق](#road-to-10000-stars--creator-ecosystem) · [المجتمع](#community)',
+        '*⭐ ضع نجمة (Star) على المشروع لتكون أول من يعرف بالأنماط الجديدة والميزات القادمة.*'),
 }
 
 def images(text):
@@ -126,7 +133,7 @@ def verify_next_style_teasers(text, name, gallery_styles, label):
         assert not re.search(r"\b\d[\d,.\s]*\s*Stars?\b", visible_teaser, re.I), (name, series, "next-style teaser has no numeric Star unlock promise")
 
 expected_images = images(cn)
-assert len(expected_images) == 71 and len(set(expected_images)) == 52
+assert len(expected_images) == 72 and len(set(expected_images)) == 53
 pinned = "https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@"
 b6_previews = [
     pinned + "7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/" + filename
@@ -195,7 +202,7 @@ for name in selected:
     assert "🎬" not in subtitle, (name, "concise localized subtitle")
     if is_english:
         assert tuple(hero_blocks[5:8]) == english_intro, (name, "approved English introduction")
-        assert hero_blocks[8] == '[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)', (name, "approved English navigation labels")
+        assert hero_blocks[8] == '[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)', (name, "approved English navigation labels")
     else:
         locale = Path(name).name[7:-3]
         assert tuple(hero_blocks[index] for index in (3, 5, 6, 7, 8, 9)) == approved_localized_hero[locale], (name, "exact approved localized hero copy")
@@ -210,11 +217,13 @@ for name in selected:
     assert expected_nav in text, (name, "navigation order and active language")
     assert text.count("[**") == 1, (name, "one active language")
     assert "FR（待同步）" not in text
-    assert images(text) == expected_images, (name, "pinned images and order")
+    button = "https://doorlessai.github.io/stickman-video-director/thumbnails/browse-" + ("zh" if active == "zh-CN" else active) + ".svg"
+    assert images(text) == [button if u == "https://doorlessai.github.io/stickman-video-director/thumbnails/browse-zh.svg" else u for u in expected_images], (name, "pinned images and order")
     localized_anchors = expected_anchors.copy()
     assert anchors(text) == localized_anchors, (name, "shared anchors and section order")
     h2_headings = re.findall(r"^## (.+)$", text, re.M)
-    heading_icons = ("🎬", "🧭", "🎨", "🤖", "🖼️", "❓", "⭐", "🔮", "💬", "📄")
+    kit_icon = "🎯" if active == "zh-CN" else "🖼️"
+    heading_icons = ("🎬", "🧭", "🎨", "🤖", kit_icon, "❓", "⭐", "🔮", "💬", "📄")
     assert len(h2_headings) == len(heading_icons), (name, "ten peer sections including the publishing kit")
     assert all(heading.startswith(icon + " ") for heading, icon in zip(h2_headings, heading_icons)), (name, "one consistent semantic icon per H2")
     assert '<a id="road-to-10000-stars--creator-ecosystem"></a>' in text, (name, "preserve the published roadmap deep link")
@@ -267,6 +276,7 @@ for name in selected:
         "tr": "Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram topluluğumuza](https://telegram.me/stickmanskill) katılın:",
         "id": "Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram kami](https://telegram.me/stickmanskill):",
         "es": "¿Tienes una idea de estilo o quieres aparecer destacado? Únete a nuestra [comunidad de Telegram](https://telegram.me/stickmanskill):",
+        "ar-EG": "هل لديك فكرة لنمط جديد أو تريد أن نعرض عملك؟ انضم إلى [مجتمعنا على Telegram](https://telegram.me/stickmanskill):",
     }
     assert invitations[active] in community, (name, "preserved style/showcase lead and localized group invitation")
     assert "README" in community and "YouTube" in community, (name, "creator showcase destinations")
@@ -303,7 +313,7 @@ for name in selected:
         for number in range(1, sum(style.startswith(series.lower()) for style in card_ids) + (2 if series == "B" else 1))
     ]
     assert style_ids == expected_style_ids, (name, "published style catalog and B teaser")
-    teaser_labels = {"en": "Coming soon…", "zh-CN": "待更新…", "ja": "近日公開…", "ko": "곧 공개…", "fr": "Bientôt disponible…", "pt-BR": "Em breve…", "tr": "Yakında…", "id": "Segera hadir…", "es": "Próximamente…"}
+    teaser_labels = {"en": "Coming soon…", "zh-CN": "待更新…", "ja": "近日公開…", "ko": "곧 공개…", "fr": "Bientôt disponible…", "pt-BR": "Em breve…", "tr": "Yakında…", "id": "Segera hadir…", "es": "Próximamente…", "ar-EG": "قريبًا…"}
     verify_next_style_teasers(text, name, gallery_styles, teaser_labels[active])
     a7 = section(text, "a7", '<a id="a8"></a>')
     assert len(re.findall(r"^- \*\*", a7, re.M)) == 2, (name, "A7 highlights and use cases")
@@ -409,8 +419,8 @@ for name in selected:
     assert len(re.findall(r"^- \*\*", b5, re.M)) == 3, name
     assert all(token in b5 for token in ("The Pharaoh 3", "Claire", "Crazy Mei")), name
     assert b5.count('<th width="50%"') == 2 and b5.count('width="360"') == 2, name
-    host_terms = {"en": "Animated presenter", "zh-CN": "动画主讲", "ja": "アニメの語り手", "ko": "애니메이션 진행자", "fr": "Présentateur animé", "pt-BR": "Apresentador animado", "tr": "Animasyonlu sunucu", "id": "Pembawa acara animasi", "es": "Presentador animado"}
-    rights_terms = {"en": "Using a well-known character requires permission", "zh-CN": "使用知名角色需获得授权", "ja": "有名なキャラクターを使う場合は許諾が必要", "ko": "유명 캐릭터를 사용하려면 허가가 필요", "fr": "l’utilisation de personnages connus nécessite une autorisation", "pt-BR": "o uso de personagens conhecidos exige autorização", "tr": "tanınmış karakterleri kullanmak için izin gerekir", "id": "penggunaan karakter terkenal memerlukan izin", "es": "El uso de personajes conocidos requiere autorización"}
+    host_terms = {"en": "Animated presenter", "zh-CN": "动画主讲", "ja": "アニメの語り手", "ko": "애니메이션 진행자", "fr": "Présentateur animé", "pt-BR": "Apresentador animado", "tr": "Animasyonlu sunucu", "id": "Pembawa acara animasi", "es": "Presentador animado", "ar-EG": "مقدّم متحرك"}
+    rights_terms = {"en": "Using a well-known character requires permission", "zh-CN": "使用知名角色需获得授权", "ja": "有名なキャラクターを使う場合は許諾が必要", "ko": "유명 캐릭터를 사용하려면 허가가 필요", "fr": "l’utilisation de personnages connus nécessite une autorisation", "pt-BR": "o uso de personagens conhecidos exige autorização", "tr": "tanınmış karakterleri kullanmak için izin gerekir", "id": "penggunaan karakter terkenal memerlukan izin", "es": "El uso de personajes conocidos requiere autorización", "ar-EG": "استخدام شخصية معروفة يتطلب إذنًا"}
     assert host_terms[active] in b5, (name, "localized animated host caption")
     introduction = b5.split('<table', 1)[0]
     assert rights_terms[active] in introduction, (name, "inline localized rights reminder")
@@ -435,6 +445,7 @@ for name in selected:
         "tr": ["Örnek 1: Eyfel Kulesi’ni satan adam", "Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari"],
         "id": ["Contoh 1: Pria yang menjual Menara Eiffel", "Contoh 2: Hong Kong 1990-an · Roti dan arkade"],
         "es": ["Ejemplo 1: El hombre que vendió la Torre Eiffel", "Ejemplo 2: Hong Kong de los 90 · Bollos y arcades"],
+        "ar-EG": ["مثال 1: الرجل الذي باع برج إيفل", "مثال 2: هونغ كونغ التسعينيات · كعك وصالات ألعاب"],
     }
     assert re.findall(r'<th\b[^>]*>(.*?)</th>', b6) == sample_titles[active], (name, "localized B6 sample titles")
     assert re.findall(r'<img\b[^>]*\balt="([^"]+)"', b6) == sample_titles[active], (name, "localized B6 sample alt text")
@@ -449,6 +460,7 @@ for name in selected:
         "tr": "dikey formatta daha iyi sonuç verir",
         "id": "hasilnya lebih baik dalam format vertikal",
         "es": "con mejor resultado en vertical",
+        "ar-EG": "مع نتائج أفضل في الوضع العمودي",
     }
     assert portrait_terms[active] in b6, (name, "localized portrait preference")
     assert images(hero)[gallery_styles.index("b6")] == b6_previews[0], (name, "B6 homepage preview uses immutable CDN")
@@ -514,6 +526,7 @@ for name in selected:
         "tr": "**Görsel üretim modelini kendiniz seçebilirsiniz.**",
         "id": "**Anda bebas memilih model pembuat gambar.**",
         "es": "**Puedes elegir tu propio modelo de generación de imágenes.**",
+        "ar-EG": "**يمكنك اختيار نموذج توليد الصور بنفسك.**",
     }
     assert image_model_choice[active] in faq_answers[2], (name, "localized image model choice")
     for style_id, next_marker, voice in (("b1", '<a id="b2"></a>', "Bodi"), ("b2", '<a id="b3"></a>', "Fola"), ("b3", '<!-- b3:section:end -->', "Bodi")):
@@ -529,6 +542,7 @@ for name in selected:
         "tr": ("hikâyeyi ve çekimleri", "konuya", "hedef süreye", "seçilen stile"),
         "id": ("cerita dan pengambilan gambar", "topik", "durasi target", "gaya pilihan"),
         "es": ("historia y los planos", "tema", "duración deseada", "estilo elegido"),
+        "ar-EG": ("القصة واللقطات", "الموضوع", "المدة المستهدفة", "النمط المختار"),
     }
     assert all(token in faq_answers[3] for token in story_plan_copy[active]), (name, "story and shot structure scales with topic, length and style")
     assert not re.search(r"6(?:[- ]scene| 幕|シーン|개 장면| scènes| cenas| sahne| adegan)", faq_answers[3]), (name, "no fixed six-scene FAQ promise")
@@ -544,7 +558,7 @@ for name in selected:
     modes = section(text, "creation-modes", '<a id="quick-start"></a>')
     assert text.count('<!-- project-sponsor:start -->') == text.count('<!-- project-sponsor:end -->') == 1, name
     partner_block = text.split('<!-- project-sponsor:start -->', 1)[1].split('<!-- project-sponsor:end -->', 1)[0]
-    headings = {"en": "API Partners", "zh-CN": "API 合作伙伴", "ja": "API パートナー", "ko": "API 파트너", "fr": "Partenaires API", "pt-BR": "Parceiros de API", "tr": "API İş Ortakları", "id": "Mitra API", "es": "Socios de API"}
+    headings = {"en": "API Partners", "zh-CN": "API 合作伙伴", "ja": "API パートナー", "ko": "API 파트너", "fr": "Partenaires API", "pt-BR": "Parceiros de API", "tr": "API İş Ortakları", "id": "Mitra API", "es": "Socios de API", "ar-EG": "شركاء API"}
     assert f'#### {headings[active]}' in partner_block, (name, "localized partner heading")
     assert re.search(r'^#### [^\n]+ · \[[^\]]+ ↗\]\(https://telegram\.me/CrazyKaomei\)$', partner_block, re.M), (name, "project support links to personal Telegram")
     assert partner_block.count('<tr>') == 4 and len(re.findall(r'<td\b', partner_block)) == 8, name
@@ -599,7 +613,7 @@ for name in selected:
     assert all("•" not in row[1][2] for row in cells[1:]), (name, "concise comparison cells")
     assert '](#' not in comparison, (name, "no redundant navigation row inside comparison")
     shortcut_line = next(line for line in text.splitlines() if '](#quick-start)' in line and '](#faq)' in line)
-    assert re.findall(r'\]\(([^)]+)\)', shortcut_line) == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', '#faq', '#road-to-10000-stars--creator-ecosystem', '#community'], (name, "single styles shortcut and community after roadmap")
+    assert re.findall(r'\]\(([^)]+)\)', shortcut_line) == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', '#thumbnail-publishing-kit', '#faq', '#road-to-10000-stars--creator-ecosystem', '#community'], (name, "single styles shortcut and community after roadmap")
     assert text.index('<a id="style-gallery"></a>') < text.index('<a id="a-styles"></a>') < text.index('<a id="b-styles"></a>'), (name, "gallery lands at A before B")
     assert text.index('<a id="community"></a>') < text.index('## 💬 '), (name, "community shortcut lands at footer heading")
     setup = modes_before_partners.split("</table>", 1)[1]
@@ -655,5 +669,4 @@ for name in selected:
     assert "api.star-history.com/svg" in text
     print(f"{name}: navigation, A/B structure, 7 FAQs, media, links and examples passed.")
 
-print("Eight languages share the approved A/B layout; French follows Korean.")
-
+print(f"{len(navigation)} languages share the approved A/B layout; French follows Korean.")

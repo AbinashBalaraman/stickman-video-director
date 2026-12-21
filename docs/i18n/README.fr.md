@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md) · [🇪🇬 العربية](README.ar-EG.md)
 
 # 🎬 Stickman Video Director
 
@@ -16,7 +16,7 @@ Script, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code
 
 **Oubliez les galères sur After Effects. Fini la taxe SaaS à 50 $/mois. Publiez quotidiennement sans épuisement.**
 
-[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)
+[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniatures](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)
 
 *⭐ Ajoutez une étoile au projet pour ne manquer aucun nouveau style ni mise à jour.*
 
@@ -286,13 +286,17 @@ après mon approbation, réalise automatiquement la préparation des éléments,
 
 ### Step 3 : Générer une miniature et les textes de publication en une seule demande
 
-Une fois satisfait de la vidéo finale, passez au [kit de miniature et de publication](#thumbnail-publishing-kit) en envoyant simplement cette phrase à l’IA :
+Une fois la vidéo validée, vous pouvez préparer votre [kit YouTube](#thumbnail-publishing-kit). Envoyez ce message à votre assistant.
 
 ```text
 Génère une miniature et les textes de publication pour la vidéo précédente, en conservant le style validé.
 ```
 
 L’IA génère une miniature assortie au style, un titre, une description et un commentaire épinglé, sans changer de mode ni reconfigurer les outils.
+
+> **B8 × T05 × B7**
+>
+> Garde ma vidéo B8 intacte. Pour la miniature uniquement, utilise la composition T05 et le pixel art de B7.
 
 <a id="style-gallery"></a>
 
@@ -766,39 +770,26 @@ De nouveaux styles Code Engine et de nouvelles animations par code sont en prép
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Kit miniature et publication à fort taux de clic
+## 🖼️ Kit YouTube · Miniatures, titres et descriptions
 
-**Même une excellente vidéo doit d’abord donner envie de cliquer.** Une fois l’animation terminée, préparez dans le même workflow une miniature cohérente, des titres à fort potentiel de clic et des accroches qui suscitent la participation.
+Choisissez parmi **20 modèles de miniatures**. L’IA propose cinq titres, rédige la description de la vidéo et suggère une question à épingler en commentaire pour lancer la discussion.
 
-Un pack de finition intégré pour **Model Engine et Code Engine** : il génère des accroches visuelles adaptées au personnage et au style validés de votre vidéo, ainsi que les métadonnées YouTube prêtes à publier.
-
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — personnage bâton expressif dessiné à la main et caméra barrée" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — personnage préhistorique face à un obstacle de pierre démesuré" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — samouraï en cel shading, rue d’Edo et lettres à empattements inspirées des estampes" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Une question simple et un symbole clair.</td>
-    <td align="center">Une intrigue posée par un obstacle démesuré.</td>
-    <td align="center">Costume d’époque, décor et lettrage de titre.</td>
-  </tr>
-</table>
+La miniature associe la composition (T) de votre choix au style de votre vidéo. Vous pouvez aussi lui donner un autre style graphique (A/B) sans modifier la vidéo.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — minuscule silhouette noire face à son double gigantesque, avec une touche de rouge discrète" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — personnage au bonnet rouge submergé de cartes de tâches, opposé à une seule tâche claire" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — défilement nocturne sur téléphone, lumière bleue et lettrage manuscrit doux" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Un conflit raconté par un contraste d’échelle extrême.</td>
-    <td align="center">Occupé ou efficace : la différence saute aux yeux.</td>
-    <td align="center">Une scène familière, une lumière peinte et des lettres manuscrites.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-*Tous les concepts de miniatures s’appuient sur des principes éprouvés de présentation sur YouTube : contradictions visuelles fortes, silhouettes nettes et typographie lisible sur mobile.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-fr.svg" width="274" alt="Voir les 20 modèles"></a></p>
 
 ### Ce que contient le kit :
 

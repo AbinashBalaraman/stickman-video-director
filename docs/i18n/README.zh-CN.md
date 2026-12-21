@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](../../README.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md) · [🇪🇬 العربية](README.ar-EG.md)
 
 # 🎬 Stickman Video Director
 
@@ -16,7 +16,7 @@
 
 **告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**
 
-[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
+[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [视频发布包](#thumbnail-publishing-kit) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
 
 *⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*
 
@@ -286,13 +286,17 @@ https://github.com/doorlessai/stickman-video-director
 
 ### Step 3：一键生成封面与发布文案
 
-确认成片满意后，可继续制作[封面与发布工具包](#thumbnail-publishing-kit)，把这句话发给 AI 即可：
+确认成片满意后，可继续制作[视频发布包](#thumbnail-publishing-kit)，把这句话发给 AI 即可：
 
 ```text
 为刚才的视频生成封面与发布文案，沿用已确认的画风。
 ```
 
 AI 将为你一键生成匹配画风的封面图、视频标题、简介和置顶评论文案，无需切换模式或重新配置。
+
+> **B8 × T05 × B7**
+>
+> 保留我的 B8 视频，只做一张封面。用 T05 的构图，画成 B7 像素风。
 
 <a id="style-gallery"></a>
 
@@ -766,41 +770,28 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ 高点击率封面与发布工具包
+## 🎯 YouTube 视频发布包
 
-**视频做得再好，也要先让人愿意点开。** 动画完成后，在同一工作流中统筹与画风匹配的封面、高点击率标题和观众互动钩子。
+**20 款爆款封面模板**，搭配吸睛标题、视频简介和互动文案，一次搞定视频发布前的准备工作。
 
-适用于**模型引擎与代码引擎**的一体化收尾工具包：围绕视频已确认的角色与画风设计视觉钩子，并配齐可直接发布的 YouTube 元数据。
-
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情生动的手绘火柴人与打叉的相机" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 史前角色面对巨大的石块障碍" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 赛璐璐风武士、江户街景与木版画风衬线字" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">一个简单问题，一个清晰符号。</td>
-    <td align="center">用巨大的障碍建立故事悬念。</td>
-    <td align="center">时代服饰、场景与标题字体相呼应。</td>
-  </tr>
-</table>
+点击喜欢的封面，换成自己的角色和故事。默认沿用视频画风，也可以自由搭配画风（A/B）和构图（T）。
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 小小的黑色火柴人面对巨大的自己，辅以克制的红色点缀" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 红帽角色被工作流卡片淹没，与只专注一件事形成对照" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜刷手机、蓝色屏幕光与柔和手写字" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">用悬殊的体型讲清一个冲突。</td>
-    <td align="center">忙碌还是有效，一眼看懂。</td>
-    <td align="center">有共鸣的场景，绘画光影与手写字。</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-*所有封面构思都围绕经过验证的 YouTube 包装心理学设计：鲜明的视觉反差、清晰的轮廓，以及手机端易读的字体。*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-zh.svg" width="234" alt="浏览全部 20 款模板"></a></p>
 
-### 工具包包含：
+### 视频发布包里有什么？
 
 - **封面图片**: 1 张匹配已确认角色、画风、配色与核心冲突的 16:9 横版封面。有可用生图工具且所需费用获准后，直接生成图片。
 - **5 个高点击率标题方案**: 兼顾搜索意图、好奇心缺口与广泛的观众吸引力，内置 30 套 [YouTube 标题公式参考库](../../skills/directing-stickman-videos/references/youtube-title-formats.md)。
@@ -808,12 +799,12 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **置顶评论互动钩子**: 1 个与视频相关、邀请观众真实交流的问题。
 - **发布前检查清单**: 核对手机端安全区、对比度、内容准确性和素材权利审核状态，不保证通过 Content-ID 或获得平台变现资格。
 
-### 如何触发：
+### 如何生成视频发布包？
 
-你确认成片满意后，AI 助手会询问是否需要这个可选收尾包。同意即可继续，也可以跳过，不影响视频交付，无需复制提示词。你也可以直接说：
+确认成片后，AI 助手会询问你是否需要视频发布包。直接同意即可生成，跳过也不影响视频交付。你也可以这样说：
 
 ```text
-为这个视频生成封面与发布工具包：
+请为刚才的成片生成视频发布包，包含以下内容：
 - 1 张匹配已确认画风的 16:9 横版封面图
 - 5 个 YouTube 标题方案
 - 简介、相关标签，以及有依据时提供的已核实时间戳
