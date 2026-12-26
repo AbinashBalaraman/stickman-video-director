@@ -14,13 +14,23 @@ a6 = reference.read_text()
 assert "(references/amber-noir.md)" in entry
 assert "when selected, before planning" in entry
 assert "bypass the A1–A5 direction reference while following the shared A workflow" in entry
+
+# Check both ranges against the published style table as new styles are added.
+picker = (skill / "references/style-selection.md").read_text()
+a_styles = re.findall(r"^\| (A\d+) \|", picker, re.M)
+assert "A10" in a_styles, "The style table must include A10"
+assert a_styles == [f"A{i}" for i in range(1, len(a_styles) + 1)], a_styles
+last_style = a_styles[-1]
 boundaries = (skill / "references/mode-execution-boundaries.md").read_text()
 assert "applies only to A1–A5" in boundaries
-assert "A6–A9 retain their dedicated style references" in boundaries
-assert "The unified A workflow applies to A1–A9" in boundaries
+for expected in (
+    f"A6–{last_style} retain their dedicated style references",
+    f"The unified A workflow applies to A1–{last_style}.",
+):
+    assert expected in boundaries, f"Missing in mode-execution-boundaries.md: {expected}"
 assert "the selected B-style reference" in boundaries
+
 assert "(amber-noir.md)" in guide
-picker = (skill / "references/style-selection.md").read_text()
 welcome = picker.split("## Engine introductions", 1)[1].split("## A · Model Engine", 1)[0]
 assert "Renoise" not in welcome and "Veo 3.1 Fast" not in welcome
 

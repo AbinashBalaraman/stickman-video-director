@@ -2,6 +2,10 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
+## 2026-12-26 — A6 多语言字幕
+
+- A6 现在按 UTF-8 读取配置文件（兼容带 BOM 的文件），并以 UTF-8 导出 SRT。修复了部分 Windows 系统上重音字符引发的对齐误报和导出失败。感谢 @HENGXINMAO 在 [#215](https://github.com/doorlessai/stickman-video-director/pull/215) 中提供 Windows 复现步骤。
+
 ## 2026-12-24 — Gemini 旁白
 
 - 配音脚本会原样保存完整的 WAV 文件，收到原始 PCM 时仍会补上 WAV 文件头。脚本会在发出请求前检查输出文件名是否以 `.wav` 结尾。感谢 @ZERLB 在 [#211](https://github.com/doorlessai/stickman-video-director/pull/211) 中反馈问题并对比两个模型的返回结果。
