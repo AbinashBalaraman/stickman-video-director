@@ -915,7 +915,7 @@ document.getElementById("install").classList.add("b")
 </dialog>
 <footer>
     <p>
-      <strong>Stickman Video Director</strong> (<a href="ar/index.html" lang="ar">العربية</a> · <a href="https://github.com/doorlessai/stickman-video-director">GitHub</a> · <a id="guides" href="guides/index.html">Guides</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">Sitemap</a> · <a href="https://telegram.me/stickmanskill">Telegram Community 1,500+</a>) · Sister 3D Project: <a href="https://github.com/doorlessai/explainer-video">Explainer Video</a> (<a href="https://doorlessai.github.io/explainer-video/">100 Live 3D Styles</a>). MIT Licensed.
+      <strong>Stickman Video Director</strong> (<a href="ar/index.html" lang="ar">العربية</a> · <a href="https://github.com/doorlessai/stickman-video-director">GitHub</a> · <a id="resources" href="resources/">Resources</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">Sitemap</a> · <a href="https://telegram.me/stickmanskill">Telegram Community 1,500+</a>) · Sister 3D Project: <a href="https://github.com/doorlessai/explainer-video">Explainer Video</a> (<a href="https://doorlessai.github.io/explainer-video/">100 Live 3D Styles</a>). MIT Licensed.
     </p>
   </footer>
 <script>
@@ -935,8 +935,8 @@ function updateNav(tag){
  const t=words[tag],prefix=document.body.matches('.covers,.guide-page')?'../':''
  const targets=['','thumbnails/','guides/'].map(path=>prefix+path+'index.html#'+tag)
  document.querySelectorAll('.nav-link').forEach((a,i)=>{a.href=targets[i];a.querySelector('span').textContent=t[i]})
- const guideLink=document.querySelector('footer #guides')
- if(guideLink){guideLink.href=targets[2];guideLink.textContent=t[2]}
+ const guideLink=document.querySelector('footer #resources')
+ if(guideLink){guideLink.href=prefix+(tag==='zh'?'zh/':'')+'resources/';guideLink.textContent=tag==='zh'?'资源库':'Resources'}
  document.getElementById('language').title=document.getElementById('language').getAttribute('aria-label')
  document.querySelector('.brand').href=targets[0]
 }

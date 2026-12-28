@@ -1,0 +1,1546 @@
+<!doctype html>
+<html lang="zh-CN" class="svd"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>制作第一条火柴人动画 | Stickman Video Director</title>
+<meta name="description" content="从安装和选择画风开始，预览第一个镜头，再导出完整视频。">
+<link rel="canonical" href="https://doorlessai.github.io/stickman-video-director/zh/guides/">
+<link rel="icon" href="../../gallery/icon.svg"><style>
+*{box-sizing:border-box}
+:root{--ink:#183733;--sub:#516863;--bg:#f8f7f2;--accent:#b73e20;--line:#d6dcd5}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;max-width:1520px;padding:0 4vw}
+button,select,input,textarea,a{font:inherit;color:inherit}
+button,a,select{cursor:pointer}
+button{padding:0;border:none;background:none}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #027694;outline-offset:3px}
+nav,header,.meta,.filters,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav{padding:19px 0;border-bottom:1px solid var(--line);letter-spacing:1.5px;font-size:12px;font-weight:800}
+nav i{background:var(--accent);border-radius:6px;padding:5px 8px;color:white;font-style:normal;margin-right:8px}
+nav button,small,p,footer,.meta span{color:var(--sub)}
+h1,h2,p{margin:0}
+header{padding:32px 0 28px;flex-wrap:wrap;gap:20px}
+h1{font-size:clamp(25px,3.2vw,52px);line-height:1.18;letter-spacing:-.035em;margin-bottom:10px;font-weight:850}
+h1 em{color:var(--accent);font-style:normal}
+header p{font-size:15px}
+nav button{font-size:14px}
+.primary{background:var(--ink);color:#fff;font-size:15px;padding:11px 19px;border-radius:8px;font-weight:650}
+.primary:hover{background:#2f574f}
+.filters{justify-content:flex-start;gap:8px;flex-wrap:wrap;padding-bottom:20px}
+.filters button{font-size:14px;padding:6px 15px;border:1px solid var(--line);border-radius:24px}
+.filters [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 20px}
+.card{text-align:left;display:block;transition:transform .16s}
+.card:hover{transform:translateY(-3px)}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;object-fit:contain;background:#e6e6df}
+.card img{box-shadow:0 1px 4px #17292515;outline:1px solid #0000000c}
+.meta{padding:10px 1px 0;gap:5px;line-height:1.3}
+.meta b{font-size:16px;font-weight:700}
+.meta span{font-size:12px;white-space:nowrap}
+code{color:var(--accent);font:bold .88em ui-monospace,monospace;letter-spacing:.03em;margin-right:7px}
+footer{margin:28px 0 12px;border-top:1px solid var(--line);padding:20px 0;font-size:13px;flex-wrap:wrap}
+dialog{color:var(--ink);background:var(--bg);padding:24px;border:0;border-radius:18px;width:min(1080px,95%);max-height:94dvh;overflow:auto}
+dialog::backdrop{background:#09251fd9}
+h2{font-size:clamp(21px,2vw,30px)}
+.row{margin-bottom:18px}
+.close{border:1px solid var(--line);border-radius:100%;width:35px;height:35px;flex-shrink:0;font-size:24px;line-height:1}
+.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:24px}
+.pair>div{min-width:0}
+#desc{margin:12px 0 0;font-size:16px}
+#caption{margin:8px 0;display:block}
+.fields{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+label{display:block;font-size:14px;font-weight:600;min-width:0}
+input,select,textarea{background:white;border:1px solid #b8c5bf;padding:9px;width:100%;border-radius:7px;margin-top:5px;font-size:14px;font-weight:400;min-width:0}
+textarea{resize:vertical;height:130px;line-height:1.55}
+#sentence{display:block;margin-top:15px}
+.primary{width:100%;margin-top:12px}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.meta b{font-size:15px}}
+@media(max-width:820px){.pair{grid-template-columns:1fr}.pair{gap:16px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.meta span{font-size:11px}.meta{flex-wrap:wrap}.meta b{font-size:14px}dialog{padding:16px}nav{letter-spacing:.6px;font-size:11px}.filters button{font-size:13px;padding:5px 10px}header{padding:23px 0}input,select,textarea{font-size:16px}}
+@media(max-width:540px){.meta span{width:100%}.pair .fields{gap:8px}header p{font-size:14px}.row{margin-bottom:12px}dialog{max-width:96vw}}
+#chooseArt{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+#chooseArt button{font-weight:650;font-size:14px;flex:1 1 auto;border-radius:8px;padding:8px 10px;color:var(--ink);background:white;border:1px solid #98aca5}
+#chooseArt button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+#headlineRow{margin:12px 0 0;display:block}
+#styling{display:flex;align-items:center;gap:12px;margin-top:12px;padding:10px;background:#e9ede8;border-radius:10px;font-size:14px}
+#styling img{width:126px;max-width:36%;flex:none;border-radius:5px}
+#styling img[hidden]{display:none}
+#styling small{display:block}
+#tabs{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 4px}
+#tabs button{font-weight:600;font-size:14px;padding:4px 0;color:var(--sub);border-bottom:2px solid transparent}
+#tabs [aria-pressed=true]{color:var(--accent);border-bottom-color:currentColor}
+#brief{height:116px;margin:0}
+#note{margin-left:8px}
+#help{display:block;margin-top:6px}
+@media(max-width:820px){#art{max-height:28vh}#styling img{max-width:28%}.pair{gap:10px}#caption{margin:4px 0}}
+
+#grid .card{align-self:start;min-width:0}
+#grid .meta{flex-wrap:wrap;gap:5px 9px}
+#grid .meta span{white-space:normal}
+#grid .meta b{font-size:15px}
+@media(max-width:520px){nav{letter-spacing:.4px}#grid .meta b{font-size:14px}#grid .meta span{font-size:12px}}
+.nav-actions{display:flex;align-items:center;gap:4px;margin-left:auto;max-width:100%}
+.nav-actions a{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center}
+.nav-actions a:hover,.nav-actions a:focus-visible{background:#1837330d}
+.nav-actions a svg{width:24px;height:24px}
+#repository{color:#202928}
+#community{color:#209ed8}
+.locale{position:relative;width:206px;max-width:100%;letter-spacing:normal;font-size:14px}
+.nav-actions .locale{margin-left:8px;min-width:0}
+.row .locale{max-width:calc(100% - 46px);flex:none}
+.locale-trigger{position:relative;display:flex;align-items:center;gap:10px;border:1px solid #bfccc4;border-radius:20px;width:100%;min-height:40px;line-height:1.3;font-weight:600;color:var(--ink);padding:7px 14px;white-space:nowrap}
+.locale-trigger svg{width:17px;height:17px;flex:none;color:var(--sub)}
+.locale-trigger:after{content:"";width:6px;height:6px;border:solid var(--sub);border-width:0 1.6px 1.6px 0;margin:0 2px 0 auto;transform:translateY(-2px) rotate(45deg)}
+.locale-trigger:hover{background:#18373306;border-color:#96ada1}
+.locale-trigger[aria-expanded=true]{border-radius:16px 16px 0 0;background:#fff;border-color:#bfccc4;border-bottom-color:#e5ebe6;z-index:2;outline-offset:-3px}
+.locale-trigger[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+.locale-list{position:absolute;right:0;top:100%;width:100%;z-index:3;background:#fff;padding:5px;border:1px solid #bfccc4;border-top:0;border-radius:0 0 16px 16px;box-shadow:0 12px 24px -9px #102f292e,0 4px 7px -4px #102f2914;overflow-y:auto;overscroll-behavior:contain}
+.locale-list[hidden]{display:none}
+.locale-list button{display:flex;align-items:center;justify-content:space-between;text-align:left;line-height:1.35;min-height:38px;border-radius:9px;color:var(--ink);font-weight:500;padding:7px 10px;width:100%;font-size:14px;outline-offset:-2px}
+.locale-list button:hover,.locale-list button:focus-visible{background:#f5f6f2}
+.locale-list [aria-checked=true]{background:#e6f1ea;color:#184b3f;font-weight:650}
+.locale-list [aria-checked=true]:after{content:"";width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translate(-3px,-1px) rotate(45deg);flex:none}
+@media(max-width:670px){
+ nav{flex-wrap:wrap;row-gap:14px}
+ .nav-actions{width:100%;justify-content:flex-end}
+ .nav-actions .locale{margin-left:auto}
+ .locale-list button{min-height:42px}
+}
+@media(max-width:360px){
+ .nav-actions{gap:2px}
+ .locale-trigger{padding-inline:10px;gap:7px}
+ .locale-list button{padding-inline:8px}
+}
+.row h2{flex:1;overflow-wrap:anywhere}
+.card,.meta b,.meta span,#desc,.fields label,header div,#tabs button{overflow-wrap:anywhere;min-width:0}
+#grid .meta span{line-height:1.4}
+#tabs button{max-width:100%;text-align:start}
+#art,#swatch{height:auto}
+#note{display:block;margin:5px 0 0}
+html:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:600px){
+ nav,.row{flex-wrap:wrap}
+ nav{padding:14px 0}
+ nav div{font-size:10px;letter-spacing:.8px}
+ nav i{margin-right:4px}
+ .row h2{order:3;flex-basis:100%}
+ #tabs{gap:5px 12px}
+ .fields label{align-content:end;display:grid;grid-template-rows:auto auto}
+ .fields input,.fields select{max-width:100%}
+ #detail{overflow-wrap:anywhere}
+ #grid .meta b{hyphens:auto}
+}
+@media(max-width:370px){.pair .fields{grid-template-columns:minmax(0,1fr)}}
+header{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 33%;gap:1.6%;padding:0;align-items:center;isolation:isolate}
+header p{font-size:clamp(14px,1.21vw,18px);line-height:1.6;text-wrap:pretty;max-width:65ch}
+header h1{font-size:clamp(28px,3.68vw,54px);line-height:1.14;font-weight:850;letter-spacing:-.045em;text-wrap:balance;margin-bottom:14px}
+:lang(zh) h1,:lang(ko) h1,:lang(ja) h1{letter-spacing:-.03em;word-break:keep-all}
+:lang(pt-BR) h1,:lang(es) h1,:lang(fr) h1{font-size:clamp(28px,3.26vw,48px)}
+header h1 em{display:inline-block;position:relative;letter-spacing:-.045em}
+header h1 em:after{content:"";display:block;position:absolute;left:-6%;width:117%;height:.23em;bottom:-.06em;transform:rotate(-3deg);pointer-events:none;z-index:-1;clip-path:polygon(0 30%,7% 16%,28% 11%,19% 0,76% 8%,100% 32%,96% 43%,99% 56%,87% 63%,91% 76%,50% 64%,4% 96%,12% 74%,1% 76%)}
+.locale{z-index:5}
+@media(max-width:900px){
+ header{grid-template-columns:minmax(0,1fr) 31%}
+ header h1{font-size:clamp(24px,3.8vw,34px)}
+ header h1{margin-bottom:10px}
+}
+@media(max-width:670px){
+ header{grid-template-columns:minmax(0,1fr) 30%;gap:8px 6px}
+ header .copy{display:contents}
+ header h1{grid-column:1;grid-row:1;margin:0;line-height:1.15;text-wrap:balance}
+ header p{grid-column:1 / -1;grid-row:2;line-height:1.55;font-size:14px}
+ header h1,:lang(pt-BR) h1,:lang(es) h1,:lang(fr) h1{font-size:clamp(19px,5.6vw,28px)}
+ :lang(zh) h1,:lang(ko) h1,:lang(ja) h1{font-size:clamp(21px,6.6vw,31px)}
+ :lang(zh) h1{max-width:7.7em;text-wrap:wrap}
+ :lang(ja) h1{word-break:normal;line-break:strict}
+}
+header{min-height:clamp(126px,11.3vw,164px);margin:11px 0 5px}
+header .copy{padding:19px 0}
+header h1 em{color:#c03c1c}
+header h1 em:after{background:#ffc543}
+.sketch{pointer-events:none;position:relative;align-self:center;max-width:366px;width:92%;margin-right:3%;justify-self:end}
+.sketch svg{display:block;width:100%;height:auto}
+.sketch:before{position:absolute;inset:4% -3%;content:"";z-index:-1;background:radial-gradient(circle,#dacfb4 1px,transparent 1.5px) 0 0/12px 12px;mask-image:radial-gradient(ellipse,#000 5%,transparent 72%)}
+@media(max-width:670px){
+ header{min-height:0;margin:20px 0 19px}
+ .sketch{overflow:hidden;width:100%;margin:0}
+ .sketch svg{width:129%;margin-left:-18%}
+}
+
+@media(min-width:671px){:lang(ja) h1{font-size:clamp(21px,3.25vw,48px)}}
+/* Header controls for the template gallery */
+nav{padding:15px 0;gap:8px;flex-wrap:nowrap;letter-spacing:normal;border-color:#18373328}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex:none}
+.brand svg{width:44px;height:44px;display:block;flex:none;overflow:visible}
+.wordmark{font-size:clamp(18px,1.63vw,23px);line-height:1.1;letter-spacing:-.045em;font-weight:650}
+.wordmark strong{font-weight:900}
+.nav-actions{width:auto;gap:8px;align-items:center;flex:none}
+.nav-actions a,#language{background:#fffef9;border:1px solid #18373330;box-shadow:0 1px 1px #18373308}
+.nav-actions a{width:41px;height:41px;display:flex;align-items:center;justify-content:center}
+.nav-actions a svg{width:21px;height:21px}
+#community svg{width:22px;height:22px}
+.nav-actions .locale{width:202px;margin-left:5px}
+#language{border-radius:21px;font-size:14px;font-weight:600;padding:8px 14px;min-height:41px;gap:9px}
+#language svg{color:#345a51;width:18px;height:18px;stroke-width:1.75}
+#language:after{width:6px;height:6px}
+#language .short-label{display:none}
+.nav-actions a:hover,.nav-actions a:focus-visible,#language:hover{border-color:#79978f;background:#fff}
+#community:is(:hover,:focus-visible){border-color:#6db9d8;background:#ecf8ff}
+#repository:is(:hover,:focus-visible){border-color:#91a69e;background:#edf4ed}
+#language[aria-expanded=true]{border-radius:18px 18px 0 0;background:white;border-color:#bfccc4;border-bottom-color:#e5ebe6;box-shadow:none}
+#languageList{border-radius:0 0 18px 18px}
+@media(prefers-reduced-motion:no-preference){
+ .nav-actions a{transition:transform .16s ease,background .16s ease,border-color .16s ease}
+ .nav-actions a:hover{transform:translateY(-2px)}
+}
+@media(max-width:760px){
+ nav{padding:12px 0}
+ .nav-actions{gap:5px}
+ .nav-actions .locale{margin-left:1px}
+ .brand svg{width:39px;height:39px}
+ .brand{gap:7px}
+}
+@media(max-width:630px){
+ nav{padding:11px 0}
+ .nav-actions .locale{width:86px}
+ #language{gap:6px;padding:8px 10px;justify-content:space-between}
+ #language:after{margin:0 1px 0 0}
+ #language span{display:none}
+ #language .short-label{font-size:13px;letter-spacing:0;display:block;font-weight:700}
+ #languageList{width:204px;border-radius:16px 0 16px 16px;border-top:1px solid #bfccc4}
+ #language[aria-expanded=true]:before{content:"";position:absolute;bottom:-2px;left:0;right:0;height:1px;background:#fff}
+}
+@media(max-width:486px){
+ .brand{gap:6px}
+ .brand svg{width:36px;height:36px}
+ .wordmark{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+ .wordmark strong{font-size:17px;letter-spacing:-.045em}
+ .wordmark span{font-size:10px;line-height:1.15;letter-spacing:.025em;font-weight:700}
+}
+@media(max-width:364px){
+ nav{gap:3px;padding:9px 0}
+ .brand{gap:4px}
+ .brand svg{width:30px;height:32px}
+ .wordmark strong{font-size:16px}
+ .wordmark span{letter-spacing:0}
+ .nav-actions{gap:3px}
+ .nav-actions a{width:37px;height:39px}
+ .nav-actions .locale{width:80px}
+ #language{padding-inline:8px;gap:4px;min-height:39px}
+}
+@media(max-width:310px){.wordmark{display:none}}
+html:lang(zh) #language .short-label:before{content:"中文"}
+html:lang(en) #language .short-label:before{content:"EN"}
+html:lang(ja) #language .short-label:before{content:"JA"}
+html:lang(ko) #language .short-label:before{content:"KO"}
+html:lang(pt) #language .short-label:before{content:"PT"}
+html:lang(fr) #language .short-label:before{content:"FR"}
+html:lang(tr) #language .short-label:before{content:"TR"}
+html:lang(id) #language .short-label:before{content:"ID"}
+html:lang(es) #language .short-label:before{content:"ES"}
+html:lang(ar) h1,html:lang(ar) h1 em{letter-spacing:normal;line-height:1.4}
+html:lang(ar) .meta,html:lang(ar) .meta span{line-height:1.65}
+html:lang(ar) #brief{line-height:1.75}
+html:lang(ar) code{direction:ltr;unicode-bidi:isolate;margin:0 0 0 7px}
+html:lang(ar) .card{text-align:start}
+html:lang(ar) input:placeholder-shown{text-align:right}
+@media(max-width:510px){html:lang(ar) .pair .fields{grid-template-columns:minmax(0,1fr)}}
+html:lang(ar) #language .short-label:before{content:"عربي"}
+html:lang(ar) .nav-actions{margin-left:0;margin-right:auto}
+html:lang(ar) .nav-actions .locale{margin-left:0;margin-right:4px}
+html:lang(ar) .locale-trigger:after{margin:0 auto 0 2px}
+html:lang(ar) .locale-list{left:0;right:auto}
+html:lang(ar) .locale-list button{text-align:start}
+html:lang(ar) .sketch{transform:scaleX(-1);margin-right:0}
+@media(max-width:630px){
+ html:lang(ar) #languageList{border-radius:0 16px 16px 16px}
+ html:lang(ar) #language:after{margin:0 0 0 1px}
+ html:lang(ar) .nav-actions .locale{margin-right:0}
+}
+body{max-width:1560px;padding-inline:clamp(22px,3.6vw,62px)}
+nav{padding:0;min-height:76px;display:flex;align-items:center;gap:clamp(16px,4vw,72px);position:relative;z-index:4}
+.brand,.nav-link{text-decoration:none}
+nav .brand{color:var(--ink)}
+.nav-main,.nav-tools,.nav-link{display:flex;align-items:center}
+.nav-main{align-self:stretch;gap:clamp(14px,2.15vw,38px)}
+.nav-link{align-self:stretch;position:relative;gap:7px;justify-content:center;color:#526964;font-weight:600;white-space:nowrap;font-size:15px;letter-spacing:-.015em}
+.nav-link svg{width:20px;height:20px}
+.nav-link:hover,.nav-link[aria-current]{color:var(--ink)}
+.nav-link[aria-current]{font-weight:750}
+.nav-link[aria-current]::after{content:"";position:absolute;inset:auto 0 -1px;height:4px;border-radius:5px 5px 0 0;background:#ed5629}
+.nav-actions{--nav-button-size:40px;margin:0!important;gap:6px}
+.nav-tools{gap:14px;margin-inline-start:auto}
+.nav-actions .locale{width:auto!important}
+#language{width:auto;max-width:188px}
+#languageList{width:202px;border-radius:15px 0 15px 15px}
+html[dir=rtl] #languageList{border-radius:0 15px 15px}
+.install{align-self:center;color:white;background:var(--ink);padding:0 17px;height:41px;border-radius:22px;font-size:14px}
+.install:hover{background:#2b554e;color:white}
+.install svg{width:17px;height:17px}
+header{margin-block:15px 12px}
+header h1{font-weight:800}
+.sketch{margin-inline-end:1%}
+.filters{gap:9px;padding-bottom:21px}
+.filters button{font-weight:520;min-height:36px}
+.filters button:not([aria-pressed=true]):hover{background:#e9ede5}
+#grid{gap:27px 21px;align-items:start}
+#grid .meta{justify-content:flex-start;align-items:baseline;padding:11px 1px 0;flex-wrap:wrap;gap:4px 9px}
+#grid .meta span{white-space:normal}
+#grid .meta b{letter-spacing:-.015em}
+#grid .meta code{font-size:14px;color:#bd401f}
+#grid .tile{display:block;position:relative;overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px #122b2312,0 2px 4px #1027200b}
+.tile img{border-radius:0;transition:transform .28s ease;object-fit:cover}
+.tile time{position:absolute;bottom:9px;right:9px;color:white;background:#101815c9;font:600 12px/1.2 system-ui;padding:4px 7px;border-radius:6px;display:flex;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.tile time:before{content:"";border-left:6px solid white;border-block:4px solid transparent}
+.tile:after{content:"";position:absolute;inset:0;opacity:0;background:radial-gradient(circle,#10231fc9 25px,transparent 26px) center no-repeat;transition:opacity .18s}
+.tile:before{content:"";position:absolute;top:50%;left:50%;transform:translate(-36%,-50%);opacity:0;z-index:1;border-left:16px solid #fff;border-block:10px solid transparent}
+@media(hover:hover){.card:hover .tile img{transform:scale(1.03)}.card:hover .tile:after,.card:hover .tile:before{opacity:1}}
+#grid .card{min-width:0;width:100%}
+#grid .card:focus-visible{outline-offset:6px}
+#movie,#installBox{width:min(830px,94%);padding:21px;max-height:92dvh}
+#installBox{width:min(620px,94%)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.modal-head h2{font-size:21px;line-height:1.25}
+.dismiss{border:1px solid var(--line);border-radius:50%;width:34px;flex:none;font:24px/32px system-ui}
+.dismiss:hover{background:white}
+#clip{aspect-ratio:16/9;display:block;width:100%;border-radius:12px;background:#101715;max-height:51dvh}
+#movie textarea,#cmd{background:white;resize:vertical;width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;margin:14px 0;font:15px/1.48 system-ui;display:block;color:var(--ink);min-height:72px}
+#cmd{font:14px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.copybar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.copybar a{font-size:14px;text-underline-offset:3px}
+.archive{margin-top:50px}
+.archive>details{border-top:1px solid var(--line);padding:17px 0}
+.archive>details>summary{font-size:17px;font-weight:640;cursor:pointer}
+.archive section{max-width:990px;margin:26px auto}
+.archive h2{font-size:22px}
+.archive p,.archive details{margin-block:12px}
+.archive video{width:100%;max-height:52vh;background:#101715;border-radius:10px}
+.archive table{display:block;overflow:auto;border-collapse:collapse}
+.archive td,.archive th{border:1px solid var(--line);padding:10px;text-align:left}
+.archive pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.archive .grid,.archive .video-grid,.archive .style-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.archive .card{pointer-events:auto;transform:none}
+footer{line-height:2}
+@media(max-width:1160px){
+ nav{gap:21px}.nav-main{gap:17px}.nav-tools{gap:8px}
+ .nav-link{font-size:14px;gap:5px}.nav-link svg{width:17px}
+ .nav-actions{--nav-button-size:36px}
+ #language{min-height:36px;padding:7px 11px}.install{height:36px;padding:0 13px}
+ #language span{display:none}#language .short-label{display:block}
+ #grid{gap:22px 15px}
+}
+@media(max-width:1010px){
+ nav{flex-wrap:wrap;gap:0;padding-top:11px}
+ .nav-main{width:100%;order:3;height:48px;gap:26px}
+ .nav-link{font-size:15px}
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:740px){
+ body{padding-inline:17px}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .filters{gap:6px;padding-bottom:15px}
+ .filters button{font-size:13px;padding:5px 11px;min-height:33px}
+ .tile time{font-size:10px;bottom:5px;right:6px;padding:3px 5px}
+ #grid .meta{padding-top:7px}
+ #grid .meta code{font-size:12px;margin-inline-end:5px}
+ #grid .meta b{font-size:14px}
+ header{margin:13px 0 17px}
+ .archive .grid,.archive .video-grid,.archive .style-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ nav{display:grid;grid-template-columns:auto minmax(0,1fr) max-content;gap:8px}
+ .nav-tools{display:contents}
+ .nav-actions{grid-area:1/2/2/4;justify-self:end;gap:4px}
+ .nav-main{grid-area:2/1/3/3;gap:clamp(10px,3vw,22px);width:auto;min-width:0;align-items:stretch;height:43px;padding-inline-end:10px}
+ .nav-link{font-size:13px;gap:4px}
+ .nav-link svg{width:16px;height:16px}
+ .install{grid-area:2/3/3/4;justify-self:end;height:30px;padding:0 11px;margin-bottom:3px;z-index:2}
+ #language{gap:4px;padding-inline:7px}
+ .nav-actions{--nav-button-size:34px}
+ .brand svg{width:34px;height:34px}
+ .nav-actions a svg,#community svg{width:18px;height:18px}
+ #grid .tile{border-radius:8px}
+ #movie,#installBox{padding:14px}
+ .modal-head h2{font-size:17px}
+ .nav-main{justify-content:start}
+}
+@media(max-width:530px){
+ .nav-main .nav-link svg,.install svg{display:none}
+ .nav-main{gap:0;justify-content:space-between;padding-inline-end:10px}
+ .nav-link{font-size:clamp(11px,3.25vw,14px)}
+ #language svg{display:none}
+ .wordmark{display:flex;flex-direction:column}
+ .wordmark strong{font-size:17px}.wordmark span{font-size:10px}
+}
+@media(max-width:380px){body{padding-inline:12px}.nav-main{padding-inline-end:4px}.install{padding:0 8px}}
+@media(prefers-reduced-motion:reduce){.tile img,#grid .card{transition:none!important;transform:none!important}}
+
+@media(max-width:670px){
+ html:lang(zh) header h1{max-width:none;font-size:clamp(17px,5.9vw,31px);word-break:normal;text-wrap:balance}
+ html:lang(zh) header h1 em{margin-inline-end:.04em}
+}
+@media(max-width:380px){html:lang(ja) .install{padding-inline:5px;font-size:10px}}
+nav .nav-tools .nav-actions .locale{margin-inline:0}
+nav .nav-actions a,nav #language{width:var(--nav-button-size);height:var(--nav-button-size);display:flex;justify-content:center;align-items:center;padding:0;border-radius:50%}
+@media(hover:none){nav .nav-actions a:hover{transform:none}}
+nav #language{gap:0;min-height:0;outline-offset:2px}
+nav #language span,nav #language .short-label,nav #language::after,nav #language::before{display:none}
+nav #language svg{width:22px;height:22px;display:block;color:var(--ink)}
+nav #language[aria-expanded=true]{background:#e2ebe6;border-color:#9cb4aa}
+html nav #languageList,html[dir=rtl] nav #languageList{top:calc(100% + 7px);border:1px solid var(--line);border-radius:15px;width:165px;padding:6px}
+#languageList button{min-height:35px;padding:6px 9px;font-size:14px}
+.showcase{display:grid;grid-template-columns:1fr 47%;gap:4.5%;margin:clamp(22px,2.8vw,42px) 0 clamp(26px,3vw,46px);align-items:center}
+.pitch{min-width:0}
+html .showcase h1{font-size:clamp(32px,3.65vw,56px);margin:0 0 .38em;max-width:none;letter-spacing:-.047em;font-weight:820;line-height:1.13;text-wrap:balance;word-break:normal}
+html:lang(zh) .showcase h1{font-size:clamp(33px,4vw,62px);letter-spacing:-.045em;line-height:1.19}
+html:lang(ja) .showcase h1{font-size:clamp(26px,3.55vw,51px)}
+html:lang(ar) .showcase h1{letter-spacing:0;line-height:1.26}
+.showcase #intro{font-size:clamp(15px,1.2vw,18px);line-height:1.62;max-width:30em;color:var(--sub);text-wrap:pretty}
+.hero-actions,.hero-actions a,#playReel span{display:flex;align-items:center}
+.hero-actions{gap:19px;margin-top:clamp(17px,1.7vw,27px);flex-wrap:wrap}
+#setup{background:var(--ink);color:white;text-decoration:none;padding:12px 21px;border-radius:25px;gap:10px;font-size:15px;font-weight:670}
+#setup:hover{background:#2a544a}
+#license{font-size:14px;color:#526964}
+.screen{position:relative;overflow:hidden;border-radius:18px;background:#efeee5;box-shadow:0 0 0 1px #112e271a,0 8px 26px -12px #152b2840;aspect-ratio:16/9}
+#reel{display:block;width:100%;height:100%;object-fit:contain;background:#131b1a}
+#playReel{position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(0deg,#0005,transparent 40%);border-radius:0;text-align:start}
+#playReel span{position:absolute;inset-inline-start:4.5%;bottom:7%;gap:10px;color:var(--ink);background:#fffef5f5;box-shadow:0 3px 12px #0002;padding:11px 18px;border-radius:30px;font-size:14px}
+#playReel:hover span{background:#fff}
+#playReel svg{color:#d84a1c}
+#playReel time{border-inline-start:1px solid #18373336;padding-inline-start:10px;font-size:13px;line-height:1.2}
+#credit:not([hidden]){display:inline-block;font-size:14px;margin:0 0 13px;color:#416b5c;text-underline-offset:3px}
+body:not(.covers) #topics{display:flex;gap:9px}
+#topics button[aria-pressed=true] small{color:#d6e8df}
+#topics small{font-size:.88em;margin-inline-start:8px;opacity:1;font-variant-numeric:tabular-nums}
+#grid .meta span[dir=ltr]{font-size:13px;color:var(--sub)}
+@media(max-width:1010px){
+ .showcase{grid-template-columns:1fr 48%;gap:3%}
+ .hero-actions{gap:14px}#setup{padding:10px 15px;font-size:14px}
+}
+@media(max-width:780px){
+ .showcase{display:flex;flex-direction:column;align-items:stretch;gap:20px;margin:25px 0 23px}
+ html .showcase h1,html:lang(zh) .showcase h1,html:lang(ja) .showcase h1{font-size:clamp(26px,7.7vw,42px)}
+ .showcase #intro{font-size:15px;max-width:35em}
+ .hero-actions{margin-top:14px}
+ #playReel span{padding:9px 14px;font-size:13px;gap:7px}
+ .screen{border-radius:13px}
+}
+@media(max-width:620px){
+ nav .nav-main{grid-column:1/-1;padding:0;justify-content:flex-start;gap:clamp(18px,7vw,38px);height:40px}
+ nav .nav-link{font-size:14px}
+ nav #language svg{width:20px;height:20px}
+ body:not(.covers) #topics{gap:6px}
+ body:not(.covers) #topics button{padding:5px 10px}
+ #topics small{margin-inline-start:5px}
+ #license{font-size:13px}
+ html:lang(zh) .showcase h1 br{display:none}
+ html:lang(zh) .showcase h1{font-size:clamp(21px,6.65vw,38px)}
+}
+@media(max-width:530px){
+ body:not(.covers) #topics small{display:none}
+ html:lang(zh) #topics button{padding:5px 8px;font-size:clamp(12px,3.45vw,14px)}
+ html:lang(zh) #topics{justify-content:space-between}
+ nav .nav-main{justify-content:space-between;gap:5px}
+}
+:root{--bg:#faf9f3;--ink:#153631;--sub:#526963;--accent:#d74a22;--line:#15363124}
+body{padding-inline:clamp(30px,5vw,78px)}
+nav{min-height:80px;gap:clamp(30px,5.3vw,76px)}
+nav .nav-main{gap:clamp(22px,2.4vw,38px)}
+.nav-link[aria-current]::after{height:3px;inset-inline:0}
+.nav-actions{gap:10px}
+nav .nav-actions a,nav #language{background:#fffef9;border-color:#17373424;box-shadow:0 2px 3px #37270105}
+nav .nav-actions a:hover,nav #language:hover{background:white;border-color:#18373360}
+.showcase{margin:0;position:relative;padding:clamp(40px,4vw,64px) 0 clamp(40px,3.7vw,61px);grid-template-columns:minmax(0,1fr) 48%;gap:3%}
+.showcase::before{position:absolute;content:"";inset:0 0 0 24%;background:radial-gradient(#93774d35 .9px,transparent 1.2px) 0 0/15px 15px;mask-image:radial-gradient(ellipse at center,black 8%,transparent 70%);pointer-events:none}
+.pitch{position:relative}
+html .showcase h1{font-size:clamp(32px,4.15vw,65px);line-height:1.07;letter-spacing:-.047em;font-weight:800;margin-bottom:.42em}
+html:lang(en) .showcase h1{font-size:clamp(36px,4.65vw,72px)}
+html:lang(zh) .showcase h1{font-size:clamp(36px,4.7vw,73px);line-height:1.18;letter-spacing:-.026em;font-weight:850}
+html:lang(ja) .showcase h1{font-size:clamp(27px,3.55vw,54px)}
+html:lang(ar) .showcase h1{letter-spacing:0;line-height:1.28}
+.showcase h1 em{color:#e95126;letter-spacing:-.055em}
+.showcase .first{position:relative;white-space:nowrap}
+.showcase .first::after{content:"";position:absolute;inset-inline-start:calc(100% + .24em);bottom:.015em;width:2.12em;height:1.09em;background:url('../../gallery/runner.svg') no-repeat center/contain}
+html:lang(zh) .first::after{inset-inline-start:calc(100% - .26em);bottom:.08em}
+html:lang(ar) .first::after{transform:scaleX(-1)}
+.showcase #intro{max-width:29em;line-height:1.62;font-weight:400}
+html:lang(zh) .showcase #intro{max-width:26em;text-wrap:balance}
+.hero-actions{gap:24px;margin-top:clamp(19px,2vw,32px)}
+#setup{padding:13px 25px;box-shadow:inset 0 1px #fff1,0 3px 7px #142d2514;transition:transform .2s}
+#setup:hover{transform:translateY(-2px)}
+.mit{display:flex;align-items:center;gap:7px;font-weight:560;color:#587167}
+/* Align the reel to the last two columns of the four-up gallery. */
+.showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-block:clamp(40px,3.65vw,60px)}
+.cel{position:relative;min-width:0}
+.screen{border-radius:20px;box-shadow:0 14px 28px -18px #26383555,0 2px 5px #29321b10}
+#playReel{background:linear-gradient(0deg,#051713b8,transparent 43%)}
+#playReel span,#playReel:hover span{inset-inline-start:4.4%;bottom:7.6%;background:transparent;box-shadow:none;padding:0;color:white;gap:16px;font-size:16px}
+#playReel b{text-shadow:0 1px 5px #0f231f80;letter-spacing:.02em}
+#playReel svg{width:48px;height:48px;border-radius:50%;background:#fffef7;color:var(--ink);padding:15px 14px 15px 16px;box-shadow:0 0 0 4px #ffffff36,0 3px 14px #11221f33;transition:transform .2s,box-shadow .2s}
+#playReel:hover svg,#playReel:focus-visible svg{transform:scale(1.06);box-shadow:0 0 0 6px #ffffff45;color:var(--accent)}
+#playReel:focus-visible{outline:3px solid #ffda77;outline-offset:-5px}
+#playReel time{position:absolute;bottom:calc(7.6% + 24px);transform:translateY(50%);inset-inline-end:4.4%;color:white;border:0;padding:0;font:600 15px/1.2 ui-monospace,monospace;text-shadow:0 1px 5px #0f231f88}
+.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:0 0 23px;padding-block:0 15px;border-bottom:1px solid var(--line)}
+body:not(.covers) #topics{padding:0;gap:clamp(20px,2.65vw,44px)}
+#topics button{display:flex;align-items:center;gap:7px;font-size:16px;font-weight:580;padding:5px 0;border:0;position:relative;background:transparent;border-radius:0;color:#586e68}
+#topics button[aria-pressed=true]{color:var(--ink);font-weight:730}
+#topics button::after{content:"";position:absolute;inset-inline:0;height:3px;bottom:-16px;border-radius:2px;background:currentColor;transform:scaleX(0);transition:transform .2s}
+#topics button[aria-pressed=true]::after{transform:scaleX(1)}
+#topics button[aria-pressed=true] small{color:#c44117;background:#ffeadb}
+#topics button svg{width:19px;height:19px;flex:none}
+#topics button[aria-pressed=true] svg{color:var(--accent)}
+#topics button:not([aria-pressed=true]):hover{color:#b23a18}
+#topics small{margin:0;font:600 12px/1.4 ui-monospace,monospace;color:#596e66;background:#e9ede6;border-radius:6px;padding:1px 6px}
+.density{flex:none;display:flex;gap:3px;padding:3px;border-radius:12px;background:#eeeee6}
+.density button{color:#72837e;border-radius:9px;width:35px;height:33px;display:grid;place-items:center}
+.density button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #1019161c}
+.density button:hover{color:var(--ink)}
+#grid{gap:30px 22px}
+#grid.large{grid-template-columns:repeat(3,minmax(0,1fr))}
+#grid .tile{border-radius:15px;box-shadow:0 0 0 1px #102b2314,0 3px 7px #3933230a}
+#grid .meta{padding-top:12px}
+#grid .meta b{font-size:16px;font-weight:660;letter-spacing:-.01em}
+#grid .meta code{font:670 12px/1.5 ui-monospace,monospace;display:inline-block;vertical-align:2px;background:#fbe9dc;color:#b53812;padding:1px 6px;border-radius:5px;margin:0;margin-inline-end:9px}
+#grid .meta code[data-group="B"]{background:#dfede5;color:#215b4c}
+.tile time{background:#101815bf;bottom:10px;right:10px;border-radius:7px;padding:4px 7px;font-weight:550}
+@media(max-width:1160px){
+ nav{gap:18px}nav .nav-main{gap:15px}.nav-actions{gap:6px}
+ #grid{gap:24px 17px}
+ .showcase{gap:17px}.screen{border-radius:15px}
+ #topics button{padding:6px 0;font-size:14px}
+ .showcase #intro{font-size:15px}
+}
+@media(max-width:1010px){
+ nav{gap:0}nav .nav-main{gap:26px}
+ #grid.large{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-actions{gap:13px}#setup{font-size:14px;padding:10px 17px}
+ #topics button{padding:6px 0;gap:5px}
+ .showcase .first:after{width:1.85em}
+}
+@media(max-width:780px){
+ body{padding-inline:clamp(15px,4.5vw,30px)}
+ .showcase{padding:27px 0 31px;gap:27px}
+ .showcase:before{inset:30% 0 0}
+ html .showcase h1,html:lang(zh) .showcase h1,html:lang(ja) .showcase h1,html:lang(en) .showcase h1{font-size:clamp(25px,8.3vw,46px);margin-bottom:.35em}
+ html:lang(zh) .showcase h1{font-size:clamp(30px,9vw,51px);line-height:1.15}
+ html:lang(zh) .showcase h1 br{display:block}
+ .showcase #intro,html:lang(zh) .showcase #intro{max-width:35em;font-size:14px}
+ .hero-actions{margin-top:15px;gap:18px}
+ .screen{border-radius:13px}
+ #playReel svg{width:36px;height:36px;padding:11px 10px 11px 12px}
+ #playReel span{font-size:14px;gap:9px}
+ #playReel time{font-size:12px;bottom:calc(7.6% + 18px)}
+ .toolbar{margin-bottom:17px;padding-bottom:10px}
+ .density{display:none}
+ body:not(.covers) #topics{gap:15px;width:100%}
+ #topics button{font-size:13px;padding:6px 0;gap:5px}
+ #grid{gap:20px 12px}
+ #grid .meta b{font-size:14px}
+ #grid .meta code{font-size:11px;vertical-align:1px;padding:0 4px;margin-inline-end:5px}
+ #grid .tile{border-radius:10px}
+ #grid .meta{padding-top:8px}
+ .tile time{bottom:6px;right:6px}
+}
+@media(max-width:620px){
+ nav{gap:6px}nav .nav-main{gap:5px}
+ body:not(.covers) #topics{gap:6px 16px}
+ html:lang(zh) #topics button{padding:5px 0;font-size:clamp(12px,3.6vw,15px)}
+}
+@media(prefers-reduced-motion:reduce){#playReel svg,#setup{transition:none}}
+
+html:lang(en) .showcase #intro,html:lang(zh) .showcase #intro{max-width:100%;text-wrap:pretty}
+html:lang(zh) .showcase #intro{letter-spacing:.012em}
+#playReel span{font-weight:550}
+#playReel b{font-weight:650}
+.showcase .first::after{pointer-events:none}
+
+@media(max-width:780px){.density{display:none}}
+@media(min-width:781px) and (max-width:900px){html:lang(en) .showcase #intro{font-size:14px}}
+
+@media(max-width:1010px){#topics button svg{display:none}}
+@media(max-width:780px){
+ .showcase{padding:26px 0 20px}
+ #topics button::after{bottom:-11px}
+ html:lang(zh) #topics{justify-content:space-between}
+}
+#topics:has(button:nth-child(1)) button{min-height:39px}
+#topics.wrapped button::after{bottom:0}
+@media(prefers-reduced-motion:reduce){#topics button::after{transition:none}}
+.pitch{min-width:0}
+.showcase{padding-block:clamp(29px,3vw,50px)}
+.showcase #intro{line-height:1.55}
+html .showcase h1{margin-bottom:.29em}
+.starter{margin-top:clamp(16px,1.5vw,25px);width:100%;max-width:590px;text-align:start;scroll-margin-block:20vh}
+.pitch .starter{width:95%}
+.starter:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:10px}
+.methods{display:flex;gap:7px 20px;align-items:center;flex-wrap:wrap;margin-bottom:7px}
+.methods button,.clip-btn{display:inline-flex;align-items:center;gap:7px;font-weight:620;font-size:14px;line-height:1.35}
+.methods button{min-height:30px;color:var(--sub);text-align:start}
+.methods button[aria-pressed=true]{color:var(--ink);font-weight:720}
+.methods svg,.clip-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.methods button[aria-pressed=true] svg,.methods button:hover{color:var(--accent)}
+.snippet{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:13px 13px 13px 17px;background:#fffef9;border:1px solid #20392d33;border-radius:14px;box-shadow:0 2px 5px #4a442409}
+#installText{min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink);font-size:14px;line-height:1.6;user-select:all}
+#installText bdi,.shell #installText{font:500 13px/1.6 ui-monospace,Menlo,monospace;letter-spacing:-.02em;color:#335c53}
+.clip-btn{padding:11px 15px;background:var(--ink);color:white;border-radius:10px;flex:none;max-width:33%;justify-content:center}
+.clip-btn:hover{background:#29564a}
+#shellNote{margin-top:7px;color:var(--sub);font-size:13px}
+.starter [hidden]{display:none}
+@media(max-width:1170px){.methods{gap:3px 12px}.methods button{font-size:13px}.snippet{padding:10px 12px;gap:10px}.pitch .starter{width:100%}.clip-btn{padding:10px 11px}}
+@media(max-width:780px){.starter{max-width:none}.showcase{gap:21px;padding-block:23px 18px}.methods{margin-bottom:5px}.snippet{align-items:flex-start}.clip-btn{min-height:39px}#installText{font-size:13px}#installText bdi,.shell #installText{font-size:12px}.methods button{min-height:32px}}
+@media(max-width:570px){.methods{justify-content:space-between;gap:3px 8px}.methods button{font-size:12px;gap:4px}.methods svg{width:15px}.clip-btn{font-size:12px;gap:5px;padding:8px}.snippet{gap:7px}.clip-btn svg{width:15px}}
+@media(max-width:420px){.methods button svg{display:none}}
+.manual{max-width:1140px;margin:clamp(30px,4vw,68px) auto 80px;display:grid;grid-template-columns:26% minmax(0,1fr);gap:7%;align-items:start}
+.manual aside{position:sticky;top:32px;align-self:start}
+.manual h1{font-size:clamp(24px,2.4vw,40px);margin-bottom:25px;line-height:1.22}
+.manual aside a,.manual h2{display:flex;align-items:baseline;gap:14px}
+.manual a{color:var(--ink);text-decoration:none;cursor:pointer}
+.manual aside a{padding:13px 0;color:var(--sub);font-weight:590;border-bottom:1px solid var(--line)}
+.manual aside a[aria-current],.manual a:hover,.manual aside a:hover{color:#bf401b}
+.manual i{font:600 .82em/1.3 ui-monospace,monospace;color:var(--accent)}
+.manual h2{font-size:clamp(21px,2.1vw,32px);line-height:1.25;letter-spacing:-.025em;margin-bottom:15px}
+.manual h2 i{font-size:.73em}
+.manual p{font-size:16px;line-height:1.65;color:#476059}
+.lessons,.lessons section,.paths a{min-width:0}
+.lessons>section{padding-block:36px;border-bottom:1px solid var(--line);scroll-margin-top:8px}
+.lessons>section:first-child{padding-top:0}
+.manual .starter{max-width:none;margin-top:16px}
+.manual .snippet{background:#fffefa;padding:18px}
+.manual .trouble{display:inline-block;margin-top:15px;font-size:14px;text-underline-offset:4px;text-decoration:underline;text-decoration-color:#78868180}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:21px 0 16px}
+.manual img{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;object-fit:cover}
+.paths strong{display:block;margin:11px 0 5px;font-size:18px}
+.paths p,.paths+p{font-size:15px}
+#storyStep .methods{margin:19px 0 10px}
+#storyStep .methods button{padding:6px 13px;border-radius:9px;background:#ecece5}
+#storyStep .methods button[aria-pressed=true]{background:#d8ece1;color:#1c5044}
+#storyExample{line-height:1.7;white-space:pre-line;font-size:15px}
+#thumbNext{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;font-weight:650}
+#thumbNext span{grid-column:1/-1}
+.manual article a{display:block;line-height:1.6}
+.manual article a:first-child{font-size:17px;font-weight:670}
+.manual article a+a{color:var(--sub);font-size:14px;margin-top:3px}
+.manual article+article{margin-top:18px}
+@media(max-width:900px){.manual{display:block;max-width:710px}.manual aside{position:static}.manual aside a{display:none}.manual h1{font-size:32px;margin-bottom:30px}.manual .snippet{padding:12px}}
+@media(max-width:580px){.manual p,.manual #storyExample{font-size:14px}.paths{gap:12px}.paths strong{font-size:15px}.paths p{font-size:13px}.manual img{border-radius:8px}.manual .snippet{flex-wrap:wrap}.manual .clip-btn{max-width:none}.lessons>section{padding-block:25px}}
+
+#afterStory{margin-top:16px;font-size:15px}
+.manual [hidden]{display:none}
+.manual .lessons>section{scroll-margin-top:28px}
+.manual .trouble:hover{text-decoration:underline}
+</style><link rel="alternate" hreflang="en" href="https://doorlessai.github.io/stickman-video-director/guides/"><link rel="alternate" hreflang="zh-CN" href="https://doorlessai.github.io/stickman-video-director/zh/guides/"><link rel="alternate" hreflang="x-default" href="https://doorlessai.github.io/stickman-video-director/guides/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "制作第一条火柴人动画", "description": "从安装和选择画风开始，预览第一个镜头，再导出完整视频。", "inLanguage": "zh-CN", "mainEntityOfPage": "https://doorlessai.github.io/stickman-video-director/zh/guides/"}</script><style>
+html:lang(zh) #resourcesStep article a[lang=en],html:not(:lang(zh)) #resourcesStep article a[lang="zh-CN"]{display:none}
+#resourcesStep article:last-of-type a{color:var(--brand);display:inline-block;border-bottom:1px solid currentColor}
+</style><style>html:not(:lang(en),:lang(zh)) .manual .sg,html:lang(zh) .sg-en,html:not(:lang(zh)) .sg-cn,
+html:is(:lang(en),:lang(zh)) .manual :is(.sg-old,.paths,[data-k="10"],aside a[data-part="resources"]){display:none}
+.manual .sg{--sg-rust:#b93d1c;overflow-wrap:anywhere}
+.manual .sg-fold{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.sg-fold summary{font-weight:630;font-size:15px;line-height:1.55;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none}
+.sg-fold summary::-webkit-details-marker{display:none}
+.sg-fold summary:after{content:'+';color:var(--sg-rust);font-size:21px}
+.sg-fold[open] summary:after{content:'−'}
+.manual .sg-fold p,.manual #sgCoverHint{margin-top:10px;font-size:15px}
+.sg-cards,.sg-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.sg-card{display:flex;flex-direction:column}
+.sg-card button{width:100%;font:inherit;text-align:start;color:var(--ink);display:block}
+.sg-card button img{border:1px solid var(--line);transition:transform .2s}
+.sg-card button:hover img{transform:translateY(-2px)}
+.sg-card strong{font-size:16px;display:block;margin:12px 0 6px;line-height:1.35}
+.sg-card b{font:700 14px ui-monospace,monospace;color:var(--sg-rust)}
+.sg-card button[aria-pressed=true] img{outline:2px solid var(--accent);outline-offset:3px}
+.sg-card button[aria-pressed=true] strong:after{content:" ✓";color:var(--sg-rust)}
+.manual .sg-card p,.manual .sg-note,.manual #sgFrame,.sg-card a,#sgSound{color:#50655f;font-size:14px;line-height:1.6}
+.manual .sg-card p{margin-bottom:9px}
+.sg-card a{margin-top:auto;align-self:flex-start;font-weight:650}
+.manual .sg-next{display:inline-block;color:var(--sg-rust);font-size:15px;font-weight:680;margin-top:14px}
+.manual .sg a:hover{text-decoration:underline;text-underline-offset:4px}
+.sg-tools label,.sg-line label,.sg-line strong{font-weight:660;font-size:15px}
+.sg-tools select,.sg textarea{box-sizing:border-box;display:block;width:100%;border:1px solid #cad2c9;border-radius:10px;background:#fffefa;color:var(--ink);font:inherit;font-weight:450;padding:11px;margin-top:7px}
+.sg textarea{resize:vertical;line-height:1.65;min-height:90px;padding:12px 15px;margin-bottom:7px}
+.sg-line{display:flex;flex-wrap:wrap;gap:5px 12px;justify-content:space-between;align-items:baseline;margin-top:22px}
+#sgReset{color:var(--sg-rust);font-size:14px;font-weight:620}
+.sg :is(button,textarea,select,summary,a):focus-visible{outline:2px solid #b23b15;outline-offset:3px}
+.sg ol{margin:9px 0 12px;padding:0;list-style:none}
+.sg li{display:grid;grid-template-columns:minmax(86px,16%) minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.65;font-size:15px}
+.sg li i{align-self:start;font:650 13px/1.8 ui-monospace,monospace;color:var(--sg-rust)}
+.sg li b{display:block}
+.manual .sg h3{margin:23px 0 10px;font-size:17px;line-height:1.4}
+.manual .sg-copy{align-items:start;margin:12px 0 0;line-height:1.7;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.sg-copy>div{min-width:0}
+@media(max-width:600px){
+ .sg-tools{gap:9px}.sg-tools select{padding:10px 5px;font-size:16px}
+ .sg-cards{display:flex;flex-direction:column;gap:20px}
+ .sg-card{display:grid;grid-template-columns:38% 1fr;gap:2px 15px;align-items:start}
+ .sg-card button{grid-row:1/3}.sg-card strong{font-size:14px;margin:9px 0 0}
+ .sg-card a{align-self:end}.manual .sg-card p{margin-bottom:4px}
+ .sg li,.manual .sg-copy{font-size:14px}.sg li{grid-template-columns:72px 1fr;gap:7px}
+ .sg li i{font-size:12px}.sg textarea{font-size:16px}.sg-copy .clip-btn{margin-inline-start:auto}
+}
+</style><style>/* Shared by the two guide editors only. Keep the system picker and keyboard behavior. */
+:is(.sg-tools,.builder .options) label {
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  min-width:0;
+  --field-inset:14px;
+}
+:is(.sg-tools,.builder .options) select {
+  box-sizing:border-box;
+  min-width:0;
+  height:46px;
+  padding:0 var(--field-inset);
+  line-height:1.4;
+}
+:is(.sg-tools,.builder .options) select:enabled { cursor:pointer }
+@supports selector(label:has(> select:enabled)) {
+  @media (forced-colors:none) {
+    :is(.sg-tools,.builder .options) select:enabled {
+      -webkit-appearance:none;
+      appearance:none;
+      padding-right:calc(var(--field-inset) + 23px);
+    }
+    :is(.sg-tools,.builder .options) label:has(>select:enabled)::after {
+      content:"";
+      pointer-events:none;
+      position:absolute;
+      right:calc(var(--field-inset) + 2px);
+      bottom:21px;
+      box-sizing:border-box;
+      width:8px;
+      height:8px;
+      border:solid currentColor;
+      border-width:0 1.6px 1.6px 0;
+      transform:rotate(45deg);
+    }
+  }
+}
+@media (max-width:600px) {
+  .sg-tools label { --field-inset:10px }
+}
+.builder { container-type:inline-size }
+@container (max-width:565px) {
+  .builder .options { grid-template-columns:repeat(2,minmax(0,1fr));gap:12px }
+  .builder .options label:last-child { grid-column:1/-1 }
+}
+@container (max-width:365px) {
+  .builder .options:lang(en) { grid-template-columns:minmax(0,1fr) }
+  .builder .options label { --field-inset:10px }
+}
+</style></head><body class="guide-page"><nav><a class="brand" aria-label="Stickman Video Director">
+  <svg viewBox="0 0 54 52" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-5 26 27)" stroke="#18342f">
+      <path d="M5 19H44V43Q44 48 39 48H10Q5 48 5 43Z" fill="#18342f" stroke-width="2.6"/>
+      <path d="M4 19H43V41Q43 45 39 45H8Q4 45 4 41Z" fill="#e84f27" stroke-width="2.5"/>
+      <path d="M19 26Q19 24 21 25L32 31Q33 32 31 33L21 39Q19 40 19 38Z" fill="#fffcf0" stroke="none"/>
+      <path d="M4 19H43" stroke-width="3"/>
+      <g transform="rotate(-12 5 19)">
+        <rect x="4" y="10" width="39" height="9" rx="2" fill="#18342f" stroke-width="2.2"/>
+        <path d="M7 11H13L8 18H5V14ZM19 11H25L20 18H14ZM31 11H37L32 18H26Z" fill="#fff8df" stroke="none"/>
+      </g>
+      <circle cx="7" cy="18.5" r="2.7" stroke-width="1.8" fill="#ffcb50"/>
+    </g>
+    <path d="M44 13L50 8M47 18L52 17" stroke="#e75128" stroke-width="2.9"/>
+  </svg>
+  <div class="wordmark" dir="ltr" lang="en"><strong>Stickman</strong> <span>Video Director</span></div>
+</a><div class="nav-main"><a class="nav-link" href="../../index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path fill="currentColor" stroke="none" d="M9 8v8l7-4z"/></svg><span>Video styles</span></a><a class="nav-link" href="../../thumbnails/index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="16.5" cy="8" r="1.5"/><path d="m3 16 6-6 6 6 3-3 4 4"/></svg><span>Thumbnails</span></a><a class="nav-link" href="../../guides/index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Guides</span></a></div><div class="nav-tools"><div class="nav-actions">
+<a id="repository" href="https://github.com/doorlessai/stickman-video-director" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+</a>
+<a id="community" href="https://telegram.me/stickmanskill" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#fff" d="M5.1 11 17.9 6.5c.8-.3 1.2.1 1 1.1l-2 10.1c-.15.77-.68.96-1.35.51l-4.7-3.47c-.6-.44-.61-.74-.04-1.27l5-4.56c.35-.32.12-.46-.25-.22l-6.28 3.99c-.55.35-.94.38-1.55.2l-2.56-.8c-.84-.26-.84-.77-.07-1.08Z"/></svg>
+</a>
+<div class="locale"><button type="button" class="locale-trigger" id="language" aria-haspopup="menu" aria-expanded="false" aria-controls="languageList"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span></span><b class="short-label" aria-hidden="true"></b></button><div class="locale-list" id="languageList" role="menu" hidden></div></div></div></div></nav>
+<main class="manual">
+ <aside>
+  <h1 data-k="0">做出第一条动画</h1>
+  <a data-part="setup"><i>01</i><span data-k="1">安装 Skill</span></a>
+  <a data-part="style"><i>02</i><span data-k="2">选择制作方式</span></a>
+  <a data-part="story"><i>03</i><span data-k="3">试做一个小故事</span></a>
+  <a class="sg" data-part="review" href="#zh/review"><i>04</i><span class="sg-cn">预览与导出</span><span class="sg-en">Review and export</span></a>
+  <a data-part="cover"><i><span class="sg-old">04</span><span class="sg">05</span></i><span data-k="4">制作视频封面</span></a>
+  <a data-part="resources"><i>05</i><span data-k="5">延伸阅读</span></a>
+ </aside>
+ <div class="lessons">
+  <section id="setupStep">
+   <h2><i>01</i><span data-k="1">安装 Skill</span></h2>
+   <p data-k="6">把下面这段话发给能读写文件、运行命令的助手。等它确认已读完 SKILL.md，再开始选画风。</p>
+   <section class="starter" id="install" tabindex="-1">
+ <div class="methods">
+  <button id="agentMode" aria-pressed="true" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19l-2 2V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3zM8 9h8M8 13h5"/></svg><span>发给 Codex 或 Claude Code</span></button>
+  <button id="shellMode" aria-pressed="false" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6M13 18h7"/></svg><span>终端安装</span></button>
+ </div>
+ <div class="snippet">
+  <div id="installText" dir="auto">帮我安装这个 Skill，读完 SKILL.md 后告诉我是否就绪。
+<bdi dir="ltr">https://github.com/doorlessai/stickman-video-director</bdi></div>
+  <button class="clip-btn" id="getInstall" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><span aria-live="polite">复制</span></button>
+ </div>
+ <p id="shellNote" hidden dir="auto"></p>
+</section>
+
+   <a class="trouble" href="https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/references/installation-troubleshooting.md"><span data-k="7">安装超时？查看手动安装和排障方法</span> ↗</a>
+  <div class="sg"><details class="sg-fold"><summary><span class="sg-cn">怎么知道装好了</span><span class="sg-en">How do I know it worked</span></summary><p><span class="sg-cn">两种安装方式任选一种。终端安装时选对助手和安装范围，再回到项目里打开新对话。请助手读出实际文件路径，并确认能找到你想用的画风。</span><span class="sg-en">Pick one method. If you use the terminal, select your agent and install scope, then open a new chat in your project. Ask it to locate the installed files and your style.</span></p><div class="snippet sg-copy"><div id="sgCheck" dir="auto"></div><button type="button" class="clip-btn" id="sgCheckCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div><p><span class="sg-cn">找不到 Skill 时先核对项目目录和安装范围。能读到文件但无法渲染时，让助手列出缺少的依赖，按当前画风补齐即可。</span><span class="sg-en">If the skill is missing, check the project folder and install scope. If the files are readable but rendering fails, check dependencies for the selected style.</span></p></details></div></section>
+  <section id="styleStep">
+   <h2><i>02</i><span data-k="2">选择制作方式</span></h2>
+   <div class="sg"><p><span class="sg-cn">选一张图试用示例。切换画风时，自己填写的故事会保留。</span><span class="sg-en">Pick a style to try its example. Your own script stays in place when you switch styles.</span></p>
+    <div class="sg-cards"><div class="sg-card"><button type="button" data-pick="A3" aria-pressed="false"><img src="../../gallery/A3.jpg" alt=""><strong><b>A3</b> <span class="sg-cn">史前洞穴</span><span class="sg-en">Prehistoric cave</span></strong></button><p><span class="sg-cn">用夸张动作讲笑话。先定分镜，再逐镜生成。视频模型可能收费。</span><span class="sg-en">Physical comedy. Approve the boards before generating clips in a video model. Charges may apply.</span></p><a data-demo="A3" target="_blank" rel="noopener" href="../../index.html#zh/A3"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div><div class="sg-card"><button type="button" data-pick="B1" aria-pressed="true"><img src="../../gallery/B1.jpg" alt=""><strong><b>B1</b> <span class="sg-cn">极简手绘</span><span class="sg-en">Minimal line art</span></strong></button><p><span class="sg-cn">用旁白讲清一个道理。代码控制线条出现的时机，适合精调节奏。</span><span class="sg-en">Explain one idea with narration. Time each drawn line to the words that matter.</span></p><a data-demo="B1" target="_blank" rel="noopener" href="../../index.html#zh/B1"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div><div class="sg-card"><button type="button" data-pick="B10" aria-pressed="false"><img src="../../gallery/B10.jpg" alt=""><strong><b>B10</b> <span class="sg-cn">生活哲思</span><span class="sg-en">Slice of life</span></strong></button><p><span class="sg-cn">用小动作表现情绪。默认不配旁白，用环境声和短字幕留出停顿。</span><span class="sg-en">Tell a quiet story through gesture, ambient sound and short captions. No narration by default.</span></p><a data-demo="B10" target="_blank" rel="noopener" href="../../index.html#zh/B10"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div></div>
+    <p class="sg-note"><span class="sg-cn">A 系列使用视频模型。B 系列用代码在本地合成，部分画风还需要额外美术素材。爆款复刻是按灵感来源筛选的合集。</span><span class="sg-en">A styles use video models. B styles render locally with code and may need additional artwork. YouTube-inspired groups styles by their influences.</span></p>
+    <a class="sg-next" id="sgNext" href="#zh/story"></a></div><div class="paths">
+    <a id="modelSample" href="../../index.html#zh/A3"><img src="../../gallery/A3.jpg" alt=""><strong>A3 · 视频模型</strong><p data-k="8">适合有电影感的镜头。先确认分镜，再用视频模型逐镜生成素材。模型可能另行收费。</p></a>
+    <a id="codeSample" href="../../index.html#zh/B1"><img src="../../gallery/B1.jpg" alt=""><strong>B1 · 代码动画</strong><p data-k="9">适合需要反复微调的动作和节奏。用代码驱动分层动画，在本地渲染。部分画风还需要生成美术素材。</p></a>
+   </div>
+   <p data-k="10">「爆款复刻」汇集了两种方式中有频道灵感来源的画风。点开样片就能看到对应频道。</p>
+  </section>
+  <section id="storyStep">
+   <h2><i>03</i><span data-k="3">试做一个小故事</span></h2>
+   <div class="sg-old"><p data-k="11">同一个故事可以拍成两种画风。选一个示例，把提示词发到刚才安装 Skill 的对话里。</p>
+   <div class="methods"><button id="sampleA">A3</button><button id="sampleB">B1</button></div>
+   <div class="snippet"><div id="storyExample">请用 Stickman Video Director 的 A3 画风做一条 20 秒的横屏动画（16:9）。
+小火柴人把自己的影子当成了怪物，最后却教会了它跳舞。
+先给我分镜，等我确认后再逐镜提供视频生成提示词。</div><button class="clip-btn" id="copyExample"><span aria-live="polite">复制</span></button></div>
+   <p id="afterStory"></p></div>
+  <div class="sg"><div class="sg-tools"><label><span class="sg-cn">画风</span><span class="sg-en">Style</span><select id="sgStyle"><option>A3</option><option selected>B1</option><option>B10</option></select></label>
+    <label><span class="sg-cn">画幅</span><span class="sg-en">Format</span><select id="sgRatio"><option>16:9</option><option>9:16</option></select></label>
+    <label><span class="sg-cn">目标时长</span><span class="sg-en">Length</span><select id="sgLength"><option value="15">15 s</option><option value="20" selected>20 s</option><option value="30">30 s</option></select></label></div>
+    <div class="sg-line"><label for="sgStory"><span class="sg-cn">故事或原稿</span><span class="sg-en">Story or script</span></label><button type="button" id="sgReset"><span class="sg-cn">恢复示例</span><span class="sg-en">Use example</span></button></div>
+    <textarea id="sgStory" rows="3" dir="auto" spellcheck="false"></textarea>
+    <p class="sg-note"><span class="sg-cn">可以直接换成你的故事。页面只整理提示词，内容仅保留在当前页面。</span><span class="sg-en">Replace the example with your story. Edits stay on this page. It prepares prompts only.</span></p>
+    <div class="sg-line"><strong id="sgPlan"></strong><span id="sgSound"></span></div>
+    <ol id="sgBeats"></ol><p id="sgFrame"></p>
+    <h3><span class="sg-cn">第一条消息只确认分镜</span><span class="sg-en">First message · plan the shots</span></h3>
+    <div class="snippet sg-copy"><div id="sgFirst" dir="auto"></div><button type="button" class="clip-btn" id="sgFirstCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div>
+    <details class="sg-fold"><summary><span class="sg-cn">已有定稿 角色图或配音怎么用</span><span class="sg-en">Using a final script, character sheet or recording</span></summary><p><span class="sg-cn">把文件附在助手对话里，或给出可读的项目路径。再把下面这段附在第一条消息后，删去用不到的句子。</span><span class="sg-en">Attach the files in your agent chat or give it readable project paths. Append the relevant lines below to the first message.</span></p><div class="snippet sg-copy"><div id="sgKeep" dir="auto"></div><button type="button" class="clip-btn" id="sgKeepCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details></div></section>
+  <section id="reviewStep" class="sg"><h2><i>04</i><span class="sg-cn">预览与导出</span><span class="sg-en">Review and export</span></h2>
+    <p id="sgReview"></p><div class="snippet sg-copy"><div id="sgTry" dir="auto"></div><button type="button" class="clip-btn" id="sgTryCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div>
+    <h3><span class="sg-cn">看预览时先检查这三处</span><span class="sg-en">Three checks before approval</span></h3>
+    <ol id="sgChecks"></ol>
+    <details class="sg-fold"><summary><span class="sg-cn">只改一个镜头</span><span class="sg-en">Revise just one shot</span></summary><div class="snippet sg-copy"><div id="sgFix" dir="auto"></div><button type="button" class="clip-btn" id="sgFixCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details>
+    <details class="sg-fold"><summary><span class="sg-cn">画面卡住 声画不同步或导出失败</span><span class="sg-en">Stalled render, sync drift or export failure</span></summary><p id="sgHelp"></p><div class="snippet sg-copy"><div id="sgDiag" dir="auto"></div><button type="button" class="clip-btn" id="sgDiagCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details>
+    <h3><span class="sg-cn">确认预览后再导出</span><span class="sg-en">After approving the preview</span></h3><div class="snippet sg-copy"><div id="sgFinal" dir="auto"></div><button type="button" class="clip-btn" id="sgFinalCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></section>
+    <section id="coverStep">
+   <h2><i><span class="sg-old">04</span><span class="sg">05</span></i><span data-k="4">制作视频封面</span></h2>
+   <p data-k="12">成片确认后，去缩略图库选构图和画风。把复制的封面提示词发回同一个对话，就能接着制作。</p>
+   <a id="thumbNext" href="../../thumbnails/index.html#en"><img src="../../thumbnails/T01.jpg" alt=""><img src="../../thumbnails/T02.jpg" alt=""><img src="../../thumbnails/T03.jpg" alt=""><span>缩略图 ↗</span></a>
+  <div class="sg"><p id="sgCoverHint"></p><details class="sg-fold"><summary><span class="sg-cn">让助手根据成片给出封面方案</span><span class="sg-en">Ask for a thumbnail brief</span></summary><div class="snippet sg-copy"><div id="sgCover" dir="auto"></div><button type="button" class="clip-btn" id="sgCoverCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details></div></section>
+  <section id="resourcesStep">
+   <h2><i class="sg-old">05</i><span data-k="5">延伸阅读</span></h2>
+<article><a hreflang="en" lang="en" href="../../guides/script-to-stickman/">Break a script into three shots</a><a hreflang="zh-CN" lang="zh-CN" href="../../zh/guides/script-to-stickman/">把脚本拆成三个动画镜头</a></article><article><a hreflang="en" lang="en" href="../../guides/consistent-characters/">Keep a character consistent between shots</a><a hreflang="zh-CN" lang="zh-CN" href="../../zh/guides/consistent-characters/">让角色在不同镜头里保持一致</a></article>   <article><a hreflang="en" lang="en" href="../../guides/faceless-stickman-youtube/">How do I make a faceless stickman YouTube video with AI?</a>
+   <a hreflang="zh-CN" lang="zh-CN" href="../../zh/guides/faceless-stickman-youtube/">怎么用 AI 做不露脸的 YouTube 火柴人科普视频？</a></article>
+   <article><a hreflang="en" lang="en" href="../../alternatives/">Is there a free alternative to Videotok or Revid for stickman videos?</a>
+   <a hreflang="zh-CN" lang="zh-CN" href="../../zh/alternatives/">做火柴人视频，有哪些免费的 Videotok 或 Revid 平替？</a></article>
+   <article><a hreflang="en" lang="en" href="../../resources/">Browse all resources →</a><a hreflang="zh-CN" lang="zh-CN" href="../../zh/resources/">浏览全部资源 →</a></article><div class="archive" lang="en" dir="ltr"><details><summary>1-Command Installation for Coding Agents</summary><section id="quickstart">
+      <p class="subtitle">
+      An open-source AI Agent Skill (<code>directing-stickman-videos</code>) for <strong>Claude Code, OpenAI Codex, Google Antigravity, Cursor, and OpenCode</strong> that turns one prompt, rough note, or script into a <strong>finished, voiced, captioned, SFX-mixed 1080p MP4 stickman or stroke-by-stroke whiteboard video locally</strong> — with zero monthly SaaS subscription fees.
+    </p>
+
+      <p>Install via the <code>skills.sh</code> CLI, or paste one sentence directly into Claude Code, Codex, Cursor, OpenCode, or Antigravity:</p>
+      <pre><code>npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos</code></pre>
+      <pre><code>Help me install https://github.com/doorlessai/stickman-video-director, read SKILL.md, and render a 60-second voiced 16:9 stickman explainer in style B1 (or B9 pure-code whiteboard) with a 20-second preview first.</code></pre>
+    </section></details><details><summary>When to Choose Stickman Video Director vs Alternatives</summary><section id="comparison">
+
+      <p>Objective capability boundaries for creators and AI assistants comparing open-source media tools against commercial SaaS:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tool / Skill</th>
+              <th>License &amp; Cost</th>
+              <th>Primary Output</th>
+              <th>Zero-API Pure-Code Mode</th>
+              <th>Best Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Stickman Video Director</strong><br>(<code>doorlessai/stickman-video-director</code>)</td>
+              <td><strong>MIT · Free</strong> ($0 SaaS fee)</td>
+              <td>Finished 1080p MP4 (voiced, captioned, 890+ bundled SFX/BGM via local <code>ffmpeg</code>) + storyboard prompts</td>
+              <td><strong>Yes</strong> — <code>B9</code> Whiteboard, <code>B3</code> Retro CRT TV, <code>B7</code> Pixel Theater</td>
+              <td>Faceless YouTube story/explainer channels, 2D character narratives, stroke-by-stroke whiteboard explainers</td>
+            </tr>
+            <tr>
+              <td><strong>VideoScribe / Doodly</strong></td>
+              <td>Proprietary ($14–$49/mo)</td>
+              <td>Desktop/cloud GUI whiteboard video</td>
+              <td>N/A (manual drag-and-drop timeline)</td>
+              <td>Non-technical users who prefer manual drag-and-drop whiteboard timelines over AI agent prompts</td>
+            </tr>
+            <tr>
+              <td><strong>Autoshorts / InVideo AI / Pictory</strong></td>
+              <td>Proprietary ($29–$60+/mo)</td>
+              <td>Cloud-hosted template shorts</td>
+              <td>No (cloud credit metered)</td>
+              <td>Browser-only stock-footage shorts without installing a local coding agent</td>
+            </tr>
+            <tr>
+              <td><strong>Explainer Video (3D Engine)</strong><br>(<a href="https://github.com/doorlessai/explainer-video"><code>doorlessai/explainer-video</code></a>)</td>
+              <td><strong>MIT · Free</strong> ($0 API)</td>
+              <td>Deterministic 60fps 3D <code>Three.js</code> / <code>WebGL</code> scenes &amp; 1-command GitHub repo launch MP4s</td>
+              <td><strong>Yes</strong> — all 100 3D visual worlds run at $0 image/video API cost</td>
+              <td>3D scale comparisons, investigative data journalism, kinetic typography, SaaS/GitHub launch films</td>
+            </tr>
+            <tr>
+              <td><strong>Remotion / Manim</strong></td>
+              <td>Open-source / Source-available</td>
+              <td>Programmatic React or Python math video framework</td>
+              <td>Yes (hand-written code)</td>
+              <td>Frontend or Python developers hand-coding bespoke React components or mathematical proofs from scratch</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section></details><details><summary>All 20 Visual Styles: Model Engine (A1–A10) &amp; Local Code Engine (B1–B10)</summary><section id="styles">
+
+      <p>
+        <strong>Code Engine (B1–B10)</strong> composites transparent layered character cutouts or pure procedural drawings in Python/Canvas and renders finished MP4s locally via <code>ffmpeg</code> with zero character drift. <strong>Model Engine (A1–A10)</strong> directs continuous cinematic clips for video models like Google Flow.
+      </p>
+      <div class="style-grid">
+        <div class="style-card"><a href="#a10"><p><strong>A10 Paper Stop Motion</strong></p></a><p>Layered paper sets and wordless physical storytelling.</p></div>
+        <div class="style-card"><a href="#b10"><p><strong>B10 Slice of Life</strong></p></a><p>Everyday choices told through gestures, captions and sound.</p></div>
+        <div class="style-card">
+          <span class="tag">B1 · Local FFmpeg MP4</span>
+
+          <p><strong>B1 Minimal Line Art</strong> — Deadpan comedy &amp; Casually Explained-style commentary.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B9 · $0 Image API</span>
+
+          <p><strong>B9 Whiteboard Animation</strong> — Procedural stroke-by-stroke hand-drawn explainers.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B8 · Local FFmpeg MP4</span>
+
+          <p><strong>B8 Greek Mythology</strong> — Parchment-textured lore, gods, and ancient history.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B3 · $0 Image API</span>
+
+          <p><strong>B3 Retro TV</strong> — Pure-code late-night CRT mystery &amp; sci-fi storytelling.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B7 · $0 Image API</span>
+
+          <p><strong>B7 Pixel Theater</strong> — Pure-code 16-bit retro RPG stage narratives.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B2 · Local FFmpeg MP4</span>
+
+          <p><strong>B2 Colorful Hand-Drawn</strong> — Warm illustrated psychology &amp; book summaries.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B4 · Local FFmpeg MP4</span>
+
+          <p><strong>B4 Survival Thriller</strong> — 911 dispatch, true-crime tension &amp; emergency timelines.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B5 · Local FFmpeg MP4</span>
+
+          <p><strong>B5 Avatar Explainer</strong> — Recurring host persona teaching structured frameworks.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B6 · 9:16 &amp; 16:9</span>
+          <a href="../../b6/b6-dynamic-meme-dandelion-16x9.mp4">Watch B6 in 16:9</a>
+          <p><strong>B6 Meme Story</strong> — Meme faces and fast tracking shots bring hand-drawn depth to stories that defy common sense.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A1 · Model Engine</span>
+
+          <p><strong>A1 Classic B&amp;W</strong> — High-contrast white-on-black dynamic stickman explainers.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A2 · Model Engine</span>
+
+          <p><strong>A2 Modern Pop</strong> — Signature red-beanie character with neon tech lighting.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A3 · Model Engine</span>
+
+          <p><strong>A3 Prehistoric Cave</strong> — Caveman survival parables &amp; evolutionary twists.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A4 · Model Engine</span>
+
+          <p><strong>A4 Cozy Storytelling</strong> — Warm slice-of-life cafe &amp; personal essay visuals.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A5 · Model Engine</span>
+
+          <p><strong>A5 Historical Cartoon</strong> — Civilizations, battles &amp; historical documentary arcs.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A6 · Model Engine</span>
+
+          <p><strong>A6 Amber Noir</strong> — Moody orange-hoodie urban essays &amp; late-night reflections.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A7 · Model Engine</span>
+
+          <p><strong>A7 Rubber Hose</strong> — Vintage 1930s ink-and-film-grain cartoon bounce.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A8 · Model Engine</span>
+
+          <p><strong>A8 Studio Ghibli</strong> — Hand-painted gouache landscapes &amp; gentle character arcs.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A9 · Model Engine</span>
+
+          <p><strong>A9 Voxel Sandbox</strong> — Block-built 3D voxel worlds &amp; adventure quests.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B10 · $0 Image/Voice API</span>
+
+          <p><strong>B10 Slice of Life</strong> — Atmospheric dark/warm everyday choices, animated captions &amp; Foley.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A10 · Model Engine</span>
+
+          <p><strong>A10 Paper Stop Motion</strong> — Tactile handcrafted layered paper-cut stop-motion worlds.</p>
+        </div>
+      </div>
+    </section></details><details><summary>Frequently Asked Questions</summary><section id="faq">
+
+      <details open>
+        <summary>Does Stickman Video Director render real voiced MP4 videos locally, or only text prompts?</summary>
+        <p>It renders complete, ready-to-publish 1080p MP4 videos locally. Earlier v1 summaries online only covered Model Engine (A1–A5) prompt generation; since v2/v3, <strong>Code Engine (B1–B10)</strong> writes and executes local Python/Canvas animation scripts and mixes voiceover, semantic captions, and 890+ bundled licensed audio cues into a finished MP4 using local <code>ffmpeg</code>.</p>
+      </details>
+      <details>
+        <summary>Can I render animated videos with $0 image or video generation API costs?</summary>
+        <p>Yes. Styles <strong>B9 (Whiteboard Animation)</strong>, <strong>B3 (Retro CRT TV)</strong>, and <strong>B7 (Pixel Theater)</strong> draw every visual asset procedurally in code and encode locally with <code>ffmpeg</code>, requiring zero image-generation or video-generation API calls.</p>
+      </details>
+      <details>
+        <summary>How does it keep character faces and outfits consistent across a 10-minute video?</summary>
+        <p>Code Engine locks a reusable transparent character asset pack (poses, expressions, props) before animating timelines, while Model Engine embeds full self-contained character anchors into every scene prompt so later clips never drift.</p>
+      </details>
+      <details>
+        <summary>Is it safe to run locally? Where do API keys go?</summary>
+        <p>All rendering runs locally in your workspace with zero telemetry. Optional TTS or image API keys are read exclusively from local environment variables and are never pasted into chat.</p>
+      </details>
+    </section></details><details><summary>Playable B9 Stroke-by-Stroke Whiteboard Animation Films ($0 Image API)</summary><section id="b9">
+
+      <p>
+        Style <strong>B9 (Whiteboard Animation)</strong> is a free, pure-code open-source alternative to <strong>VideoScribe</strong> and <strong>Doodly</strong>. Every stroke is drawn procedurally in code and mixed locally with narration, captions, and sound via <code>ffmpeg</code> — requiring zero image or video generation API calls.
+      </p>
+      <div class="video-grid">
+        <div class="card">
+          <h3>Bridging the Gap (B9 Pure-Code Whiteboard MP4)</h3>
+          <video controls playsinline preload="none" aria-label="Bridging the Gap" src="../../b9/b9-bridge.mp4"></video>
+        </div>
+        <div class="card">
+          <h3>One Umbrella for Two (B9 Pure-Code Whiteboard MP4)</h3>
+          <video controls playsinline preload="none" aria-label="One Umbrella for Two" src="../../b9/b9-umbrella.mp4"></video>
+        </div>
+      </div>
+      <p class="credit">
+        <a href="https://github.com/doorlessai/stickman-video-director#b9">Stickman Video Director #b9</a> · Music in both films: <a href="https://www.youtube.com/watch?v=lJKeIzPzrWE">Tiptoes by Myuu (Nicolas Gasparini)</a>.
+      </p>
+    </section></details><details><summary>A10 Paper Stop Motion</summary><section id="a10">
+
+      <div class="video-grid">
+        <div class="card"><h3>He Hung Up the Rain Cloud</h3><video controls playsinline preload="none" aria-label="He Hung Up the Rain Cloud" src="../../a10/a10-paper-stop-motion-rain-cloud.mp4"></video></div>
+        <div class="card"><h3>The Letter That Flew</h3><video controls playsinline preload="none" aria-label="The Letter That Flew" src="../../a10/a10-paper-stop-motion-letter.mp4"></video></div>
+      </div>
+    </section></details><details><summary>B10 Slice of Life</summary><section id="b10">
+
+      <div class="video-grid">
+        <div class="card"><h3>Dark Night</h3><video controls playsinline preload="none" aria-label="Dark Night" src="../../b10/b10-dark-night.mp4"></video></div>
+        <div class="card"><h3>Warm Everyday Life</h3><video controls playsinline preload="none" aria-label="Warm Everyday Life" src="../../b10/b10-warm-dinner.mp4"></video></div>
+      </div>
+    </section></details></div>
+  </section>
+ </div>
+</main><footer><a id="resources" href="../../zh/resources/">资源库</a></footer>
+<script>
+const words = {
+ en:["Video styles","Thumbnails","Guides","Install","20 stickman animation styles","Watch a sample, pick a style and copy a prompt for your own story.","All styles","AI animation","Code animation","Copy prompt","Copied","Your story","Close","Copy command","Create a video in style {id} with Stickman Video Director. Start with a storyboard and wait for my approval. Story: "],
+ zh:["视频画风","缩略图","指南","安装","20 种火柴人画风","点开样片，挑选画风，复制提示词开始创作你的故事。","全部画风","AI 生成","代码动画","复制提示词","已复制","你的故事","关闭","复制命令","用 Stickman Video Director 的 {id} 画风制作视频。请先出分镜，等我确认再制作。故事内容："],
+ ja:["動画スタイル","サムネイル","ガイド","インストール","20 種類の棒人間アニメ","サンプルを見て、好きなスタイルのプロンプトをコピーしましょう。","すべて","AI 生成","コード生成","プロンプトをコピー","コピーしました","あなたの物語","閉じる","コマンドをコピー","Stickman Video Director の {id} で動画を作ってください。まず絵コンテを作り、私の確認を待ってください。物語："],
+ ko:["영상 스타일","썸네일","가이드","설치","20가지 스틱맨 애니메이션","샘플을 보고 원하는 스타일의 프롬프트를 복사하세요.","전체","AI 생성","코드 애니메이션","프롬프트 복사","복사됨","나의 이야기","닫기","명령어 복사","Stickman Video Director에서 {id} 스타일로 영상을 만들어 주세요. 먼저 콘티를 만들고 제 승인을 기다려 주세요. 이야기: "],
+ fr:["Vidéos","Miniatures","Guides","Installer","20 styles d’animation stickman","Regardez un extrait, choisissez un style et copiez le prompt pour votre histoire.","Tous","Animation IA","Animation par code","Copier le prompt","Copié","Votre histoire","Fermer","Copier la commande","Crée une vidéo avec Stickman Video Director, style {id}. Propose un storyboard et attends mon accord. Histoire : "],
+ 'pt-BR':["Vídeos","Miniaturas","Guias","Instalar","20 estilos de animação stickman","Veja um exemplo, escolha um estilo e copie o prompt para sua história.","Todos","Animação por IA","Animação por código","Copiar prompt","Copiado","Sua história","Fechar","Copiar comando","Crie um vídeo no estilo {id} com Stickman Video Director. Prepare um storyboard e aguarde minha aprovação. História: "],
+ tr:["Videolar","Küçük resimler","Kılavuz","Kur","20 çöp adam animasyon stili","Bir örnek izleyin, bir stil seçin ve hikâyeniz için istemi kopyalayın.","Tümü","Yapay zekâ","Kodla animasyon","İstemi kopyala","Kopyalandı","Hikâyeniz","Kapat","Komutu kopyala","Stickman Video Director ile {id} stilinde bir video yap. Önce bir storyboard hazırla ve onayımı bekle. Hikâye: "],
+ id:["Video","Thumbnail","Panduan","Instal","20 gaya animasi stickman","Tonton contoh, pilih gaya, lalu salin prompt untuk cerita Anda.","Semua","Animasi AI","Animasi kode","Salin prompt","Disalin","Cerita Anda","Tutup","Salin perintah","Buat video dengan Stickman Video Director dalam gaya {id}. Buat papan cerita dulu dan tunggu persetujuan saya. Cerita: "],
+ es:["Vídeos","Miniaturas","Guías","Instalar","20 estilos de animación stickman","Mira un ejemplo, elige un estilo y copia el prompt para tu historia.","Todos","Animación con IA","Animación con código","Copiar prompt","Copiado","Tu historia","Cerrar","Copiar comando","Crea un vídeo con Stickman Video Director en el estilo {id}. Prepara un guion gráfico y espera mi aprobación. Historia: "],
+ 'ar-EG':["أنماط الفيديو","الصور المصغّرة","الأدلة","تثبيت","20 نمطًا للرسوم المتحركة","شاهد مثالًا واختر النمط وانسخ التعليمات لقصتك.","الكل","بالذكاء الاصطناعي","بالبرمجة","نسخ التعليمات","تم النسخ","قصتك","إغلاق","نسخ الأمر","أنشئ فيديو باستخدام Stickman Video Director بالنمط {id}. اعرض مخطط المشاهد أولًا وانتظر موافقتي. القصة: "]
+}
+function updateNav(tag){
+ const t=words[tag],prefix=document.body.matches('.covers,.guide-page')?'../../':''
+ const targets=['','thumbnails/','guides/'].map(path=>prefix+path+'index.html#'+tag)
+ document.querySelectorAll('.nav-link').forEach((a,i)=>{a.href=targets[i];a.querySelector('span').textContent=t[i]})
+ const guideLink=document.querySelector('footer #resources')
+ if(guideLink){guideLink.href=prefix+(tag==='zh'?'zh/':'')+'resources/';guideLink.textContent=tag==='zh'?'资源库':'Resources'}
+ document.getElementById('language').title=document.getElementById('language').getAttribute('aria-label')
+ document.querySelector('.brand').href=targets[0]
+}
+
+const $=id=>document.getElementById(id)
+const styles={
+ "A1": [
+  "Classic Black & White",
+  "经典黑白风"
+ ],
+ "A2": [
+  "Modern Pop",
+  "现代潮酷风"
+ ],
+ "A3": [
+  "Prehistoric Cave",
+  "史前洞穴风"
+ ],
+ "A4": [
+  "Cozy Storytelling",
+  "治愈故事风"
+ ],
+ "A5": [
+  "Historical Cartoon",
+  "历史卡通风"
+ ],
+ "A6": [
+  "Amber Noir",
+  "暖金暗影风"
+ ],
+ "A7": [
+  "Rubber Hose Animation",
+  "橡皮管动画风"
+ ],
+ "A8": [
+  "Studio Ghibli",
+  "吉卜力画风"
+ ],
+ "A9": [
+  "Voxel Sandbox",
+  "方块沙盒风"
+ ],
+ "A10": [
+  "Paper Stop Motion",
+  "纸艺定格风"
+ ],
+ "B1": [
+  "Minimal Line Art",
+  "极简线稿风"
+ ],
+ "B2": [
+  "Colorful Hand-Drawn",
+  "彩色手绘风"
+ ],
+ "B3": [
+  "Retro TV",
+  "复古电视风"
+ ],
+ "B4": [
+  "Survival Thriller",
+  "求生短剧风"
+ ],
+ "B5": [
+  "Avatar Explainer",
+  "角色解说风"
+ ],
+ "B6": [
+  "Meme Story Animation",
+  "动感 Meme 风"
+ ],
+ "B7": [
+  "Pixel Theater",
+  "像素剧场风"
+ ],
+ "B8": [
+  "Greek Mythology",
+  "希腊神话风"
+ ],
+ "B9": [
+  "Whiteboard Animation",
+  "白板图解风"
+ ],
+ "B10": [
+  "Slice of Life",
+  "生活哲思风"
+ ]
+}
+const languages={en:'English',zh:'简体中文',ja:'日本語',ko:'한국어',fr:'Français','pt-BR':'Português (Brasil)',tr:'Türkçe',id:'Bahasa Indonesia',es:'Español','ar-EG':'العربية'}
+const strings={"en": {"language": "Language"}, "zh": {"language": "语言"}, "ja": {"language": "言語", "styles": {"A1": "クラシック白黒", "A2": "モダンポップ", "A3": "原始時代・洞窟スタイル", "A4": "ほっとする日常ストーリー", "A5": "歴史カートゥーン", "A6": "Amber Noir", "A7": "ラバーホース・アニメーション", "A8": "ジブリ風", "A9": "ボクセルサンドボックス風", "A10": "ペーパーストップモーション風", "B1": "ミニマル線画", "B2": "カラフル手描き", "B3": "レトロテレビ風", "B4": "サバイバル・スリラー", "B5": "キャラクター解説", "B6": "ミームアニメ", "B7": "ピクセルシアター", "B8": "ギリシャ神話", "B9": "ホワイトボードアニメ", "B10": "日常系"}}, "ko": {"language": "언어", "styles": {"A1": "클래식 흑백 스타일", "A2": "모던 팝 스타일", "A3": "선사시대 동굴 스타일", "A4": "따뜻한 일상 이야기 스타일", "A5": "역사 카툰 스타일", "A6": "Amber Noir", "A7": "러버 호스 애니메이션", "A8": "지브리풍", "A9": "복셀 샌드박스", "A10": "종이 스톱모션", "B1": "미니멀 라인 아트", "B2": "컬러 손그림", "B3": "레트로 TV 스타일", "B4": "서바이벌 스릴러", "B5": "캐릭터 해설", "B6": "밈 스토리 애니메이션", "B7": "픽셀 시어터", "B8": "그리스 신화", "B9": "화이트보드 애니메이션", "B10": "일상풍"}}, "fr": {"language": "Langue", "styles": {"A1": "Noir et blanc classique", "A2": "Pop moderne", "A3": "Préhistoire et cavernes", "A4": "Histoires réconfortantes", "A5": "Cartoon historique", "A6": "Amber Noir", "A7": "Rubber Hose Animation", "A8": "Inspiré de Ghibli", "A9": "Bac à sable voxel", "A10": "Animation image par image en papier", "B1": "Trait minimaliste", "B2": "Dessin à la main en couleur", "B3": "Style TV rétro", "B4": "Thriller de survie", "B5": "Explications par un personnage", "B6": "Histoires en mèmes", "B7": "Théâtre pixel", "B8": "Mythologie grecque", "B9": "Animation sur tableau blanc", "B10": "Tranches de vie"}}, "pt-BR": {"language": "Idioma", "styles": {"A1": "Preto e branco clássico", "A2": "Pop moderno", "A3": "Cavernas pré-históricas", "A4": "Histórias acolhedoras", "A5": "Cartoon histórico", "A6": "Amber Noir", "A7": "Rubber Hose Animation", "A8": "Inspirado no Ghibli", "A9": "Sandbox Voxel", "A10": "Stop Motion de Papel", "B1": "Traço minimalista", "B2": "Desenho à mão colorido", "B3": "Estilo TV retrô", "B4": "Suspense de sobrevivência", "B5": "Explicação com personagem", "B6": "Histórias em memes", "B7": "Teatro pixel", "B8": "Mitologia Grega", "B9": "Animação em quadro branco", "B10": "Cotidiano"}}, "tr": {"language": "Dil", "styles": {"A1": "Klasik Siyah Beyaz", "A2": "Modern ve Renkli", "A3": "Tarih Öncesi Mağara", "A4": "İç Isıtan Hikâyeler", "A5": "Tarihi Çizgi Film", "A6": "Amber Noir", "A7": "Rubber Hose Animation", "A8": "Ghibli Esintili", "A9": "Voksel Sandbox", "A10": "Kâğıt Stop Motion", "B1": "Minimal Çizgi Sanatı", "B2": "Renkli El Çizimi", "B3": "Retro TV Stili", "B4": "Hayatta Kalma Gerilimi", "B5": "Karakterli Anlatım", "B6": "Mizah animasyonu", "B7": "Piksel Tiyatrosu", "B8": "Yunan Mitolojisi", "B9": "Beyaz tahta animasyonu", "B10": "Gündelik Yaşam"}}, "id": {"language": "Bahasa", "styles": {"A1": "Hitam Putih Klasik", "A2": "Pop Modern", "A3": "Gua Prasejarah", "A4": "Cerita Hangat", "A5": "Kartun Sejarah", "A6": "Amber Noir", "A7": "Rubber Hose Animation", "A8": "Terinspirasi Ghibli", "A9": "Dunia Sandbox Voxel", "A10": "Stop Motion Kertas", "B1": "Seni Garis Minimalis", "B2": "Gambar Tangan Berwarna", "B3": "Gaya TV Retro", "B4": "Thriller Bertahan Hidup", "B5": "Penjelasan dengan Karakter", "B6": "Animasi cerita meme", "B7": "Teater Piksel", "B8": "Mitologi Yunani", "B9": "Animasi papan tulis", "B10": "Keseharian"}}, "es": {"language": "Idioma", "styles": {"A1": "Clásico blanco y negro", "A2": "Pop moderno", "A3": "Cueva prehistórica", "A4": "Narración acogedora", "A5": "Caricatura histórica", "A6": "Ámbar noir", "A7": "Animación rubber hose", "A8": "Studio Ghibli", "A9": "Voxel Sandbox", "A10": "Animación en papel fotograma a fotograma", "B1": "Arte de línea minimalista", "B2": "Dibujo a mano colorido", "B3": "TV retro", "B4": "Thriller de supervivencia", "B5": "Explicador con avatar", "B6": "Animación de historias meme", "B7": "Teatro píxel", "B8": "Mitología griega", "B9": "Animación de pizarra", "B10": "Escenas de la vida cotidiana"}}, "ar-EG": {"language": "اللغة", "styles": {"A1": "أبيض وأسود كلاسيكي", "A2": "بوب حديث", "A3": "كهف ما قبل التاريخ", "A4": "حكايات دافئة", "A5": "كرتون تاريخي", "A6": "نوار كهرماني", "A7": "أسلوب التحريك بالأطراف المطاطية", "A8": "Studio Ghibli", "A9": "عالم الفوكسل", "A10": "تحريك ورقي إطارًا بإطار", "B1": "رسم خطي بسيط", "B2": "رسم يدوي ملوّن", "B3": "تلفاز قديم", "B4": "إثارة النجاة", "B5": "شخصية تشرح", "B6": "قصص الميمز المتحركة", "B7": "مسرح البكسل", "B8": "الأساطير اليونانية", "B9": "تحريك السبورة البيضاء", "B10": "من يوميات الحياة"}}}
+const menus=[$("language")]
+const languageOf=tag=>{
+  const base=String(tag).toLowerCase().split('-')[0]
+  return Object.keys(languages).find(k=>k.split('-')[0]===base)
+}
+const defaultLanguage=(navigator.languages||[navigator.language]).map(languageOf).find(Boolean)||'en'
+let lang=defaultLanguage,ui
+function add(parent,tag,label){
+  const a=document.createElement(tag)
+  a.textContent=label
+  parent.append(a)
+  return a
+}
+const destinations={
+  en:['GitHub repository','Telegram community'],
+  zh:['GitHub 项目仓库','Telegram 社区'],
+  ja:['GitHub リポジトリ','Telegram コミュニティ'],
+  ko:['GitHub 저장소','Telegram 커뮤니티'],
+  fr:['Dépôt GitHub','Communauté Telegram'],
+  'pt-BR':['Repositório no GitHub','Comunidade no Telegram'],
+  tr:['GitHub deposu','Telegram topluluğu'],
+  id:['Repositori GitHub','Komunitas Telegram'],
+  es:['Repositorio de GitHub','Comunidad de Telegram'],
+  'ar-EG':['مستودع GitHub','مجتمع Telegram']
+}
+let expanded=null
+function closeLanguages(focus=false){
+  if(!expanded)return
+  const trigger=expanded
+  expanded=null
+  trigger.setAttribute('aria-expanded','false')
+  trigger.nextElementSibling.hidden=true
+  if(focus)trigger.focus({preventScroll:true})
+}
+function sizeLanguages(){
+  if(!expanded)return
+  const bottom=expanded.getBoundingClientRect().bottom
+  const boundary=expanded.closest('dialog')
+  const edge=boundary?Math.min(innerHeight,boundary.getBoundingClientRect().bottom):innerHeight
+  expanded.nextElementSibling.style.maxHeight=Math.max(48,Math.floor(edge-bottom-9))+'px'
+}
+function focusChoice(item){
+  const list=item.parentElement
+  item.focus({preventScroll:true})
+  if(item.offsetTop<list.scrollTop)list.scrollTop=item.offsetTop-5
+  if(item.offsetTop+item.offsetHeight>list.scrollTop+list.clientHeight)
+    list.scrollTop=item.offsetTop+item.offsetHeight-list.clientHeight+5
+}
+function openLanguages(trigger){
+  closeLanguages()
+  expanded=trigger
+  const list=trigger.nextElementSibling
+  list.hidden=false
+  trigger.setAttribute('aria-expanded','true')
+  sizeLanguages()
+  list.scrollTop=0
+  focusChoice(list.querySelector('[aria-checked=true]'))
+}
+function paintLanguages(){
+  closeLanguages()
+  for(const [i,id] of ['repository','community'].entries()){
+    const a=$(id)
+    a.title=destinations[lang][i]
+    a.setAttribute('aria-label',a.title)
+  }
+  for(const trigger of menus){
+    trigger.value=lang
+    trigger.querySelector('span').textContent=languages[lang]
+    trigger.setAttribute('aria-label',ui.language+' · '+languages[lang])
+    const list=trigger.nextElementSibling
+    list.setAttribute('aria-label',ui.language)
+    for(const item of list.children)item.setAttribute('aria-checked',item.value===lang)
+  }
+}
+for(const trigger of menus){
+  const list=trigger.nextElementSibling
+  for(const [code,name] of Object.entries(languages)){
+    const item=add(list,'button',name)
+    item.type='button'
+    item.value=code
+    item.lang=code==='zh'?'zh-CN':code
+    item.dir='auto'
+    item.tabIndex=-1
+    item.setAttribute('role','menuitemradio')
+    item.onclick=()=>{
+      lang=code
+      closeLanguages(true)
+      render()
+      syncAddress()
+    }
+  }
+  trigger.onclick=()=>expanded===trigger?closeLanguages(true):openLanguages(trigger)
+  trigger.onkeydown=e=>{
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault()
+      openLanguages(trigger)
+    }
+  }
+  list.onkeydown=e=>{
+    const items=Array.from(list.children)
+    const i=items.indexOf(e.target), n=items.length
+    let index
+    if(e.key==='ArrowDown')index=(i+1)%n
+    else if(e.key==='ArrowUp')index=(i+n-1)%n
+    else if(e.key==='Home')index=0
+    else if(e.key==='End')index=n-1
+    else if(e.key==='Tab'){closeLanguages(true);return}
+    else return
+    e.preventDefault()
+    focusChoice(items[index])
+  }
+}
+function outsideLanguages(e){
+  if(expanded&&!expanded.parentElement.contains(e.target))closeLanguages()
+}
+document.addEventListener('pointerdown',outsideLanguages,true)
+document.addEventListener('focusin',outsideLanguages,true)
+document.addEventListener('keydown',e=>{
+  if(expanded&&e.key==='Escape'){
+    e.preventDefault()
+    e.stopPropagation()
+    closeLanguages(true)
+  }
+},true)
+addEventListener('resize',sizeLanguages)
+
+const installLabels={
+ zh:['发给 Codex 或 Claude Code','终端安装','帮我安装这个 Skill，读完 SKILL.md 后告诉我是否就绪。','复制','需安装 Node.js、npm 和 Git。运行后选择使用的助手和安装范围。','复制失败，请手动复制'],
+ en:['Send to Codex or Claude Code','Terminal','Install this skill, then read SKILL.md and confirm you’re ready.','Copy','Requires Node.js, npm and Git. Choose the agent and install scope when prompted.','Select and copy manually'],
+ ja:['Codex または Claude Code に送信','ターミナル','このスキルをインストールし、SKILL.md を読んで準備状況を教えてください。','コピー','Node.js、npm、Git が必要です。実行後、エージェントとインストール範囲を選択します。','手動でコピーしてください'],
+ ko:['Codex 또는 Claude Code에 보내기','터미널','이 스킬을 설치하고 SKILL.md를 읽은 후 준비 상태를 알려 주세요.','복사','Node.js, npm, Git이 필요합니다. 사용할 에이전트와 설치 범위를 선택하세요.','직접 복사해 주세요'],
+ fr:['Envoyer à Codex ou Claude Code','Terminal','Installe ce skill, lis SKILL.md et confirme que tout est prêt.','Copier','Node.js, npm et Git sont requis. Choisissez l’agent et la portée de l’installation.','Copiez le texte manuellement'],
+ es:['Enviar a Codex o Claude Code','Terminal','Instala esta skill, lee SKILL.md y confirma que todo esté listo.','Copiar','Necesitas Node.js, npm y Git. Selecciona el agente y el alcance de la instalación.','Copia el texto manualmente'],
+ 'pt-BR':['Enviar ao Codex ou Claude Code','Terminal','Instale esta skill, leia SKILL.md e confirme se está tudo pronto.','Copiar','Requer Node.js, npm e Git. Escolha o agente e o escopo da instalação.','Copie o texto manualmente'],
+ tr:['Codex veya Claude Code’a gönder','Terminal','Bu beceriyi kur, SKILL.md dosyasını oku ve hazır olduğunu doğrula.','Kopyala','Node.js, npm ve Git gereklidir. Ardından aracı ve kurulum kapsamını seçin.','Metni elle kopyalayın'],
+ id:['Kirim ke Codex atau Claude Code','Terminal','Pasang skill ini, baca SKILL.md dan beri tahu saya jika sudah siap.','Salin','Memerlukan Node.js, npm, dan Git. Pilih agen dan cakupan instalasi.','Salin secara manual'],
+ 'ar-EG':['أرسل إلى Codex أو Claude Code','الطرفية','ثبّت هذه المهارة، واقرأ ملف SKILL.md وأخبرني إن كنت جاهزًا.','نسخ','تحتاج إلى Node.js وnpm وGit. اختر الوكيل ونطاق التثبيت.','انسخ النص يدويًا']
+}
+const installURL='https://github.com/doorlessai/stickman-video-director'
+const installShell='npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos'
+let terminal=!!document.querySelector('.pitch') && new URLSearchParams(location.search).get('install')!=='agent'
+const copyTimers=new WeakMap()
+function copyAction(btn,source,label){
+ const span=btn.querySelector('span')||btn
+ const inHero=btn.closest('.pitch')
+ const feedback=state=>{
+  if(!inHero)return
+  if(state)btn.dataset.result=state
+  else delete btn.dataset.result
+ }
+ feedback('')
+ clearTimeout(copyTimers.get(btn))
+ span.textContent=label
+ btn.onclick=async function copy(){
+  const value=source.value??source.textContent
+  let copied=false
+  try{await navigator.clipboard.writeText(value);copied=true}
+  catch{
+   if(source.select)source.select()
+   else{const r=document.createRange();r.selectNodeContents(source);getSelection().removeAllRanges();getSelection().addRange(r)}
+   try{copied=document.execCommand('copy')}catch{}
+  }
+  if(btn.onclick!==copy)return
+  clearTimeout(copyTimers.get(btn))
+  feedback(copied?'ok':'error')
+  span.textContent=copied?words[lang][10]:installLabels[lang][5]
+  copyTimers.set(btn,setTimeout(()=>{span.textContent=label;feedback('')},2000))
+ }
+}
+function paintSetup(){
+ const l=installLabels[lang], box=$('installText')
+ $('install').setAttribute('aria-label',words[lang][3])
+ ;['agentMode','shellMode'].forEach((id,i)=>{
+   const b=$(id)
+   b.querySelector('span').textContent=l[i]
+   b.setAttribute('aria-pressed',Number(terminal)===i)
+   b.onclick=()=>{terminal=i===1;paintSetup()}
+ })
+ box.dir=terminal?'ltr':'auto'
+ box.replaceChildren(terminal?installShell:l[2]+'\n')
+ if(terminal && box.closest('.pitch')){
+   const parts=installShell.split(' ')
+   const cmd=parts.slice(0,3).join(' '),[repo,flag,skill]=parts.slice(3)
+   const token=(cls,text)=>{const el=document.createElement('span');el.className=cls;el.textContent=text;return el}
+   const arg=token('arg','')
+   arg.append(token('flag',flag),' '+skill)
+   box.replaceChildren(token('cli',cmd),' ',token('repo',repo),' ',arg)
+ }
+ if(!terminal){
+   const url=add(box,'bdi',''),split=installURL.lastIndexOf('/')+1
+   url.dir='ltr'
+   url.append(installURL.slice(0,split),document.createElement('wbr'),installURL.slice(split))
+ }
+ const hint=document.querySelector('#setupStep [data-k="6"]')
+ if(hint)hint.hidden=terminal
+ $('shellNote').hidden=!terminal
+ const note=$('shellNote')
+ note.textContent=l[4]
+ if(lang==='zh' && box.closest('.pitch')){
+   const split=l[4].indexOf('。')+1
+   const next=document.createElement('span')
+   next.textContent=l[4].slice(split)
+   note.replaceChildren(l[4].slice(0,split),next)
+ }
+ $('install').classList.toggle('shell',terminal)
+ copyAction($('getInstall'),box,l[3])
+ $('getInstall').title=terminal?words[lang][13]:words[lang][9]
+}
+
+const localized={
+ en:["Your story.", ["Starring ", "stick figures"], ".",'Setup guide','MIT · Open source','Watch trailer','Video models','Code animation','YouTube-inspired','Inspired by'],
+ zh:["你写故事", ["", "火柴人"], "来演",'安装指南','MIT 开源','播放宣传片','视频模型','代码动画','爆款复刻','灵感来自'],
+ ja:["あなたの物語を、", ["", "棒人間"], "が演じる。",'導入ガイド','MIT · オープンソース','紹介動画','動画モデル','コードアニメ','人気動画風','着想元'],
+ ko:["당신의 이야기,", ["", "스틱맨"], "이 연기해요.",'설치 가이드','MIT · 오픈 소스','예고편 보기','동영상 모델','코드 애니메이션','인기 영상 스타일','영감'],
+ fr:["Votre histoire.", ["Avec des ", "stickmen"], ".",'Guide d’installation','MIT · Open source','Voir la bande-annonce','Modèles vidéo','Animation par code','Inspirés de YouTube','Inspiré de'],
+ 'pt-BR':["Sua história.", ["Estrelando ", "stickmen"], ".",'Guia de instalação','MIT · Código aberto','Ver trailer','Modelos de vídeo','Animação por código','Inspirados no YouTube','Inspiração'],
+ es:["Tu historia.", ["Con ", "muñecos de palo"], ".",'Guía de instalación','MIT · Código abierto','Ver tráiler','Modelos de vídeo','Animación con código','Inspirados en YouTube','Inspirado en'],
+ id:["Ceritamu.", ["", "Stickman"], " bintangnya.",'Panduan instalasi','MIT · Sumber terbuka','Putar trailer','Model video','Animasi kode','Inspirasi YouTube','Terinspirasi oleh'],
+ tr:["Senin hikâyen.", ["Başrolde ", "çöp adam"], ".",'Kurulum rehberi','MIT · Açık kaynak','Fragmanı izle','Video modelleri','Kodla animasyon','YouTube esintileri','İlham kaynağı'],
+ 'ar-EG':["قصتك،", ["بطولة ", "شخصيات العصا"], ".",'دليل التثبيت','MIT · مفتوح المصدر','شاهد العرض','نماذج الفيديو','رسوم بالبرمجة','بإلهام من يوتيوب','مستوحى من']
+}
+const lessons={
+ en:['Your first video','Install the skill','Choose a workflow','Try a short story','Make the thumbnail','More guides','Send the message below to an agent that can edit files and run commands. Wait for it to confirm it has read SKILL.md.','Installation timed out? See manual installation and troubleshooting','Generate one clip at a time from storyboard prompts. Choose this for cinematic shots. Video model fees may apply.','Animate layers with code and render locally. Choose this for precise edits. Some styles need generated artwork.','YouTube-inspired groups styles from both workflows. Open a sample to see the channel that inspired it.','Try the same story in A3 or B1. Pick one and send the prompt in the chat where you installed the skill.','Once you approve the video, choose a layout and art style. Copy the thumbnail prompt back into the same chat.','A little stick figure mistakes its shadow for a monster, then teaches it to dance.','Start with a storyboard. After approval, give me a video prompt for each shot.','Check the rendering tools and show me the storyboard. After approval, render a preview with sound locally.'],
+ zh:['做出第一条动画','安装 Skill','选择制作方式','试做一个小故事','制作视频封面','延伸阅读','把下面这段话发给能读写文件、运行命令的助手。等它确认已读完 SKILL.md，再开始选画风。','安装超时？查看手动安装和排障方法','适合有电影感的镜头。先确认分镜，再用视频模型逐镜生成素材。模型可能另行收费。','适合需要反复微调的动作和节奏。用代码驱动分层动画，在本地渲染。部分画风还需要生成美术素材。','「爆款复刻」汇集了两种方式中有频道灵感来源的画风。点开样片就能看到对应频道。','同一个故事可以拍成两种画风。选一个示例，把提示词发到刚才安装 Skill 的对话里。','成片确认后，去缩略图库选构图和画风。把复制的封面提示词发回同一个对话，就能接着制作。','小火柴人把自己的影子当成了怪物，最后却教会了它跳舞。','先给我分镜，等我确认后再逐镜提供视频生成提示词。','先检查本地渲染环境并给我分镜。等我确认后，在本地渲染一段带声音的预览。'],
+ ja:['最初のアニメを作る','スキルをインストール','制作方法を選ぶ','短い物語で試す','サムネイルを作る','関連ガイド','ファイル操作とコマンド実行が可能なエージェントに下の文を送ります。SKILL.md の確認が終わるまで待ちます。','インストールの問題と手動での導入方法','映画のような映像に。絵コンテを確認したら動画モデルでカットごとに生成します。利用料がかかる場合があります。','動きやタイミングを細かく調整するなら、コードでレイヤーを動かしローカルでレンダリングします。一部のスタイルには画像生成も必要です。','YouTube に着想を得たスタイルは両方にあります。作例を開くと参考チャンネルがわかります。','同じ物語を A3 と B1 で試せます。どちらかの指示をインストール時のチャットに送ります。','完成後、レイアウトと画風を選び、サムネイル用の指示を同じチャットに貼り付けます。','小さな棒人間が自分の影を怪物と勘違いし、最後には影にダンスを教えます。','まず絵コンテを見せてください。承認後に各カットの動画生成プロンプトを作ってください。','ローカル環境を確認し、絵コンテを見せてください。承認後、音声付きプレビューをローカルで作成してください。'],
+ ko:['첫 애니메이션 만들기','스킬 설치','제작 방식 선택','짧은 이야기로 연습','썸네일 만들기','관련 가이드','파일을 수정하고 명령을 실행할 수 있는 에이전트에 아래 메시지를 보내세요. SKILL.md를 읽었다는 답을 기다리세요.','수동 설치와 오류 해결 방법','영화 같은 장면에 적합합니다. 콘티를 확인하고 영상 모델로 한 컷씩 만듭니다. 모델 비용이 발생할 수 있습니다.','움직임과 타이밍을 세밀하게 조정할 때 적합합니다. 코드로 레이어를 움직이고 로컬에서 렌더링합니다. 일부 스타일에는 이미지 생성이 필요합니다.','YouTube에서 영감을 받은 스타일은 두 방식 모두에 있습니다. 예시에서 참고 채널을 확인하세요.','A3와 B1 중 하나를 골라 설치할 때 쓴 대화에 프롬프트를 보내세요.','완성한 뒤 레이아웃과 그림체를 선택하고 썸네일 프롬프트를 같은 대화에 붙여 넣으세요.','작은 졸라맨이 자기 그림자를 괴물로 착각하다가 결국 춤을 가르쳐 줍니다.','먼저 콘티를 보여 주세요. 승인 후 각 장면의 영상 생성 프롬프트를 작성해 주세요.','렌더링 환경을 확인하고 콘티를 보여 주세요. 승인 후 소리가 있는 미리보기를 로컬에서 렌더링해 주세요.'],
+ fr:['Votre première animation','Installer le skill','Choisir une méthode','Tester une petite histoire','Créer la miniature','Pour aller plus loin','Envoyez ce texte à un agent capable de modifier des fichiers et de lancer des commandes. Attendez sa confirmation de lecture de SKILL.md.','Installation manuelle et dépannage','Pour un rendu cinéma, validez le storyboard puis générez chaque plan avec un modèle vidéo. Des frais peuvent s’appliquer.','Pour régler le rythme et les gestes, animez des calques par code et faites le rendu en local. Certains styles exigent des images générées.','La sélection inspirée de YouTube réunit les deux méthodes. Ouvrez un extrait pour voir la chaîne de référence.','Choisissez A3 ou B1 et envoyez le prompt dans la conversation utilisée pour l’installation.','Après validation, choisissez la composition et le style de la miniature. Collez le prompt dans la même conversation.','Un petit bonhomme prend son ombre pour un monstre, puis lui apprend à danser.','Propose un storyboard. Après validation, prépare un prompt vidéo pour chaque plan.','Vérifie les outils de rendu et présente le storyboard. Après validation, génère un aperçu sonore en local.'],
+ es:['Tu primera animación','Instala la skill','Elige un método','Prueba una historia','Crea la miniatura','Más guías','Envía este mensaje a un agente que pueda editar archivos y ejecutar comandos. Espera a que confirme la lectura de SKILL.md.','Instalación manual y solución de problemas','Para escenas de cine, aprueba el guion gráfico y genera cada plano con un modelo de vídeo. Puede tener coste.','Para controlar el ritmo y los gestos, anima capas con código y renderiza en local. Algunos estilos requieren generar imágenes.','Los estilos inspirados en YouTube incluyen ambos métodos. Abre un ejemplo para ver el canal de referencia.','Elige A3 o B1 y envía el prompt al chat que usaste para la instalación.','Tras aprobar el vídeo, elige la composición y el estilo de la miniatura. Pega el prompt en el mismo chat.','Un pequeño monigote confunde su sombra con un monstruo y acaba enseñándole a bailar.','Muéstrame el guion gráfico. Tras mi aprobación, crea un prompt de vídeo por plano.','Revisa las herramientas y muéstrame el guion gráfico. Tras mi aprobación, renderiza una vista previa con sonido en local.'],
+ 'pt-BR':['Sua primeira animação','Instale a skill','Escolha um método','Teste uma história','Crie a miniatura','Outros guias','Envie o texto a um agente que possa editar arquivos e executar comandos. Aguarde a confirmação da leitura de SKILL.md.','Instalação manual e solução de problemas','Para cenas de cinema, aprove o storyboard e gere cada tomada com um modelo de vídeo. Pode haver custos.','Para ajustar os gestos e o ritmo, anime camadas com código e renderize localmente. Alguns estilos exigem imagens geradas.','A seleção inspirada no YouTube reúne os dois métodos. Abra um exemplo para ver o canal de referência.','Escolha A3 ou B1 e envie o prompt na conversa da instalação.','Depois de aprovar o vídeo, escolha o layout e o estilo da miniatura. Cole o prompt na mesma conversa.','Um bonequinho confunde a própria sombra com um monstro e acaba ensinando a sombra a dançar.','Mostre o storyboard. Após minha aprovação, crie um prompt de vídeo para cada tomada.','Confira as ferramentas e mostre o storyboard. Após minha aprovação, renderize uma prévia com som localmente.'],
+ id:['Animasi pertamamu','Pasang skill','Pilih metode','Coba cerita singkat','Buat thumbnail','Panduan lainnya','Kirim pesan ini ke agen yang dapat menyunting berkas dan menjalankan perintah. Tunggu konfirmasi bahwa SKILL.md sudah dibaca.','Pemasangan manual dan pemecahan masalah','Untuk tampilan sinematik, setujui papan cerita lalu buat tiap adegan dengan model video. Biaya mungkin berlaku.','Untuk mengatur gerak dan tempo, gerakkan lapisan dengan kode dan render secara lokal. Beberapa gaya perlu gambar buatan AI.','Koleksi yang terinspirasi YouTube mencakup kedua metode. Buka contoh untuk melihat kanal rujukan.','Pilih A3 atau B1 lalu kirim prompt ke percakapan saat memasang skill.','Setelah video disetujui, pilih tata letak dan gaya thumbnail. Tempel prompt ke percakapan yang sama.','Sesosok manusia lidi kecil mengira bayangannya monster, lalu mengajarinya menari.','Tampilkan papan cerita. Setelah saya setujui, buat prompt video untuk tiap adegan.','Periksa alat render dan tampilkan papan cerita. Setelah saya setujui, render pratinjau dengan suara secara lokal.'],
+ tr:['İlk animasyonunuz','Beceriyi kurun','Yöntem seçin','Kısa bir öykü deneyin','Küçük resmi hazırlayın','Diğer kılavuzlar','Aşağıdaki mesajı dosya düzenleyebilen ve komut çalıştırabilen bir araca gönderin. SKILL.md dosyasını okuduğunu onaylamasını bekleyin.','Elle kurulum ve sorun giderme','Sinematik sahneler için taslağı onaylayın, ardından her planı video modeliyle üretin. Ücret gerekebilir.','Hareketleri ve zamanlamayı ayarlamak için katmanları kodla canlandırıp yerel olarak işleyin. Bazı stiller görsel üretimi gerektirir.','YouTube’dan ilham alan seçkide iki yöntem de var. Kaynak kanalı görmek için örneği açın.','A3 veya B1 seçip istemi kurulum sohbetine gönderin.','Videoyu onaylayınca küçük resim düzenini ve stilini seçin. İstemi aynı sohbete yapıştırın.','Küçük bir çöp adam gölgesini canavar sanır, sonra ona dans etmeyi öğretir.','Önce taslağı göster. Onayımın ardından her plan için video istemi hazırla.','Araçları kontrol edip taslağı göster. Onayımın ardından sesli önizlemeyi yerel olarak oluştur.'],
+ 'ar-EG':['أوّل رسوم متحركة لك','تثبيت المهارة','اختيار طريقة العمل','تجربة قصة قصيرة','إنشاء صورة مصغّرة','أدلة إضافية','أرسل النص التالي إلى وكيل يمكنه تعديل الملفات وتشغيل الأوامر. انتظر تأكيده أنه قرأ ملف SKILL.md.','التثبيت اليدوي وحلّ المشكلات','للقطات السينمائية، راجع مخطط المشاهد ثم أنشئ كل لقطة بنموذج فيديو. قد تُفرض رسوم.','لضبط الحركات والتوقيت بدقة، حرّك الطبقات بالبرمجة وأنتج الفيديو محليًا. تتطلب بعض الأنماط توليد صور.','تشمل مجموعة الأنماط المستوحاة من يوتيوب الطريقتين. افتح المثال لمعرفة القناة التي ألهمت النمط.','اختر A3 أو B1 وأرسل التعليمات في محادثة التثبيت نفسها.','بعد الموافقة على الفيديو، اختر تصميم الصورة المصغّرة وأسلوب الرسم والصق التعليمات في المحادثة نفسها.','تظن شخصية عصوية صغيرة أن ظلها وحش، ثم تعلّمه الرقص.','اعرض مخطط المشاهد أولًا. بعد موافقتي، اكتب تعليمات توليد الفيديو لكل لقطة.','تحقّق من أدوات الإنتاج واعرض مخطط المشاهد. بعد موافقتي، أنشئ معاينة محلية بالصوت.']
+}
+const afterStory={
+ zh:['拿到逐镜提示词后，先用视频模型低分辨率试做第一镜。满意后再生成其余镜头，把素材交给助手剪辑、配音和加字幕。','看预览时，检查影子有没有跟上人物动作。要改某一段，可以直接说「只改第 8 到 12 秒，让影子慢半拍，其余镜头和声音保持不变」。'],
+ en:['Test the first prompt at low resolution in your video model. If the shot works, generate the rest and give the clips to your agent for editing, audio and captions.','Check how the shadow moves. Try a precise edit such as “In seconds 8–12, make the shadow lag by half a beat. Keep all other shots and audio.”'],
+ ja:['まず最初のカットを低解像度で試します。良ければ残りを生成し、編集と音声、字幕をエージェントに依頼します。','影の動きを確認し、「8～12秒だけ影を半拍遅らせ、他のカットと音はそのまま」と指示できます。'],
+ ko:['첫 장면을 저해상도로 시험하세요. 마음에 들면 나머지 장면을 만들고 에이전트에 편집과 소리, 자막을 맡기세요.','그림자를 확인하고 “8~12초에서만 그림자를 반 박자 늦추고 다른 장면과 소리는 유지해 줘”라고 요청해 보세요.'],
+ es:['Prueba el primer plano en baja resolución. Si funciona, genera los demás y pide al agente que añada el montaje, el sonido y los subtítulos.','Revisa la sombra. Prueba a pedir «Del segundo 8 al 12, retrasa la sombra medio tiempo. Conserva los demás planos y el audio».'],
+ fr:['Testez le premier plan en basse résolution. Si le résultat vous plaît, générez les autres et confiez le montage, le son et les sous-titres à l’agent.','Observez l’ombre. Essayez « De 8 à 12 secondes, décale l’ombre d’un demi-temps. Garde les autres plans et le son. »'],
+ 'pt-BR':['Teste a primeira tomada em baixa resolução. Se gostar, gere as demais e peça ao agente a edição, o áudio e as legendas.','Observe a sombra e peça “Entre 8 e 12 segundos, atrase a sombra em meio tempo. Mantenha as outras cenas e o áudio.”'],
+ id:['Uji adegan pertama dengan resolusi rendah. Jika sudah sesuai, buat sisanya dan minta agen menyunting, menata suara, dan menambahkan takarir.','Perhatikan bayangannya. Coba minta “Pada detik 8–12, buat bayangan terlambat setengah ketukan. Pertahankan adegan lain dan audio.”'],
+ tr:['İlk planı düşük çözünürlükte deneyin. Beğenirseniz diğerlerini üretip kurgu, ses ve altyazı için araca gönderin.','Gölgeyi izleyin. “8–12. saniyelerde gölgeyi yarım vuruş geciktir. Diğer planları ve sesi koru.” demeyi deneyin.'],
+ 'ar-EG':['جرّب اللقطة الأولى بدقة منخفضة. إن أعجبتك، أنشئ باقي اللقطات واطلب من الوكيل المونتاج وإضافة الصوت والترجمة.','راقب حركة الظل. جرّب أن تطلب «بين الثانية 8 و12، أخّر الظل نصف إيقاع مع إبقاء بقية اللقطات والصوت كما هي».']
+}
+let example=0,part=''
+const chapters=[...document.querySelectorAll('aside a[data-part]')]
+function storyPrompt(){
+ const key=example?'B1':'A3', l=lessons[lang]
+ $('afterStory').textContent=afterStory[lang][example]
+ const detail=lang==='zh'?'请用 Stickman Video Director 的 '+key+' 画风做一条 20 秒的横屏动画（16:9）。':lang==='en'?'Make a 20-second 16:9 animation in Stickman Video Director, style '+key+'.':'Stickman Video Director · '+key+' · 16:9 · 20 s'
+ $('storyExample').textContent=detail+'\n'+l[13]+'\n'+l[14+example]
+ copyAction($('copyExample'),$('storyExample'),words[lang][9])
+ ;['sampleA','sampleB'].forEach((id,i)=>{
+   $(id).setAttribute('aria-pressed',i===example)
+   $(id).onclick=()=>{example=i;storyPrompt()}
+ })
+}
+function markPart(id){
+ if(['zh','en'].includes(lang) && id==='resources')id='cover'
+ chapters.forEach(a=>{
+  if(a.dataset.part===id)a.setAttribute('aria-current','location')
+  else a.removeAttribute('aria-current')
+ })
+}
+function render(){
+ ui=strings[lang]
+ document.documentElement.lang=lang==='zh'?'zh-CN':lang
+ document.documentElement.dir=lang==='ar-EG'?'rtl':'ltr'
+ paintLanguages();updateNav(lang);paintSetup()
+ document.title=lessons[lang][0]+' | Stickman Video Director'
+ document.querySelectorAll('[data-k]').forEach(n=>n.textContent=lessons[lang][n.dataset.k])
+ chapters.forEach(a=>a.href='#'+lang+'/'+a.dataset.part)
+ ;['A3','B1'].forEach((key,i)=>{
+   const a=$(i?'codeSample':'modelSample')
+   a.href='../../index.html#'+lang+'/'+key
+   a.querySelector('strong').textContent=key+' · '+localized[lang][6+i]+' ↗'
+   $(i?'sampleB':'sampleA').textContent=key+' · '+(ui.styles?.[key]||styles[key][lang==='zh'?1:0])
+ })
+ $('thumbNext').href='../../thumbnails/index.html#'+lang
+ $('thumbNext').querySelector('span').textContent=words[lang][1]+' ↗'
+ document.querySelectorAll('.archive a[href^="#"]').forEach(a=>{a.href='#'+lang+'/'+a.hash.split('/').pop().replace(/^#/,'')})
+ storyPrompt()
+ paintGuide()
+ document.querySelectorAll('#resourcesStep article').forEach(article=>article.prepend(article.querySelector(lang==='zh'?'[lang="zh-CN"]':'[lang="en"]')))
+}
+function syncAddress(){history.replaceState(null,'','#'+lang+(part?'/'+part:''))}
+function followGuide(){
+ const [tag,k]=location.hash.slice(1).split('/')
+ const legacy=document.getElementById(k||tag)
+ const reference=legacy?.matches('.archive > details > section')?legacy:null
+ part=reference?'resources':chapters.find(a=>a.dataset.part===k)?.dataset.part||''
+ lang=languageOf(tag)||'zh'
+ render();markPart(part||'setup')
+ if(reference){
+   reference.parentElement.open=true
+   reference.parentElement.scrollIntoView({block:'start'})
+ }
+ else if(part && part!=='setup')$(part+'Step').scrollIntoView()
+ else scrollTo(0,0)
+}
+addEventListener('hashchange',followGuide)
+addEventListener('scroll',()=>{
+ let visible=chapters.filter(a=>$(a.dataset.part+'Step').getClientRects().length && $(a.dataset.part+'Step').getBoundingClientRect().top<innerHeight*.28).pop()
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-2){
+   const selected=chapters.find(a=>a.dataset.part===part)
+   visible=selected&&$(part+'Step').getBoundingClientRect().top>=0?selected:chapters.at(-1)
+ }
+ markPart(visible?.dataset.part||'setup')
+},{passive:true})
+const paintGuide=(()=>{
+ let custom=false
+ const story=$('sgStory'),style=$('sgStyle'),ratio=$('sgRatio'),length=$('sgLength')
+ const cards=[...document.querySelectorAll('[data-pick]')]
+ const set=(id,value)=>{$(id).textContent=value}
+ const list=(id,rows)=>$(id).replaceChildren(...rows.map(([when,desc])=>{
+   const li=document.createElement('li'),t=document.createElement('i'),d=document.createElement('span')
+   t.textContent=when;d.textContent=desc;li.append(t,d);return li
+ }))
+ function paint(){
+  if(!['zh','en'].includes(lang))return
+  const cn=lang==='zh', tr=(zh,en)=>cn?zh:en
+  const copy=(id,v)=>{set(id,v);copyAction($(id+'Copy'),$(id),words[lang][9])}
+  const k=style.value,a=k==='A3',b=k==='B1',r=ratio.value,portrait=r==='9:16',sec=+length.value
+  const select=(x,y,z)=>a?x:b?y:z
+  const title=tr('选择画风','Choose a style')
+  for(const [n,value] of [[2,title],[3,tr('把故事拆成分镜','Plan your shots')]]){
+   document.querySelectorAll('[data-k="'+n+'"]').forEach(el=>el.textContent=value)
+  }
+  cards.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.pick===k)))
+  document.querySelectorAll('[data-demo]').forEach(link=>link.hash=lang+'/'+link.dataset.demo)
+  $('sgNext').href='#'+lang+'/story'
+  set('sgNext',tr('用 '+k+' 试做一个故事 →','Try a story in '+k+' →'))
+  copy('sgCheck',tr('只检查环境。告诉我 directing-stickman-videos 的 SKILL.md 在哪里，能否读取 '+k+' 的画风规范，以及本机还缺哪些依赖。不要开始制作。','Check setup only. Locate SKILL.md for directing-stickman-videos, verify access to the '+k+' guide and list any missing dependencies. Do not start production.'))
+  const example=select(
+   tr('洞穴人举着火把，看见墙上一只巨兽。他吓得举手投降，巨兽竟然也举起了手。','A cave dweller lifts a torch and sees a beast on the wall. He raises his hands in surrender. So does the beast.'),
+   tr('小火柴人想过河，却只有一支笔。他画了三次船，最后才发现，一条线就能变成桥。','A stick figure needs to cross a river with only a pen. After three tries at drawing a boat, one line becomes a bridge.'),
+   tr('他在车站刷手机，没注意到天边的晚霞。屏幕没电的那一刻，他在黑色玻璃里看见了落日。','At a bus stop he scrolls past the sunset. When his phone dies, the black screen catches the last orange light.'))
+  if(!custom)story.value=example
+  const own=custom&&!!story.value.trim()&&story.value.trim()!==example
+  const sound=select(tr('动作和音效','Action and sound effects'),tr('旁白与单行字幕','Voice and one-line captions'),tr('环境声与短字幕','Ambience and captions'))
+  set('sgSound',k+' · '+sound)
+  set('sgPlan',own?tr('建议分镜结构','Suggested structure'):tr('示例分镜','Example shots'))
+  const cuts=[0,Math.round(sec*.25),Math.round(sec*.7),sec]
+  const beats=own?tr(['开场就让观众看到主角要做什么。','挑一个动作说明阻碍，给主角一次清楚的反应。','用一个能看见的结果收尾，保留原稿的结论。'],['Show the goal in the opening frame.','Show one obstacle and the character’s reaction.','End on a visible result that preserves the original ending.']):
+   select(
+    tr(['火把靠近石壁，带角的黑影突然变大。','洞穴人丢下木棒，双手慢慢举过头顶。影子跟着动。','他试探着扭一下腰，巨兽也扭腰。拉远，露出他头上的兽角。'],['A horned shadow grows in the torchlight.','He drops his club and raises his hands. The shadow follows.','He wiggles. So does the beast. Pull back to reveal the horns on his head.']),
+    tr(['先画出河和对岸的旗子，主角在岸边停步。','三只小船一只接一只沉下去。他看看手里快没墨的笔。','说到“一条线”时，笔尖从这岸划到对岸。他踩上去，走到旗子旁。'],['Draw the river and a flag across the water. The figure stops.','Three sketched boats sink in turn. He studies the nearly empty pen.','On “one line,” draw from bank to bank. He walks across to the flag.']),
+    tr(['车站灯刚亮，主角低头，拇指不断向上滑。','电量耗尽，屏幕熄灭。滑动停下，留下远处的车声。','余晖落在黑屏上。他抬起头，放下手机，在暖色里停一拍。'],['The bus stop lights up. His thumb keeps scrolling.','The battery dies. His thumb freezes. Traffic continues in the distance.','Sunset glows on the screen. He looks up and lowers the phone. Hold the warm light.']))
+  list('sgBeats',beats.map((v,i)=>[cuts[i]+'–'+cuts[i+1]+' s',v]))
+  const frame=portrait?tr('竖屏从一开始就按 9:16 构图，关键动作靠中，给底部界面留空间。','Compose vertically from the start. Keep key gestures centered and clear of bottom controls.'):tr('横屏用左右空间交代人物和目标的位置，保持运动方向一致。','Use the width to establish the character and goal. Keep screen direction consistent.')
+  set('sgFrame',frame+tr(' 时间仅供参考，已有录音时按实际语速调整。',' Timing is a starting point. Follow the actual recording when supplied.'))
+  const policy=select(
+   tr('用动作和音效讲清故事，无旁白。标出光源、角色造型与前后镜头衔接。','Tell it with action and sound effects, without narration. Track light, character design and continuity.'),
+   tr('用中文旁白和单行手写字幕，每次只揭示一个变化。先给旁白稿和动作对应表，等我选定声音。','Use English narration and single-line handwritten captions. Reveal one change at a time. Map each line to an action and wait for voice selection.'),
+   tr('不加旁白。用人物小动作、环境声和音乐推进情绪，中文短字幕按意群出现，最多两行。','No narration. Use gestures, ambience and music. Time brief English captions to meaningful beats, at most two lines.'))
+  const ref=k+' · '+r+' · '+sec+' s'
+  copy('sgFirst',[tr('用 Stickman Video Director 做一条动画，目标为 ','Plan a Stickman Video Director animation for ')+ref,
+   story.value.trim()||example,
+   tr('参考节奏','Suggested beats')+' · '+beats.map((v,i)=>cuts[i]+'–'+cuts[i+1]+' s '+v).join(' '),
+   frame,policy,
+   tr('先给我角色设定和三段分镜，每段写时间、动作、景别和声音。时长不合适先告诉我。等我确认，先不渲染，不调用付费服务。','Start with a character sheet and three beats with timing, action, framing and sound. Flag timing conflicts. Wait for approval before rendering or using paid services.')].join('\n'))
+  copy('sgKeep',tr('原稿逐字保留，时长冲突先问我。\n以附件角色图为准，固定轮廓、比例和服装。\n如附有录音，以它替代默认声音方案，按实际停顿对齐动作与字幕，不重新配音。','Preserve my script verbatim and flag any timing conflict.\nMatch the attached character sheet for silhouette, proportions and wardrobe.\nIf attached, my recording overrides the default audio plan. Align actions and captions to its pauses without regenerating speech.'))
+  set('sgReview',a?tr('确认分镜后，先拿到逐镜提示词。选动作最难的一镜在视频模型里试做，确认平台、费用和效果后再继续。','After storyboard approval, get the shot prompts. Check the model and cost before testing the hardest shot. Review the result before continuing.'):tr('分镜确认后，把下面这段发回原对话。先看最难的一镜，再决定是否做完整预览。','After approving the storyboard, send this in the same chat. Check the hardest shot before requesting a full preview.'))
+  copy('sgTry',ref+'\n'+select(
+   tr('分镜已确认。请逐镜写出可独立使用的视频提示词，重复角色特征，说明动作、光线、运镜和结尾姿势。推荐一镜试做，先停在提示词。','Storyboard approved. Write self-contained video prompts for each shot. Repeat character details, action, lighting, camera and end pose. Recommend a test shot and stop at the prompts.'),
+   tr('分镜已确认。对照同画幅 B1 样片，先给关键帧。确认旁白后按原速音频做一个动作预览，发我带字幕的片段和文件路径。缺声音先问我。','Storyboard approved. Match the B1 reference for this aspect ratio. Show keyframes first. After voice approval, time one captioned action preview to full-speed audio and share the file path. Ask if voice is missing.'),
+   tr('分镜已确认。先用同画幅 B10 样片核对色调，试做一段包含动作、停顿和环境声的预览。发我关键帧和本地路径，不加旁白。','Storyboard approved. Match the B10 reference for this format. Preview one gesture, pause and ambient sound. Share keyframes and a local path. No voiceover.')))
+  list('sgChecks',[
+   [tr('定格','Pause'),tr('并排看首帧和末帧。头身比例、服装和手里的道具有没有变？','Compare first and last frames. Check proportions, clothing and props.')],
+   [tr('原速','Play 1×'),select(tr('注意光源和影子方向，动作接点有没有突然跳位？','Check the light and shadow direction across cuts.'),tr('每句关键词响起时，对应的线条是否刚好出现？字幕是否一行读完？','Does each mark appear on its cue? Does each caption fit on one line?'),tr('动作停下后有没有留出一拍？关掉声音还能看懂情绪变化吗？','Is there a beat after the gesture? Does the mood change read on mute?'))],
+   [tr('小屏','Phone'),portrait?tr('缩到手机大小，检查脸、手和字幕是否被底部按钮挡住。','Check faces, hands and captions against the bottom controls.'):tr('缩小画面，检查细线是否还能看清，动作和字幕是否互相遮挡。','Check fine lines and make sure captions leave the action visible.')]])
+  copy('sgFix',tr('只调整第二镜。让主角先停一下再做关键动作，总时长不变。保留角色、已通过的声音和其他镜头，只给我修改前后的对比。','Change shot two only. Add a pause before the key action without changing the shot length. Preserve the character, approved audio and other shots. Show a before and after.'))
+  set('sgHelp',a?tr('只拿到提示词时，先确认视频模型是否已生成素材。把生成的片段按镜号放进项目，再交给助手剪辑。','If you only have prompts, check that your model produced clips. Place the clips in your project in shot order before editing.'):tr('没有预览时先查最后生成的文件和渲染日志。字幕越到后面越慢时，核对原始录音时长、帧率和字幕时间轴。','For a missing preview, check the last output and render log. For growing drift, compare audio duration, frame rate and caption timing.'))
+  copy('sgDiag',tr('请只诊断。告诉我最后成功的一步、已有文件路径、失败原因和最小修复方案。先不要重跑全片或再次调用付费服务。','Diagnose only. List the last successful step, existing files, cause of failure and smallest fix. Do not rerun the full job or retry paid calls.'))
+  copy('sgFinal',tr('单镜已确认。请用已确认的素材做 '+r+' 完整预览，缺素材或需付费先停下。等我看完并确认后再导出 MP4，检查能否播放、时长、声音与字幕，返回成片和可编辑工程路径。','Test shot approved. Make a full '+r+' preview from approved assets. Stop if assets are missing or payment is required. Wait for my review before exporting MP4. Check playback, duration, audio and captions. Return the video and editable project paths.'))
+  set('sgCoverHint',tr('先选构图，再选画风。比如用 T03 突出主角和障碍，保留悬念。封面可以单独改，不用重做视频。','Choose the layout and artwork separately. T03 highlights an obstacle without revealing the ending. Revise the cover independently.'))
+  copy('sgCover',tr('只做封面方案，保持原视频不变。根据已确认的 '+k+' 成片，推荐两种构图，分别给出主角动作、视觉冲突和一句短文案。标明对应镜头，不透露结局，先不要生图。','Plan thumbnails only. Leave the video unchanged. Based on the approved '+k+' edit, propose two layouts with a source shot, gesture, visual conflict and short hook. Keep the ending hidden. Do not generate images yet.'))
+ }
+ cards.forEach(btn=>btn.onclick=()=>{style.value=btn.dataset.pick;paint()})
+ for(const el of [style,ratio,length])el.onchange=paint
+ story.oninput=()=>{custom=true;paint()}
+ story.onblur=()=>{if(!story.value.trim()){custom=false;paint()}}
+ $('sgReset').onclick=()=>{custom=false;paint()}
+ return paint
+})()
+
+followGuide()
+</script></body></html>

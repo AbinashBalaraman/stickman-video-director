@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en" class="svd"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guides | Stickman Video Director</title>
-<meta name="description" content="Install Stickman Video Director in Codex or Claude Code, try a 20-second story with a video model or code animation, and create a thumbnail.">
+<title>Your first stickman video | Stickman Video Director</title>
+<meta name="description" content="Install the Skill, pick a style, preview a scene and export your first video.">
 <link rel="canonical" href="https://doorlessai.github.io/stickman-video-director/guides/">
 <link rel="icon" href="../gallery/icon.svg"><style>
 *{box-sizing:border-box}
@@ -625,6 +625,105 @@ html .showcase h1{margin-bottom:.29em}
 .manual [hidden]{display:none}
 .manual .lessons>section{scroll-margin-top:28px}
 .manual .trouble:hover{text-decoration:underline}
+</style><link rel="alternate" hreflang="en" href="https://doorlessai.github.io/stickman-video-director/guides/"><link rel="alternate" hreflang="zh-CN" href="https://doorlessai.github.io/stickman-video-director/zh/guides/"><link rel="alternate" hreflang="x-default" href="https://doorlessai.github.io/stickman-video-director/guides/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Your first stickman video", "description": "Install the Skill, pick a style, preview a scene and export your first video.", "inLanguage": "en", "mainEntityOfPage": "https://doorlessai.github.io/stickman-video-director/guides/"}</script><style>
+html:lang(zh) #resourcesStep article a[lang=en],html:not(:lang(zh)) #resourcesStep article a[lang="zh-CN"]{display:none}
+#resourcesStep article:last-of-type a{color:var(--brand);display:inline-block;border-bottom:1px solid currentColor}
+</style><style>html:not(:lang(en),:lang(zh)) .manual .sg,html:lang(zh) .sg-en,html:not(:lang(zh)) .sg-cn,
+html:is(:lang(en),:lang(zh)) .manual :is(.sg-old,.paths,[data-k="10"],aside a[data-part="resources"]){display:none}
+.manual .sg{--sg-rust:#b93d1c;overflow-wrap:anywhere}
+.manual .sg-fold{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.sg-fold summary{font-weight:630;font-size:15px;line-height:1.55;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none}
+.sg-fold summary::-webkit-details-marker{display:none}
+.sg-fold summary:after{content:'+';color:var(--sg-rust);font-size:21px}
+.sg-fold[open] summary:after{content:'−'}
+.manual .sg-fold p,.manual #sgCoverHint{margin-top:10px;font-size:15px}
+.sg-cards,.sg-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.sg-card{display:flex;flex-direction:column}
+.sg-card button{width:100%;font:inherit;text-align:start;color:var(--ink);display:block}
+.sg-card button img{border:1px solid var(--line);transition:transform .2s}
+.sg-card button:hover img{transform:translateY(-2px)}
+.sg-card strong{font-size:16px;display:block;margin:12px 0 6px;line-height:1.35}
+.sg-card b{font:700 14px ui-monospace,monospace;color:var(--sg-rust)}
+.sg-card button[aria-pressed=true] img{outline:2px solid var(--accent);outline-offset:3px}
+.sg-card button[aria-pressed=true] strong:after{content:" ✓";color:var(--sg-rust)}
+.manual .sg-card p,.manual .sg-note,.manual #sgFrame,.sg-card a,#sgSound{color:#50655f;font-size:14px;line-height:1.6}
+.manual .sg-card p{margin-bottom:9px}
+.sg-card a{margin-top:auto;align-self:flex-start;font-weight:650}
+.manual .sg-next{display:inline-block;color:var(--sg-rust);font-size:15px;font-weight:680;margin-top:14px}
+.manual .sg a:hover{text-decoration:underline;text-underline-offset:4px}
+.sg-tools label,.sg-line label,.sg-line strong{font-weight:660;font-size:15px}
+.sg-tools select,.sg textarea{box-sizing:border-box;display:block;width:100%;border:1px solid #cad2c9;border-radius:10px;background:#fffefa;color:var(--ink);font:inherit;font-weight:450;padding:11px;margin-top:7px}
+.sg textarea{resize:vertical;line-height:1.65;min-height:90px;padding:12px 15px;margin-bottom:7px}
+.sg-line{display:flex;flex-wrap:wrap;gap:5px 12px;justify-content:space-between;align-items:baseline;margin-top:22px}
+#sgReset{color:var(--sg-rust);font-size:14px;font-weight:620}
+.sg :is(button,textarea,select,summary,a):focus-visible{outline:2px solid #b23b15;outline-offset:3px}
+.sg ol{margin:9px 0 12px;padding:0;list-style:none}
+.sg li{display:grid;grid-template-columns:minmax(86px,16%) minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.65;font-size:15px}
+.sg li i{align-self:start;font:650 13px/1.8 ui-monospace,monospace;color:var(--sg-rust)}
+.sg li b{display:block}
+.manual .sg h3{margin:23px 0 10px;font-size:17px;line-height:1.4}
+.manual .sg-copy{align-items:start;margin:12px 0 0;line-height:1.7;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.sg-copy>div{min-width:0}
+@media(max-width:600px){
+ .sg-tools{gap:9px}.sg-tools select{padding:10px 5px;font-size:16px}
+ .sg-cards{display:flex;flex-direction:column;gap:20px}
+ .sg-card{display:grid;grid-template-columns:38% 1fr;gap:2px 15px;align-items:start}
+ .sg-card button{grid-row:1/3}.sg-card strong{font-size:14px;margin:9px 0 0}
+ .sg-card a{align-self:end}.manual .sg-card p{margin-bottom:4px}
+ .sg li,.manual .sg-copy{font-size:14px}.sg li{grid-template-columns:72px 1fr;gap:7px}
+ .sg li i{font-size:12px}.sg textarea{font-size:16px}.sg-copy .clip-btn{margin-inline-start:auto}
+}
+</style><style>/* Shared by the two guide editors only. Keep the system picker and keyboard behavior. */
+:is(.sg-tools,.builder .options) label {
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  min-width:0;
+  --field-inset:14px;
+}
+:is(.sg-tools,.builder .options) select {
+  box-sizing:border-box;
+  min-width:0;
+  height:46px;
+  padding:0 var(--field-inset);
+  line-height:1.4;
+}
+:is(.sg-tools,.builder .options) select:enabled { cursor:pointer }
+@supports selector(label:has(> select:enabled)) {
+  @media (forced-colors:none) {
+    :is(.sg-tools,.builder .options) select:enabled {
+      -webkit-appearance:none;
+      appearance:none;
+      padding-right:calc(var(--field-inset) + 23px);
+    }
+    :is(.sg-tools,.builder .options) label:has(>select:enabled)::after {
+      content:"";
+      pointer-events:none;
+      position:absolute;
+      right:calc(var(--field-inset) + 2px);
+      bottom:21px;
+      box-sizing:border-box;
+      width:8px;
+      height:8px;
+      border:solid currentColor;
+      border-width:0 1.6px 1.6px 0;
+      transform:rotate(45deg);
+    }
+  }
+}
+@media (max-width:600px) {
+  .sg-tools label { --field-inset:10px }
+}
+.builder { container-type:inline-size }
+@container (max-width:565px) {
+  .builder .options { grid-template-columns:repeat(2,minmax(0,1fr));gap:12px }
+  .builder .options label:last-child { grid-column:1/-1 }
+}
+@container (max-width:365px) {
+  .builder .options:lang(en) { grid-template-columns:minmax(0,1fr) }
+  .builder .options label { --field-inset:10px }
+}
 </style></head><body class="guide-page"><nav><a class="brand" aria-label="Stickman Video Director">
   <svg viewBox="0 0 54 52" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
     <g transform="rotate(-5 26 27)" stroke="#18342f">
@@ -655,13 +754,14 @@ html .showcase h1{margin-bottom:.29em}
   <a data-part="setup"><i>01</i><span data-k="1">Install the skill</span></a>
   <a data-part="style"><i>02</i><span data-k="2">Choose a workflow</span></a>
   <a data-part="story"><i>03</i><span data-k="3">Try a short story</span></a>
-  <a data-part="cover"><i>04</i><span data-k="4">Make the thumbnail</span></a>
+  <a class="sg" data-part="review" href="#en/review"><i>04</i><span class="sg-cn">预览与导出</span><span class="sg-en">Review and export</span></a>
+  <a data-part="cover"><i><span class="sg-old">04</span><span class="sg">05</span></i><span data-k="4">Make the thumbnail</span></a>
   <a data-part="resources"><i>05</i><span data-k="5">More guides</span></a>
  </aside>
  <div class="lessons">
   <section id="setupStep">
    <h2><i>01</i><span data-k="1">Install the skill</span></h2>
-   <p data-k="6">Send this message to an agent that can edit files and run commands. Wait for it to confirm it has read SKILL.md.</p>
+   <p data-k="6">Send the message below to an agent that can edit files and run commands. Wait for it to confirm it has read SKILL.md.</p>
    <section class="starter" id="install" tabindex="-1">
  <div class="methods">
   <button id="agentMode" aria-pressed="true" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19l-2 2V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3zM8 9h8M8 13h5"/></svg><span>Send to Codex or Claude Code</span></button>
@@ -676,34 +776,56 @@ html .showcase h1{margin-bottom:.29em}
 </section>
 
    <a class="trouble" href="https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/references/installation-troubleshooting.md"><span data-k="7">Installation timed out? See manual installation and troubleshooting</span> ↗</a>
-  </section>
+  <div class="sg"><details class="sg-fold"><summary><span class="sg-cn">怎么知道装好了</span><span class="sg-en">How do I know it worked</span></summary><p><span class="sg-cn">两种安装方式任选一种。终端安装时选对助手和安装范围，再回到项目里打开新对话。请助手读出实际文件路径，并确认能找到你想用的画风。</span><span class="sg-en">Pick one method. If you use the terminal, select your agent and install scope, then open a new chat in your project. Ask it to locate the installed files and your style.</span></p><div class="snippet sg-copy"><div id="sgCheck" dir="auto"></div><button type="button" class="clip-btn" id="sgCheckCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div><p><span class="sg-cn">找不到 Skill 时先核对项目目录和安装范围。能读到文件但无法渲染时，让助手列出缺少的依赖，按当前画风补齐即可。</span><span class="sg-en">If the skill is missing, check the project folder and install scope. If the files are readable but rendering fails, check dependencies for the selected style.</span></p></details></div></section>
   <section id="styleStep">
    <h2><i>02</i><span data-k="2">Choose a workflow</span></h2>
-   <div class="paths">
-    <a id="modelSample" href="../index.html#en/A3"><img src="../gallery/A3.jpg" alt=""><strong>A · Video models</strong><p data-k="8">Generate clips from a storyboard with a video model. Model fees may apply.</p></a>
-    <a id="codeSample" href="../index.html#en/B1"><img src="../gallery/B1.jpg" alt=""><strong>B · Code animation</strong><p data-k="9">Render the animation locally with code. Some styles need generated artwork.</p></a>
+   <div class="sg"><p><span class="sg-cn">选一张图试用示例。切换画风时，自己填写的故事会保留。</span><span class="sg-en">Pick a style to try its example. Your own script stays in place when you switch styles.</span></p>
+    <div class="sg-cards"><div class="sg-card"><button type="button" data-pick="A3" aria-pressed="false"><img src="../gallery/A3.jpg" alt=""><strong><b>A3</b> <span class="sg-cn">史前洞穴</span><span class="sg-en">Prehistoric cave</span></strong></button><p><span class="sg-cn">用夸张动作讲笑话。先定分镜，再逐镜生成。视频模型可能收费。</span><span class="sg-en">Physical comedy. Approve the boards before generating clips in a video model. Charges may apply.</span></p><a data-demo="A3" target="_blank" rel="noopener" href="../index.html#en/A3"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div><div class="sg-card"><button type="button" data-pick="B1" aria-pressed="true"><img src="../gallery/B1.jpg" alt=""><strong><b>B1</b> <span class="sg-cn">极简手绘</span><span class="sg-en">Minimal line art</span></strong></button><p><span class="sg-cn">用旁白讲清一个道理。代码控制线条出现的时机，适合精调节奏。</span><span class="sg-en">Explain one idea with narration. Time each drawn line to the words that matter.</span></p><a data-demo="B1" target="_blank" rel="noopener" href="../index.html#en/B1"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div><div class="sg-card"><button type="button" data-pick="B10" aria-pressed="false"><img src="../gallery/B10.jpg" alt=""><strong><b>B10</b> <span class="sg-cn">生活哲思</span><span class="sg-en">Slice of life</span></strong></button><p><span class="sg-cn">用小动作表现情绪。默认不配旁白，用环境声和短字幕留出停顿。</span><span class="sg-en">Tell a quiet story through gesture, ambient sound and short captions. No narration by default.</span></p><a data-demo="B10" target="_blank" rel="noopener" href="../index.html#en/B10"><span class="sg-cn">看样片</span><span class="sg-en">Watch sample</span> ↗</a></div></div>
+    <p class="sg-note"><span class="sg-cn">A 系列使用视频模型。B 系列用代码在本地合成，部分画风还需要额外美术素材。爆款复刻是按灵感来源筛选的合集。</span><span class="sg-en">A styles use video models. B styles render locally with code and may need additional artwork. YouTube-inspired groups styles by their influences.</span></p>
+    <a class="sg-next" id="sgNext" href="#en/story"></a></div><div class="paths">
+    <a id="modelSample" href="../index.html#en/A3"><img src="../gallery/A3.jpg" alt=""><strong>A · Video models</strong><p data-k="8">Generate one clip at a time from storyboard prompts. Choose this for cinematic shots. Video model fees may apply.</p></a>
+    <a id="codeSample" href="../index.html#en/B1"><img src="../gallery/B1.jpg" alt=""><strong>B · Code animation</strong><p data-k="9">Animate layers with code and render locally. Choose this for precise edits. Some styles need generated artwork.</p></a>
    </div>
-   <p data-k="10">YouTube-inspired is a collection of styles from both workflows. Open a sample to see the source.</p>
+   <p data-k="10">YouTube-inspired groups styles from both workflows. Open a sample to see the channel that inspired it.</p>
   </section>
   <section id="storyStep">
    <h2><i>03</i><span data-k="3">Try a short story</span></h2>
-   <p data-k="11">Choose A3 or B1. Send the prompt in the same conversation, then review the storyboard before production.</p>
+   <div class="sg-old"><p data-k="11">Try the same story in A3 or B1. Pick one and send the prompt in the chat where you installed the skill.</p>
    <div class="methods"><button id="sampleA">A3</button><button id="sampleB">B1</button></div>
-   <div class="snippet"><div id="storyExample"></div><button class="clip-btn" id="copyExample"><span aria-live="polite">Copy</span></button></div>
-   <p id="afterStory"></p>
-  </section>
-  <section id="coverStep">
-   <h2><i>04</i><span data-k="4">Make the thumbnail</span></h2>
-   <p data-k="12">After approving the video, select a layout and art style, then copy the thumbnail prompt into the same conversation.</p>
+   <div class="snippet"><div id="storyExample">Make a 20-second 16:9 animation in Stickman Video Director, style A3.
+A little stick figure mistakes its shadow for a monster, then teaches it to dance.
+Start with a storyboard. After approval, give me a video prompt for each shot.</div><button class="clip-btn" id="copyExample"><span aria-live="polite">Copy</span></button></div>
+   <p id="afterStory"></p></div>
+  <div class="sg"><div class="sg-tools"><label><span class="sg-cn">画风</span><span class="sg-en">Style</span><select id="sgStyle"><option>A3</option><option selected>B1</option><option>B10</option></select></label>
+    <label><span class="sg-cn">画幅</span><span class="sg-en">Format</span><select id="sgRatio"><option>16:9</option><option>9:16</option></select></label>
+    <label><span class="sg-cn">目标时长</span><span class="sg-en">Length</span><select id="sgLength"><option value="15">15 s</option><option value="20" selected>20 s</option><option value="30">30 s</option></select></label></div>
+    <div class="sg-line"><label for="sgStory"><span class="sg-cn">故事或原稿</span><span class="sg-en">Story or script</span></label><button type="button" id="sgReset"><span class="sg-cn">恢复示例</span><span class="sg-en">Use example</span></button></div>
+    <textarea id="sgStory" rows="3" dir="auto" spellcheck="false"></textarea>
+    <p class="sg-note"><span class="sg-cn">可以直接换成你的故事。页面只整理提示词，内容仅保留在当前页面。</span><span class="sg-en">Replace the example with your story. Edits stay on this page. It prepares prompts only.</span></p>
+    <div class="sg-line"><strong id="sgPlan"></strong><span id="sgSound"></span></div>
+    <ol id="sgBeats"></ol><p id="sgFrame"></p>
+    <h3><span class="sg-cn">第一条消息只确认分镜</span><span class="sg-en">First message · plan the shots</span></h3>
+    <div class="snippet sg-copy"><div id="sgFirst" dir="auto"></div><button type="button" class="clip-btn" id="sgFirstCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div>
+    <details class="sg-fold"><summary><span class="sg-cn">已有定稿 角色图或配音怎么用</span><span class="sg-en">Using a final script, character sheet or recording</span></summary><p><span class="sg-cn">把文件附在助手对话里，或给出可读的项目路径。再把下面这段附在第一条消息后，删去用不到的句子。</span><span class="sg-en">Attach the files in your agent chat or give it readable project paths. Append the relevant lines below to the first message.</span></p><div class="snippet sg-copy"><div id="sgKeep" dir="auto"></div><button type="button" class="clip-btn" id="sgKeepCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details></div></section>
+  <section id="reviewStep" class="sg"><h2><i>04</i><span class="sg-cn">预览与导出</span><span class="sg-en">Review and export</span></h2>
+    <p id="sgReview"></p><div class="snippet sg-copy"><div id="sgTry" dir="auto"></div><button type="button" class="clip-btn" id="sgTryCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div>
+    <h3><span class="sg-cn">看预览时先检查这三处</span><span class="sg-en">Three checks before approval</span></h3>
+    <ol id="sgChecks"></ol>
+    <details class="sg-fold"><summary><span class="sg-cn">只改一个镜头</span><span class="sg-en">Revise just one shot</span></summary><div class="snippet sg-copy"><div id="sgFix" dir="auto"></div><button type="button" class="clip-btn" id="sgFixCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details>
+    <details class="sg-fold"><summary><span class="sg-cn">画面卡住 声画不同步或导出失败</span><span class="sg-en">Stalled render, sync drift or export failure</span></summary><p id="sgHelp"></p><div class="snippet sg-copy"><div id="sgDiag" dir="auto"></div><button type="button" class="clip-btn" id="sgDiagCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details>
+    <h3><span class="sg-cn">确认预览后再导出</span><span class="sg-en">After approving the preview</span></h3><div class="snippet sg-copy"><div id="sgFinal" dir="auto"></div><button type="button" class="clip-btn" id="sgFinalCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></section>
+    <section id="coverStep">
+   <h2><i><span class="sg-old">04</span><span class="sg">05</span></i><span data-k="4">Make the thumbnail</span></h2>
+   <p data-k="12">Once you approve the video, choose a layout and art style. Copy the thumbnail prompt back into the same chat.</p>
    <a id="thumbNext" href="../thumbnails/index.html#en"><img src="../thumbnails/T01.jpg" alt=""><img src="../thumbnails/T02.jpg" alt=""><img src="../thumbnails/T03.jpg" alt=""><span>Thumbnails ↗</span></a>
-  </section>
+  <div class="sg"><p id="sgCoverHint"></p><details class="sg-fold"><summary><span class="sg-cn">让助手根据成片给出封面方案</span><span class="sg-en">Ask for a thumbnail brief</span></summary><div class="snippet sg-copy"><div id="sgCover" dir="auto"></div><button type="button" class="clip-btn" id="sgCoverCopy"><span aria-live="polite"><span class="sg-cn">复制</span><span class="sg-en">Copy</span></span></button></div></details></div></section>
   <section id="resourcesStep">
-   <h2><i>05</i><span data-k="5">More guides</span></h2>
-   <article><a hreflang="en" lang="en" href="faceless-stickman-youtube/">How do I make a faceless stickman YouTube video with AI?</a>
+   <h2><i class="sg-old">05</i><span data-k="5">More guides</span></h2>
+<article><a hreflang="en" lang="en" href="../guides/script-to-stickman/">Break a script into three shots</a><a hreflang="zh-CN" lang="zh-CN" href="../zh/guides/script-to-stickman/">把脚本拆成三个动画镜头</a></article><article><a hreflang="en" lang="en" href="../guides/consistent-characters/">Keep a character consistent between shots</a><a hreflang="zh-CN" lang="zh-CN" href="../zh/guides/consistent-characters/">让角色在不同镜头里保持一致</a></article>   <article><a hreflang="en" lang="en" href="faceless-stickman-youtube/">How do I make a faceless stickman YouTube video with AI?</a>
    <a hreflang="zh-CN" lang="zh-CN" href="../zh/guides/faceless-stickman-youtube/">怎么用 AI 做不露脸的 YouTube 火柴人科普视频？</a></article>
    <article><a hreflang="en" lang="en" href="../alternatives/">Is there a free alternative to Videotok or Revid for stickman videos?</a>
    <a hreflang="zh-CN" lang="zh-CN" href="../zh/alternatives/">做火柴人视频，有哪些免费的 Videotok 或 Revid 平替？</a></article>
-   <div class="archive" lang="en" dir="ltr"><details><summary>1-Command Installation for Coding Agents</summary><section id="quickstart">
+   <article><a hreflang="en" lang="en" href="../resources/">Browse all resources →</a><a hreflang="zh-CN" lang="zh-CN" href="../zh/resources/">浏览全部资源 →</a></article><div class="archive" lang="en" dir="ltr"><details><summary>1-Command Installation for Coding Agents</summary><section id="quickstart">
       <p class="subtitle">
       An open-source AI Agent Skill (<code>directing-stickman-videos</code>) for <strong>Claude Code, OpenAI Codex, Google Antigravity, Cursor, and OpenCode</strong> that turns one prompt, rough note, or script into a <strong>finished, voiced, captioned, SFX-mixed 1080p MP4 stickman or stroke-by-stroke whiteboard video locally</strong> — with zero monthly SaaS subscription fees.
     </p>
@@ -924,7 +1046,7 @@ html .showcase h1{margin-bottom:.29em}
     </section></details></div>
   </section>
  </div>
-</main>
+</main><footer><a id="resources" href="../resources/">Resources</a></footer>
 <script>
 const words = {
  en:["Video styles","Thumbnails","Guides","Install","20 stickman animation styles","Watch a sample, pick a style and copy a prompt for your own story.","All styles","AI animation","Code animation","Copy prompt","Copied","Your story","Close","Copy command","Create a video in style {id} with Stickman Video Director. Start with a storyboard and wait for my approval. Story: "],
@@ -942,8 +1064,8 @@ function updateNav(tag){
  const t=words[tag],prefix=document.body.matches('.covers,.guide-page')?'../':''
  const targets=['','thumbnails/','guides/'].map(path=>prefix+path+'index.html#'+tag)
  document.querySelectorAll('.nav-link').forEach((a,i)=>{a.href=targets[i];a.querySelector('span').textContent=t[i]})
- const guideLink=document.querySelector('footer #guides')
- if(guideLink){guideLink.href=targets[2];guideLink.textContent=t[2]}
+ const guideLink=document.querySelector('footer #resources')
+ if(guideLink){guideLink.href=prefix+(tag==='zh'?'zh/':'')+'resources/';guideLink.textContent=tag==='zh'?'资源库':'Resources'}
  document.getElementById('language').title=document.getElementById('language').getAttribute('aria-label')
  document.querySelector('.brand').href=targets[0]
 }
@@ -1292,6 +1414,7 @@ function storyPrompt(){
  })
 }
 function markPart(id){
+ if(['zh','en'].includes(lang) && id==='resources')id='cover'
  chapters.forEach(a=>{
   if(a.dataset.part===id)a.setAttribute('aria-current','location')
   else a.removeAttribute('aria-current')
@@ -1315,6 +1438,7 @@ function render(){
  $('thumbNext').querySelector('span').textContent=words[lang][1]+' ↗'
  document.querySelectorAll('.archive a[href^="#"]').forEach(a=>{a.href='#'+lang+'/'+a.hash.split('/').pop().replace(/^#/,'')})
  storyPrompt()
+ paintGuide()
  document.querySelectorAll('#resourcesStep article').forEach(article=>article.prepend(article.querySelector(lang==='zh'?'[lang="zh-CN"]':'[lang="en"]')))
 }
 function syncAddress(){history.replaceState(null,'','#'+lang+(part?'/'+part:''))}
@@ -1329,17 +1453,94 @@ function followGuide(){
    reference.parentElement.open=true
    reference.parentElement.scrollIntoView({block:'start'})
  }
- else if(part)$(part+'Step').scrollIntoView()
+ else if(part && part!=='setup')$(part+'Step').scrollIntoView()
  else scrollTo(0,0)
 }
 addEventListener('hashchange',followGuide)
 addEventListener('scroll',()=>{
- let visible=chapters.filter(a=>$(a.dataset.part+'Step').getBoundingClientRect().top<innerHeight*.28).pop()
+ let visible=chapters.filter(a=>$(a.dataset.part+'Step').getClientRects().length && $(a.dataset.part+'Step').getBoundingClientRect().top<innerHeight*.28).pop()
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-2){
    const selected=chapters.find(a=>a.dataset.part===part)
    visible=selected&&$(part+'Step').getBoundingClientRect().top>=0?selected:chapters.at(-1)
  }
  markPart(visible?.dataset.part||'setup')
 },{passive:true})
+const paintGuide=(()=>{
+ let custom=false
+ const story=$('sgStory'),style=$('sgStyle'),ratio=$('sgRatio'),length=$('sgLength')
+ const cards=[...document.querySelectorAll('[data-pick]')]
+ const set=(id,value)=>{$(id).textContent=value}
+ const list=(id,rows)=>$(id).replaceChildren(...rows.map(([when,desc])=>{
+   const li=document.createElement('li'),t=document.createElement('i'),d=document.createElement('span')
+   t.textContent=when;d.textContent=desc;li.append(t,d);return li
+ }))
+ function paint(){
+  if(!['zh','en'].includes(lang))return
+  const cn=lang==='zh', tr=(zh,en)=>cn?zh:en
+  const copy=(id,v)=>{set(id,v);copyAction($(id+'Copy'),$(id),words[lang][9])}
+  const k=style.value,a=k==='A3',b=k==='B1',r=ratio.value,portrait=r==='9:16',sec=+length.value
+  const select=(x,y,z)=>a?x:b?y:z
+  const title=tr('选择画风','Choose a style')
+  for(const [n,value] of [[2,title],[3,tr('把故事拆成分镜','Plan your shots')]]){
+   document.querySelectorAll('[data-k="'+n+'"]').forEach(el=>el.textContent=value)
+  }
+  cards.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.pick===k)))
+  document.querySelectorAll('[data-demo]').forEach(link=>link.hash=lang+'/'+link.dataset.demo)
+  $('sgNext').href='#'+lang+'/story'
+  set('sgNext',tr('用 '+k+' 试做一个故事 →','Try a story in '+k+' →'))
+  copy('sgCheck',tr('只检查环境。告诉我 directing-stickman-videos 的 SKILL.md 在哪里，能否读取 '+k+' 的画风规范，以及本机还缺哪些依赖。不要开始制作。','Check setup only. Locate SKILL.md for directing-stickman-videos, verify access to the '+k+' guide and list any missing dependencies. Do not start production.'))
+  const example=select(
+   tr('洞穴人举着火把，看见墙上一只巨兽。他吓得举手投降，巨兽竟然也举起了手。','A cave dweller lifts a torch and sees a beast on the wall. He raises his hands in surrender. So does the beast.'),
+   tr('小火柴人想过河，却只有一支笔。他画了三次船，最后才发现，一条线就能变成桥。','A stick figure needs to cross a river with only a pen. After three tries at drawing a boat, one line becomes a bridge.'),
+   tr('他在车站刷手机，没注意到天边的晚霞。屏幕没电的那一刻，他在黑色玻璃里看见了落日。','At a bus stop he scrolls past the sunset. When his phone dies, the black screen catches the last orange light.'))
+  if(!custom)story.value=example
+  const own=custom&&!!story.value.trim()&&story.value.trim()!==example
+  const sound=select(tr('动作和音效','Action and sound effects'),tr('旁白与单行字幕','Voice and one-line captions'),tr('环境声与短字幕','Ambience and captions'))
+  set('sgSound',k+' · '+sound)
+  set('sgPlan',own?tr('建议分镜结构','Suggested structure'):tr('示例分镜','Example shots'))
+  const cuts=[0,Math.round(sec*.25),Math.round(sec*.7),sec]
+  const beats=own?tr(['开场就让观众看到主角要做什么。','挑一个动作说明阻碍，给主角一次清楚的反应。','用一个能看见的结果收尾，保留原稿的结论。'],['Show the goal in the opening frame.','Show one obstacle and the character’s reaction.','End on a visible result that preserves the original ending.']):
+   select(
+    tr(['火把靠近石壁，带角的黑影突然变大。','洞穴人丢下木棒，双手慢慢举过头顶。影子跟着动。','他试探着扭一下腰，巨兽也扭腰。拉远，露出他头上的兽角。'],['A horned shadow grows in the torchlight.','He drops his club and raises his hands. The shadow follows.','He wiggles. So does the beast. Pull back to reveal the horns on his head.']),
+    tr(['先画出河和对岸的旗子，主角在岸边停步。','三只小船一只接一只沉下去。他看看手里快没墨的笔。','说到“一条线”时，笔尖从这岸划到对岸。他踩上去，走到旗子旁。'],['Draw the river and a flag across the water. The figure stops.','Three sketched boats sink in turn. He studies the nearly empty pen.','On “one line,” draw from bank to bank. He walks across to the flag.']),
+    tr(['车站灯刚亮，主角低头，拇指不断向上滑。','电量耗尽，屏幕熄灭。滑动停下，留下远处的车声。','余晖落在黑屏上。他抬起头，放下手机，在暖色里停一拍。'],['The bus stop lights up. His thumb keeps scrolling.','The battery dies. His thumb freezes. Traffic continues in the distance.','Sunset glows on the screen. He looks up and lowers the phone. Hold the warm light.']))
+  list('sgBeats',beats.map((v,i)=>[cuts[i]+'–'+cuts[i+1]+' s',v]))
+  const frame=portrait?tr('竖屏从一开始就按 9:16 构图，关键动作靠中，给底部界面留空间。','Compose vertically from the start. Keep key gestures centered and clear of bottom controls.'):tr('横屏用左右空间交代人物和目标的位置，保持运动方向一致。','Use the width to establish the character and goal. Keep screen direction consistent.')
+  set('sgFrame',frame+tr(' 时间仅供参考，已有录音时按实际语速调整。',' Timing is a starting point. Follow the actual recording when supplied.'))
+  const policy=select(
+   tr('用动作和音效讲清故事，无旁白。标出光源、角色造型与前后镜头衔接。','Tell it with action and sound effects, without narration. Track light, character design and continuity.'),
+   tr('用中文旁白和单行手写字幕，每次只揭示一个变化。先给旁白稿和动作对应表，等我选定声音。','Use English narration and single-line handwritten captions. Reveal one change at a time. Map each line to an action and wait for voice selection.'),
+   tr('不加旁白。用人物小动作、环境声和音乐推进情绪，中文短字幕按意群出现，最多两行。','No narration. Use gestures, ambience and music. Time brief English captions to meaningful beats, at most two lines.'))
+  const ref=k+' · '+r+' · '+sec+' s'
+  copy('sgFirst',[tr('用 Stickman Video Director 做一条动画，目标为 ','Plan a Stickman Video Director animation for ')+ref,
+   story.value.trim()||example,
+   tr('参考节奏','Suggested beats')+' · '+beats.map((v,i)=>cuts[i]+'–'+cuts[i+1]+' s '+v).join(' '),
+   frame,policy,
+   tr('先给我角色设定和三段分镜，每段写时间、动作、景别和声音。时长不合适先告诉我。等我确认，先不渲染，不调用付费服务。','Start with a character sheet and three beats with timing, action, framing and sound. Flag timing conflicts. Wait for approval before rendering or using paid services.')].join('\n'))
+  copy('sgKeep',tr('原稿逐字保留，时长冲突先问我。\n以附件角色图为准，固定轮廓、比例和服装。\n如附有录音，以它替代默认声音方案，按实际停顿对齐动作与字幕，不重新配音。','Preserve my script verbatim and flag any timing conflict.\nMatch the attached character sheet for silhouette, proportions and wardrobe.\nIf attached, my recording overrides the default audio plan. Align actions and captions to its pauses without regenerating speech.'))
+  set('sgReview',a?tr('确认分镜后，先拿到逐镜提示词。选动作最难的一镜在视频模型里试做，确认平台、费用和效果后再继续。','After storyboard approval, get the shot prompts. Check the model and cost before testing the hardest shot. Review the result before continuing.'):tr('分镜确认后，把下面这段发回原对话。先看最难的一镜，再决定是否做完整预览。','After approving the storyboard, send this in the same chat. Check the hardest shot before requesting a full preview.'))
+  copy('sgTry',ref+'\n'+select(
+   tr('分镜已确认。请逐镜写出可独立使用的视频提示词，重复角色特征，说明动作、光线、运镜和结尾姿势。推荐一镜试做，先停在提示词。','Storyboard approved. Write self-contained video prompts for each shot. Repeat character details, action, lighting, camera and end pose. Recommend a test shot and stop at the prompts.'),
+   tr('分镜已确认。对照同画幅 B1 样片，先给关键帧。确认旁白后按原速音频做一个动作预览，发我带字幕的片段和文件路径。缺声音先问我。','Storyboard approved. Match the B1 reference for this aspect ratio. Show keyframes first. After voice approval, time one captioned action preview to full-speed audio and share the file path. Ask if voice is missing.'),
+   tr('分镜已确认。先用同画幅 B10 样片核对色调，试做一段包含动作、停顿和环境声的预览。发我关键帧和本地路径，不加旁白。','Storyboard approved. Match the B10 reference for this format. Preview one gesture, pause and ambient sound. Share keyframes and a local path. No voiceover.')))
+  list('sgChecks',[
+   [tr('定格','Pause'),tr('并排看首帧和末帧。头身比例、服装和手里的道具有没有变？','Compare first and last frames. Check proportions, clothing and props.')],
+   [tr('原速','Play 1×'),select(tr('注意光源和影子方向，动作接点有没有突然跳位？','Check the light and shadow direction across cuts.'),tr('每句关键词响起时，对应的线条是否刚好出现？字幕是否一行读完？','Does each mark appear on its cue? Does each caption fit on one line?'),tr('动作停下后有没有留出一拍？关掉声音还能看懂情绪变化吗？','Is there a beat after the gesture? Does the mood change read on mute?'))],
+   [tr('小屏','Phone'),portrait?tr('缩到手机大小，检查脸、手和字幕是否被底部按钮挡住。','Check faces, hands and captions against the bottom controls.'):tr('缩小画面，检查细线是否还能看清，动作和字幕是否互相遮挡。','Check fine lines and make sure captions leave the action visible.')]])
+  copy('sgFix',tr('只调整第二镜。让主角先停一下再做关键动作，总时长不变。保留角色、已通过的声音和其他镜头，只给我修改前后的对比。','Change shot two only. Add a pause before the key action without changing the shot length. Preserve the character, approved audio and other shots. Show a before and after.'))
+  set('sgHelp',a?tr('只拿到提示词时，先确认视频模型是否已生成素材。把生成的片段按镜号放进项目，再交给助手剪辑。','If you only have prompts, check that your model produced clips. Place the clips in your project in shot order before editing.'):tr('没有预览时先查最后生成的文件和渲染日志。字幕越到后面越慢时，核对原始录音时长、帧率和字幕时间轴。','For a missing preview, check the last output and render log. For growing drift, compare audio duration, frame rate and caption timing.'))
+  copy('sgDiag',tr('请只诊断。告诉我最后成功的一步、已有文件路径、失败原因和最小修复方案。先不要重跑全片或再次调用付费服务。','Diagnose only. List the last successful step, existing files, cause of failure and smallest fix. Do not rerun the full job or retry paid calls.'))
+  copy('sgFinal',tr('单镜已确认。请用已确认的素材做 '+r+' 完整预览，缺素材或需付费先停下。等我看完并确认后再导出 MP4，检查能否播放、时长、声音与字幕，返回成片和可编辑工程路径。','Test shot approved. Make a full '+r+' preview from approved assets. Stop if assets are missing or payment is required. Wait for my review before exporting MP4. Check playback, duration, audio and captions. Return the video and editable project paths.'))
+  set('sgCoverHint',tr('先选构图，再选画风。比如用 T03 突出主角和障碍，保留悬念。封面可以单独改，不用重做视频。','Choose the layout and artwork separately. T03 highlights an obstacle without revealing the ending. Revise the cover independently.'))
+  copy('sgCover',tr('只做封面方案，保持原视频不变。根据已确认的 '+k+' 成片，推荐两种构图，分别给出主角动作、视觉冲突和一句短文案。标明对应镜头，不透露结局，先不要生图。','Plan thumbnails only. Leave the video unchanged. Based on the approved '+k+' edit, propose two layouts with a source shot, gesture, visual conflict and short hook. Keep the ending hidden. Do not generate images yet.'))
+ }
+ cards.forEach(btn=>btn.onclick=()=>{style.value=btn.dataset.pick;paint()})
+ for(const el of [style,ratio,length])el.onchange=paint
+ story.oninput=()=>{custom=true;paint()}
+ story.onblur=()=>{if(!story.value.trim()){custom=false;paint()}}
+ $('sgReset').onclick=()=>{custom=false;paint()}
+ return paint
+})()
+
 followGuide()
 </script></body></html>
