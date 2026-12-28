@@ -185,7 +185,6 @@ shared_links = (
     "https://doorlessai.github.io/explainer-video/",
     "https://doorlessai.github.io/stickman-video-director/",
     "https://openspeaker.ai/?r=403259&amp;s=stickman",
-    "https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612",
 )
 selected = sys.argv[1:] or sorted(expected_files)
 assert all(name in expected_files for name in selected), selected
@@ -227,7 +226,11 @@ for name in selected:
     assert len(h2_headings) == len(heading_icons), (name, "ten peer sections including the publishing kit")
     assert all(heading.startswith(icon + " ") for heading, icon in zip(h2_headings, heading_icons)), (name, "one consistent semantic icon per H2")
     assert '<a id="road-to-10000-stars--creator-ecosystem"></a>' in text, (name, "preserve the published roadmap deep link")
-    for link in shared_links:
+    renoise_url = (
+        "https://renoise.ai/mcp?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"
+        if is_english else "https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"
+    )
+    for link in (*shared_links, renoise_url):
         assert link in text, (name, link)
     tutorial = next(line for line in text.splitlines() if "https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20" in line)
     assert re.search(r"\[[^\]]*X[^\]]*\]\(" + re.escape("https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20") + r"\)", tutorial), (name, "walkthrough explicitly identifies X in the link text")
@@ -565,7 +568,7 @@ for name in selected:
     assert partner_block.count('<tr>') == 4 and len(re.findall(r'<td\b', partner_block)) == 8, name
     assert 'sponsor-sjolt' not in partner_block and 'sjolt.ai' not in text.lower(), name
     assert partner_block.index('sponsor-deeptime') < partner_block.index('sponsor-apimart') < partner_block.index('sponsor-openspeaker') < partner_block.index('sponsor-renoise'), name
-    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://openspeaker.ai/?r=403259&amp;s=stickman', 'https://openspeaker.ai/?r=403259&amp;s=stickman', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612'], (name, "exact logo and CTA destinations")
+    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://openspeaker.ai/?r=403259&amp;s=stickman', 'https://openspeaker.ai/?r=403259&amp;s=stickman', renoise_url, renoise_url], (name, "exact logo and CTA destinations")
     # GitHub rewrites relative images to its raw-file host, which failed to load
     # in the published README. Match the existing immutable CDN/Camo image path.
     partner_images = images(partner_block)
@@ -580,7 +583,14 @@ for name in selected:
     assert renoise_row.count('<p>') == 3, (name, "three-paragraph Renoise introduction")
     # Preserve the approved supplied copy; these checks do not substantiate its marketing claims.
     renoise_copy = re.search(r'<td>(.*?)</td>', renoise_row, re.S).group(1)
-    assert all(token in renoise_copy for token in ("Cutting Room", "MCP", "Claude Code", "Codex", "Advanced")), (name, "localized Renoise coverage")
+    if is_english:
+        assert f'<a href="{renoise_url}"><img ' in renoise_row and '<br><strong>Renoise</strong></a>' in renoise_row, (name, "linked Renoise logo and name")
+        assert all(token in renoise_copy for token in (
+            "Claude Code or Codex", "no API key needed", "20 free credits",
+            f'<a href="{renoise_url}"><strong>Connect Renoise MCP →</strong></a>',
+        )), (name, "Renoise MCP offer and linked CTA")
+    else:
+        assert all(token in renoise_copy for token in ("Cutting Room", "MCP", "Claude Code", "Codex", "Advanced")), (name, "localized Renoise coverage")
     assert all(token not in renoise_copy for token in ("40+", "24h", "Seedance", "Kling", "Wan", "GPT Image")), (name, "superseded Renoise model-count and rollout claims removed")
     b5_second_images = [url for url in images(text) if url.endswith("/b5-character-explainer-crazymei.gif")]
     assert len(b5_second_images) == 1 and all(url.startswith(pinned) for url in b5_second_images), (name, "pin B5 second preview")
