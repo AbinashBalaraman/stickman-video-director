@@ -1,0 +1,3707 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>20 · YouTube | Stickman Video Director</title>
+<link rel="icon" href="../gallery/icon.svg"><style>
+*{box-sizing:border-box}
+:root{--ink:#183733;--sub:#516863;--bg:#f8f7f2;--accent:#b73e20;--line:#d6dcd5}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;max-width:1520px;padding:0 4vw}
+button,select,input,textarea,a{font:inherit;color:inherit}
+button,a,select{cursor:pointer}
+button{padding:0;border:none;background:none}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #027694;outline-offset:3px}
+nav,header,.meta,.filters,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav{padding:19px 0;border-bottom:1px solid var(--line);letter-spacing:1.5px;font-size:12px;font-weight:800}
+nav i{background:var(--accent);border-radius:6px;padding:5px 8px;color:white;font-style:normal;margin-right:8px}
+nav button,small,p,footer,.meta span{color:var(--sub)}
+h1,h2,p{margin:0}
+header{padding:32px 0 28px;flex-wrap:wrap;gap:20px}
+h1{font-size:clamp(25px,3.2vw,52px);line-height:1.18;letter-spacing:-.035em;margin-bottom:10px;font-weight:850}
+h1 em{color:var(--accent);font-style:normal}
+header p{font-size:15px}
+nav button{font-size:14px}
+.primary{background:var(--ink);color:#fff;font-size:15px;padding:11px 19px;border-radius:8px;font-weight:650}
+.primary:hover{background:#2f574f}
+.filters{justify-content:flex-start;gap:8px;flex-wrap:wrap;padding-bottom:20px}
+.filters button{font-size:14px;padding:6px 15px;border:1px solid var(--line);border-radius:24px}
+.filters [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 20px}
+.card{text-align:left;display:block;transition:transform .16s}
+.card:hover{transform:translateY(-3px)}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;object-fit:contain;background:#e6e6df}
+.card img{box-shadow:0 1px 4px #17292515;outline:1px solid #0000000c}
+.meta{padding:10px 1px 0;gap:5px;line-height:1.3}
+.meta b{font-size:16px;font-weight:700}
+.meta span{font-size:12px;white-space:nowrap}
+code{color:var(--accent);font:bold .88em ui-monospace,monospace;letter-spacing:.03em;margin-right:7px}
+footer{margin:28px 0 12px;border-top:1px solid var(--line);padding:20px 0;font-size:13px;flex-wrap:wrap}
+dialog{color:var(--ink);background:var(--bg);padding:24px;border:0;border-radius:18px;width:min(1080px,95%);max-height:94dvh;overflow:auto}
+dialog::backdrop{background:#09251fd9}
+h2{font-size:clamp(21px,2vw,30px)}
+.row{margin-bottom:18px}
+.close{border:1px solid var(--line);border-radius:100%;width:35px;height:35px;flex-shrink:0;font-size:24px;line-height:1}
+.pair{display:grid;grid-template-columns:1.12fr 1fr;gap:24px}
+.pair>div{min-width:0}
+#desc{margin:12px 0 0;font-size:16px}
+#caption{margin:8px 0;display:block}
+.fields{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+label{display:block;font-size:14px;font-weight:600;min-width:0}
+input,select,textarea{background:white;border:1px solid #b8c5bf;padding:9px;width:100%;border-radius:7px;margin-top:5px;font-size:14px;font-weight:400;min-width:0}
+textarea{resize:vertical;height:130px;line-height:1.55}
+#sentence{display:block;margin-top:15px}
+.primary{width:100%;margin-top:12px}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.meta b{font-size:15px}}
+@media(max-width:820px){.pair{grid-template-columns:1fr}.pair{gap:16px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.meta span{font-size:11px}.meta{flex-wrap:wrap}.meta b{font-size:14px}dialog{padding:16px}nav{letter-spacing:.6px;font-size:11px}.filters button{font-size:13px;padding:5px 10px}header{padding:23px 0}input,select,textarea{font-size:16px}}
+@media(max-width:540px){.meta span{width:100%}.pair .fields{gap:8px}header p{font-size:14px}.row{margin-bottom:12px}dialog{max-width:96vw}}
+#chooseArt{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+#chooseArt button{font-weight:650;font-size:14px;flex:1 1 auto;border-radius:8px;padding:8px 10px;color:var(--ink);background:white;border:1px solid #98aca5}
+#chooseArt button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+#headlineRow{margin:12px 0 0;display:block}
+#styling{display:flex;align-items:center;gap:12px;margin-top:12px;padding:10px;background:#e9ede8;border-radius:10px;font-size:14px}
+#styling img{width:126px;max-width:36%;flex:none;border-radius:5px}
+#styling img[hidden]{display:none}
+#styling small{display:block}
+#tabs{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 4px}
+#tabs button{font-weight:600;font-size:14px;padding:4px 0;color:var(--sub);border-bottom:2px solid transparent}
+#tabs [aria-pressed=true]{color:var(--accent);border-bottom-color:currentColor}
+#brief{height:116px;margin:0}
+#note{margin-left:8px}
+#help{display:block;margin-top:6px}
+@media(max-width:820px){#art{max-height:28vh}#styling img{max-width:28%}.pair{gap:10px}#caption{margin:4px 0}}
+
+#grid .card{align-self:start;min-width:0}
+#grid .meta{flex-wrap:wrap;gap:5px 9px}
+#grid .meta span{white-space:normal}
+#grid .meta b{font-size:15px}
+@media(max-width:520px){nav{letter-spacing:.4px}#grid .meta b{font-size:14px}#grid .meta span{font-size:12px}}
+.nav-actions{display:flex;align-items:center;gap:4px;margin-left:auto;max-width:100%}
+.nav-actions a{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center}
+.nav-actions a:hover,.nav-actions a:focus-visible{background:#1837330d}
+.nav-actions a svg{width:24px;height:24px}
+#repository{color:#202928}
+#community{color:#209ed8}
+.locale{position:relative;width:206px;max-width:100%;letter-spacing:normal;font-size:14px}
+.nav-actions .locale{margin-left:8px;min-width:0}
+.row .locale{max-width:calc(100% - 46px);flex:none}
+.locale-trigger{position:relative;display:flex;align-items:center;gap:10px;border:1px solid #bfccc4;border-radius:20px;width:100%;min-height:40px;line-height:1.3;font-weight:600;color:var(--ink);padding:7px 14px;white-space:nowrap}
+.locale-trigger svg{width:17px;height:17px;flex:none;color:var(--sub)}
+.locale-trigger:after{content:"";width:6px;height:6px;border:solid var(--sub);border-width:0 1.6px 1.6px 0;margin:0 2px 0 auto;transform:translateY(-2px) rotate(45deg)}
+.locale-trigger:hover{background:#18373306;border-color:#96ada1}
+.locale-trigger[aria-expanded=true]{border-radius:16px 16px 0 0;background:#fff;border-color:#bfccc4;border-bottom-color:#e5ebe6;z-index:2;outline-offset:-3px}
+.locale-trigger[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+.locale-list{position:absolute;right:0;top:100%;width:100%;z-index:3;background:#fff;padding:5px;border:1px solid #bfccc4;border-top:0;border-radius:0 0 16px 16px;box-shadow:0 12px 24px -9px #102f292e,0 4px 7px -4px #102f2914;overflow-y:auto;overscroll-behavior:contain}
+.locale-list[hidden]{display:none}
+.locale-list button{display:flex;align-items:center;justify-content:space-between;text-align:left;line-height:1.35;min-height:38px;border-radius:9px;color:var(--ink);font-weight:500;padding:7px 10px;width:100%;font-size:14px;outline-offset:-2px}
+.locale-list button:hover,.locale-list button:focus-visible{background:#f5f6f2}
+.locale-list [aria-checked=true]{background:#e6f1ea;color:#184b3f;font-weight:650}
+.locale-list [aria-checked=true]:after{content:"";width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translate(-3px,-1px) rotate(45deg);flex:none}
+@media(max-width:670px){
+ nav{flex-wrap:wrap;row-gap:14px}
+ .nav-actions{width:100%;justify-content:flex-end}
+ .nav-actions .locale{margin-left:auto}
+ .locale-list button{min-height:42px}
+}
+@media(max-width:360px){
+ .nav-actions{gap:2px}
+ .locale-trigger{padding-inline:10px;gap:7px}
+ .locale-list button{padding-inline:8px}
+}
+.row h2{flex:1;overflow-wrap:anywhere}
+.card,.meta b,.meta span,#desc,.fields label,header div,#tabs button{overflow-wrap:anywhere;min-width:0}
+#grid .meta span{line-height:1.4}
+#tabs button{max-width:100%;text-align:start}
+#art,#swatch{height:auto}
+#note{display:block;margin:5px 0 0}
+html:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:600px){
+ nav,.row{flex-wrap:wrap}
+ nav{padding:14px 0}
+ nav div{font-size:10px;letter-spacing:.8px}
+ nav i{margin-right:4px}
+ .row h2{order:3;flex-basis:100%}
+ #tabs{gap:5px 12px}
+ .fields label{align-content:end;display:grid;grid-template-rows:auto auto}
+ .fields input,.fields select{max-width:100%}
+ #detail{overflow-wrap:anywhere}
+ #grid .meta b{hyphens:auto}
+}
+@media(max-width:370px){.pair .fields{grid-template-columns:minmax(0,1fr)}}
+header{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 33%;gap:1.6%;padding:0;align-items:center;isolation:isolate}
+header p{font-size:clamp(14px,1.21vw,18px);line-height:1.6;text-wrap:pretty;max-width:65ch}
+header h1{font-size:clamp(28px,3.68vw,54px);line-height:1.14;font-weight:850;letter-spacing:-.045em;text-wrap:balance;margin-bottom:14px}
+:lang(zh) h1,:lang(ko) h1,:lang(ja) h1{letter-spacing:-.03em;word-break:keep-all}
+:lang(pt-BR) h1,:lang(es) h1,:lang(fr) h1{font-size:clamp(28px,3.26vw,48px)}
+header h1 em{display:inline-block;position:relative;letter-spacing:-.045em}
+header h1 em:after{content:"";display:block;position:absolute;left:-6%;width:117%;height:.23em;bottom:-.06em;transform:rotate(-3deg);pointer-events:none;z-index:-1;clip-path:polygon(0 30%,7% 16%,28% 11%,19% 0,76% 8%,100% 32%,96% 43%,99% 56%,87% 63%,91% 76%,50% 64%,4% 96%,12% 74%,1% 76%)}
+.locale{z-index:5}
+@media(max-width:900px){
+ header{grid-template-columns:minmax(0,1fr) 31%}
+ header h1{font-size:clamp(24px,3.8vw,34px)}
+ header h1{margin-bottom:10px}
+}
+@media(max-width:670px){
+ header{grid-template-columns:minmax(0,1fr) 30%;gap:8px 6px}
+ header .copy{display:contents}
+ header h1{grid-column:1;grid-row:1;margin:0;line-height:1.15;text-wrap:balance}
+ header p{grid-column:1 / -1;grid-row:2;line-height:1.55;font-size:14px}
+ header h1,:lang(pt-BR) h1,:lang(es) h1,:lang(fr) h1{font-size:clamp(19px,5.6vw,28px)}
+ :lang(zh) h1,:lang(ko) h1,:lang(ja) h1{font-size:clamp(21px,6.6vw,31px)}
+ :lang(zh) h1{max-width:7.7em;text-wrap:wrap}
+ :lang(ja) h1{word-break:normal;line-break:strict}
+}
+header{min-height:clamp(126px,11.3vw,164px);margin:11px 0 5px}
+header .copy{padding:19px 0}
+header h1 em{color:#c03c1c}
+header h1 em:after{background:#ffc543}
+.sketch{pointer-events:none;position:relative;align-self:center;max-width:366px;width:92%;margin-right:3%;justify-self:end}
+.sketch svg{display:block;width:100%;height:auto}
+.sketch:before{position:absolute;inset:4% -3%;content:"";z-index:-1;background:radial-gradient(circle,#dacfb4 1px,transparent 1.5px) 0 0/12px 12px;mask-image:radial-gradient(ellipse,#000 5%,transparent 72%)}
+@media(max-width:670px){
+ header{min-height:0;margin:20px 0 19px}
+ .sketch{overflow:hidden;width:100%;margin:0}
+ .sketch svg{width:129%;margin-left:-18%}
+}
+
+@media(min-width:671px){:lang(ja) h1{font-size:clamp(21px,3.25vw,48px)}}
+/* Header controls for the template gallery */
+nav{padding:15px 0;gap:8px;flex-wrap:nowrap;letter-spacing:normal;border-color:#18373328}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex:none}
+.brand svg{width:44px;height:44px;display:block;flex:none;overflow:visible}
+.wordmark{font-size:clamp(18px,1.63vw,23px);line-height:1.1;letter-spacing:-.045em;font-weight:650}
+.wordmark strong{font-weight:900}
+.nav-actions{width:auto;gap:8px;align-items:center;flex:none}
+.nav-actions a,#language{background:#fffef9;border:1px solid #18373330;box-shadow:0 1px 1px #18373308}
+.nav-actions a{width:41px;height:41px;display:flex;align-items:center;justify-content:center}
+.nav-actions a svg{width:21px;height:21px}
+#community svg{width:22px;height:22px}
+.nav-actions .locale{width:202px;margin-left:5px}
+#language{border-radius:21px;font-size:14px;font-weight:600;padding:8px 14px;min-height:41px;gap:9px}
+#language svg{color:#345a51;width:18px;height:18px;stroke-width:1.75}
+#language:after{width:6px;height:6px}
+#language .short-label{display:none}
+.nav-actions a:hover,.nav-actions a:focus-visible,#language:hover{border-color:#79978f;background:#fff}
+#community:is(:hover,:focus-visible){border-color:#6db9d8;background:#ecf8ff}
+#repository:is(:hover,:focus-visible){border-color:#91a69e;background:#edf4ed}
+#language[aria-expanded=true]{border-radius:18px 18px 0 0;background:white;border-color:#bfccc4;border-bottom-color:#e5ebe6;box-shadow:none}
+#languageList{border-radius:0 0 18px 18px}
+@media(prefers-reduced-motion:no-preference){
+ .nav-actions a{transition:transform .16s ease,background .16s ease,border-color .16s ease}
+ .nav-actions a:hover{transform:translateY(-2px)}
+}
+@media(max-width:760px){
+ nav{padding:12px 0}
+ .nav-actions{gap:5px}
+ .nav-actions .locale{margin-left:1px}
+ .brand svg{width:39px;height:39px}
+ .brand{gap:7px}
+}
+@media(max-width:630px){
+ nav{padding:11px 0}
+ .nav-actions .locale{width:86px}
+ #language{gap:6px;padding:8px 10px;justify-content:space-between}
+ #language:after{margin:0 1px 0 0}
+ #language span{display:none}
+ #language .short-label{font-size:13px;letter-spacing:0;display:block;font-weight:700}
+ #languageList{width:204px;border-radius:16px 0 16px 16px;border-top:1px solid #bfccc4}
+ #language[aria-expanded=true]:before{content:"";position:absolute;bottom:-2px;left:0;right:0;height:1px;background:#fff}
+}
+@media(max-width:486px){
+ .brand{gap:6px}
+ .brand svg{width:36px;height:36px}
+ .wordmark{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+ .wordmark strong{font-size:17px;letter-spacing:-.045em}
+ .wordmark span{font-size:10px;line-height:1.15;letter-spacing:.025em;font-weight:700}
+}
+@media(max-width:364px){
+ nav{gap:3px;padding:9px 0}
+ .brand{gap:4px}
+ .brand svg{width:30px;height:32px}
+ .wordmark strong{font-size:16px}
+ .wordmark span{letter-spacing:0}
+ .nav-actions{gap:3px}
+ .nav-actions a{width:37px;height:39px}
+ .nav-actions .locale{width:80px}
+ #language{padding-inline:8px;gap:4px;min-height:39px}
+}
+@media(max-width:310px){.wordmark{display:none}}
+html:lang(zh) #language .short-label:before{content:"中文"}
+html:lang(en) #language .short-label:before{content:"EN"}
+html:lang(ja) #language .short-label:before{content:"JA"}
+html:lang(ko) #language .short-label:before{content:"KO"}
+html:lang(pt) #language .short-label:before{content:"PT"}
+html:lang(fr) #language .short-label:before{content:"FR"}
+html:lang(tr) #language .short-label:before{content:"TR"}
+html:lang(id) #language .short-label:before{content:"ID"}
+html:lang(es) #language .short-label:before{content:"ES"}
+html:lang(ar) h1,html:lang(ar) h1 em{letter-spacing:normal;line-height:1.4}
+html:lang(ar) .meta,html:lang(ar) .meta span{line-height:1.65}
+html:lang(ar) #brief{line-height:1.75}
+html:lang(ar) code{direction:ltr;unicode-bidi:isolate;margin:0 0 0 7px}
+html:lang(ar) .card{text-align:start}
+html:lang(ar) input:placeholder-shown{text-align:right}
+@media(max-width:510px){html:lang(ar) .pair .fields{grid-template-columns:minmax(0,1fr)}}
+html:lang(ar) #language .short-label:before{content:"عربي"}
+html:lang(ar) .nav-actions{margin-left:0;margin-right:auto}
+html:lang(ar) .nav-actions .locale{margin-left:0;margin-right:4px}
+html:lang(ar) .locale-trigger:after{margin:0 auto 0 2px}
+html:lang(ar) .locale-list{left:0;right:auto}
+html:lang(ar) .locale-list button{text-align:start}
+html:lang(ar) .sketch{transform:scaleX(-1);margin-right:0}
+@media(max-width:630px){
+ html:lang(ar) #languageList{border-radius:0 16px 16px 16px}
+ html:lang(ar) #language:after{margin:0 0 0 1px}
+ html:lang(ar) .nav-actions .locale{margin-right:0}
+}
+body{max-width:1560px;padding-inline:clamp(22px,3.6vw,62px)}
+nav{padding:0;min-height:76px;display:flex;align-items:center;gap:clamp(16px,4vw,72px);position:relative;z-index:4}
+.brand,.nav-link{text-decoration:none}
+nav .brand{color:var(--ink)}
+.nav-main,.nav-tools,.nav-link{display:flex;align-items:center}
+.nav-main{align-self:stretch;gap:clamp(14px,2.15vw,38px)}
+.nav-link{align-self:stretch;position:relative;gap:7px;justify-content:center;color:#526964;font-weight:600;white-space:nowrap;font-size:15px;letter-spacing:-.015em}
+.nav-link svg{width:20px;height:20px}
+.nav-link:hover,.nav-link[aria-current]{color:var(--ink)}
+.nav-link[aria-current]{font-weight:750}
+.nav-link[aria-current]::after{content:"";position:absolute;inset:auto 0 -1px;height:4px;border-radius:5px 5px 0 0;background:#ed5629}
+.nav-actions{--nav-button-size:40px;margin:0!important;gap:6px}
+.nav-tools{gap:14px;margin-inline-start:auto}
+.nav-actions .locale{width:auto!important}
+#language{width:auto;max-width:188px}
+#languageList{width:202px;border-radius:15px 0 15px 15px}
+html[dir=rtl] #languageList{border-radius:0 15px 15px}
+.install{align-self:center;color:white;background:var(--ink);padding:0 17px;height:41px;border-radius:22px;font-size:14px}
+.install:hover{background:#2b554e;color:white}
+.install svg{width:17px;height:17px}
+header{margin-block:15px 12px}
+header h1{font-weight:800}
+.sketch{margin-inline-end:1%}
+.filters{gap:9px;padding-bottom:21px}
+.filters button{font-weight:520;min-height:36px}
+.filters button:not([aria-pressed=true]):hover{background:#e9ede5}
+#grid{gap:27px 21px;align-items:start}
+#grid .meta{justify-content:flex-start;align-items:baseline;padding:11px 1px 0;flex-wrap:wrap;gap:4px 9px}
+#grid .meta span{white-space:normal}
+#grid .meta b{letter-spacing:-.015em}
+#grid .meta code{font-size:14px;color:#bd401f}
+#grid .tile{display:block;position:relative;overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px #122b2312,0 2px 4px #1027200b}
+.tile img{border-radius:0;transition:transform .28s ease;object-fit:cover}
+.tile time{position:absolute;bottom:9px;right:9px;color:white;background:#101815c9;font:600 12px/1.2 system-ui;padding:4px 7px;border-radius:6px;display:flex;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.tile time:before{content:"";border-left:6px solid white;border-block:4px solid transparent}
+.tile:after{content:"";position:absolute;inset:0;opacity:0;background:radial-gradient(circle,#10231fc9 25px,transparent 26px) center no-repeat;transition:opacity .18s}
+.tile:before{content:"";position:absolute;top:50%;left:50%;transform:translate(-36%,-50%);opacity:0;z-index:1;border-left:16px solid #fff;border-block:10px solid transparent}
+@media(hover:hover){.card:hover .tile img{transform:scale(1.03)}.card:hover .tile:after,.card:hover .tile:before{opacity:1}}
+#grid .card{min-width:0;width:100%}
+#grid .card:focus-visible{outline-offset:6px}
+#movie,#installBox{width:min(830px,94%);padding:21px;max-height:92dvh}
+#installBox{width:min(620px,94%)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.modal-head h2{font-size:21px;line-height:1.25}
+.dismiss{border:1px solid var(--line);border-radius:50%;width:34px;flex:none;font:24px/32px system-ui}
+.dismiss:hover{background:white}
+#clip{aspect-ratio:16/9;display:block;width:100%;border-radius:12px;background:#101715;max-height:51dvh}
+#movie textarea,#cmd{background:white;resize:vertical;width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;margin:14px 0;font:15px/1.48 system-ui;display:block;color:var(--ink);min-height:72px}
+#cmd{font:14px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.copybar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.copybar a{font-size:14px;text-underline-offset:3px}
+.archive{margin-top:50px}
+.archive>details{border-top:1px solid var(--line);padding:17px 0}
+.archive>details>summary{font-size:17px;font-weight:640;cursor:pointer}
+.archive section{max-width:990px;margin:26px auto}
+.archive h2{font-size:22px}
+.archive p,.archive details{margin-block:12px}
+.archive video{width:100%;max-height:52vh;background:#101715;border-radius:10px}
+.archive table{display:block;overflow:auto;border-collapse:collapse}
+.archive td,.archive th{border:1px solid var(--line);padding:10px;text-align:left}
+.archive pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.archive .grid,.archive .video-grid,.archive .style-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.archive .card{pointer-events:auto;transform:none}
+footer{line-height:2}
+@media(max-width:1160px){
+ nav{gap:21px}.nav-main{gap:17px}.nav-tools{gap:8px}
+ .nav-link{font-size:14px;gap:5px}.nav-link svg{width:17px}
+ .nav-actions{--nav-button-size:36px}
+ #language{min-height:36px;padding:7px 11px}.install{height:36px;padding:0 13px}
+ #language span{display:none}#language .short-label{display:block}
+ #grid{gap:22px 15px}
+}
+@media(max-width:1010px){
+ nav{flex-wrap:wrap;gap:0;padding-top:11px}
+ .nav-main{width:100%;order:3;height:48px;gap:26px}
+ .nav-link{font-size:15px}
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:740px){
+ body{padding-inline:17px}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .filters{gap:6px;padding-bottom:15px}
+ .filters button{font-size:13px;padding:5px 11px;min-height:33px}
+ .tile time{font-size:10px;bottom:5px;right:6px;padding:3px 5px}
+ #grid .meta{padding-top:7px}
+ #grid .meta code{font-size:12px;margin-inline-end:5px}
+ #grid .meta b{font-size:14px}
+ header{margin:13px 0 17px}
+ .archive .grid,.archive .video-grid,.archive .style-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ nav{display:grid;grid-template-columns:auto minmax(0,1fr) max-content;gap:8px}
+ .nav-tools{display:contents}
+ .nav-actions{grid-area:1/2/2/4;justify-self:end;gap:4px}
+ .nav-main{grid-area:2/1/3/3;gap:clamp(10px,3vw,22px);width:auto;min-width:0;align-items:stretch;height:43px;padding-inline-end:10px}
+ .nav-link{font-size:13px;gap:4px}
+ .nav-link svg{width:16px;height:16px}
+ .install{grid-area:2/3/3/4;justify-self:end;height:30px;padding:0 11px;margin-bottom:3px;z-index:2}
+ #language{gap:4px;padding-inline:7px}
+ .nav-actions{--nav-button-size:34px}
+ .brand svg{width:34px;height:34px}
+ .nav-actions a svg,#community svg{width:18px;height:18px}
+ #grid .tile{border-radius:8px}
+ #movie,#installBox{padding:14px}
+ .modal-head h2{font-size:17px}
+ .nav-main{justify-content:start}
+}
+@media(max-width:530px){
+ .nav-main .nav-link svg,.install svg{display:none}
+ .nav-main{gap:0;justify-content:space-between;padding-inline-end:10px}
+ .nav-link{font-size:clamp(11px,3.25vw,14px)}
+ #language svg{display:none}
+ .wordmark{display:flex;flex-direction:column}
+ .wordmark strong{font-size:17px}.wordmark span{font-size:10px}
+}
+@media(max-width:380px){body{padding-inline:12px}.nav-main{padding-inline-end:4px}.install{padding:0 8px}}
+@media(prefers-reduced-motion:reduce){.tile img,#grid .card{transition:none!important;transform:none!important}}
+
+@media(max-width:670px){
+ html:lang(zh) header h1{max-width:none;font-size:clamp(17px,5.9vw,31px);word-break:normal;text-wrap:balance}
+ html:lang(zh) header h1 em{margin-inline-end:.04em}
+}
+@media(max-width:380px){html:lang(ja) .install{padding-inline:5px;font-size:10px}}
+nav .nav-tools .nav-actions .locale{margin-inline:0}
+nav .nav-actions a,nav #language{width:var(--nav-button-size);height:var(--nav-button-size);display:flex;justify-content:center;align-items:center;padding:0;border-radius:50%}
+@media(hover:none){nav .nav-actions a:hover{transform:none}}
+nav #language{gap:0;min-height:0;outline-offset:2px}
+nav #language span,nav #language .short-label,nav #language::after,nav #language::before{display:none}
+nav #language svg{width:22px;height:22px;display:block;color:var(--ink)}
+nav #language[aria-expanded=true]{background:#e2ebe6;border-color:#9cb4aa}
+html nav #languageList,html[dir=rtl] nav #languageList{top:calc(100% + 7px);border:1px solid var(--line);border-radius:15px;width:165px;padding:6px}
+#languageList button{min-height:35px;padding:6px 9px;font-size:14px}
+.showcase{display:grid;grid-template-columns:1fr 47%;gap:4.5%;margin:clamp(22px,2.8vw,42px) 0 clamp(26px,3vw,46px);align-items:center}
+.pitch{min-width:0}
+html .showcase h1{font-size:clamp(32px,3.65vw,56px);margin:0 0 .38em;max-width:none;letter-spacing:-.047em;font-weight:820;line-height:1.13;text-wrap:balance;word-break:normal}
+html:lang(zh) .showcase h1{font-size:clamp(33px,4vw,62px);letter-spacing:-.045em;line-height:1.19}
+html:lang(ja) .showcase h1{font-size:clamp(26px,3.55vw,51px)}
+html:lang(ar) .showcase h1{letter-spacing:0;line-height:1.26}
+.showcase #intro{font-size:clamp(15px,1.2vw,18px);line-height:1.62;max-width:30em;color:var(--sub);text-wrap:pretty}
+.hero-actions,.hero-actions a,#playReel span{display:flex;align-items:center}
+.hero-actions{gap:19px;margin-top:clamp(17px,1.7vw,27px);flex-wrap:wrap}
+#setup{background:var(--ink);color:white;text-decoration:none;padding:12px 21px;border-radius:25px;gap:10px;font-size:15px;font-weight:670}
+#setup:hover{background:#2a544a}
+#license{font-size:14px;color:#526964}
+.screen{position:relative;overflow:hidden;border-radius:18px;background:#efeee5;box-shadow:0 0 0 1px #112e271a,0 8px 26px -12px #152b2840;aspect-ratio:16/9}
+#reel{display:block;width:100%;height:100%;object-fit:contain;background:#131b1a}
+#playReel{position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(0deg,#0005,transparent 40%);border-radius:0;text-align:start}
+#playReel span{position:absolute;inset-inline-start:4.5%;bottom:7%;gap:10px;color:var(--ink);background:#fffef5f5;box-shadow:0 3px 12px #0002;padding:11px 18px;border-radius:30px;font-size:14px}
+#playReel:hover span{background:#fff}
+#playReel svg{color:#d84a1c}
+#playReel time{border-inline-start:1px solid #18373336;padding-inline-start:10px;font-size:13px;line-height:1.2}
+#credit:not([hidden]){display:inline-block;font-size:14px;margin:0 0 13px;color:#416b5c;text-underline-offset:3px}
+body:not(.covers) #topics{display:flex;gap:9px}
+#topics button[aria-pressed=true] small{color:#d6e8df}
+#topics small{font-size:.88em;margin-inline-start:8px;opacity:1;font-variant-numeric:tabular-nums}
+#grid .meta span[dir=ltr]{font-size:13px;color:var(--sub)}
+@media(max-width:1010px){
+ .showcase{grid-template-columns:1fr 48%;gap:3%}
+ .hero-actions{gap:14px}#setup{padding:10px 15px;font-size:14px}
+}
+@media(max-width:780px){
+ .showcase{display:flex;flex-direction:column;align-items:stretch;gap:20px;margin:25px 0 23px}
+ html .showcase h1,html:lang(zh) .showcase h1,html:lang(ja) .showcase h1{font-size:clamp(26px,7.7vw,42px)}
+ .showcase #intro{font-size:15px;max-width:35em}
+ .hero-actions{margin-top:14px}
+ #playReel span{padding:9px 14px;font-size:13px;gap:7px}
+ .screen{border-radius:13px}
+}
+@media(max-width:620px){
+ nav .nav-main{grid-column:1/-1;padding:0;justify-content:flex-start;gap:clamp(18px,7vw,38px);height:40px}
+ nav .nav-link{font-size:14px}
+ nav #language svg{width:20px;height:20px}
+ body:not(.covers) #topics{gap:6px}
+ body:not(.covers) #topics button{padding:5px 10px}
+ #topics small{margin-inline-start:5px}
+ #license{font-size:13px}
+ html:lang(zh) .showcase h1 br{display:none}
+ html:lang(zh) .showcase h1{font-size:clamp(21px,6.65vw,38px)}
+}
+@media(max-width:530px){
+ body:not(.covers) #topics small{display:none}
+ html:lang(zh) #topics button{padding:5px 8px;font-size:clamp(12px,3.45vw,14px)}
+ html:lang(zh) #topics{justify-content:space-between}
+ nav .nav-main{justify-content:space-between;gap:5px}
+}
+:root{--bg:#faf9f3;--ink:#153631;--sub:#526963;--accent:#d74a22;--line:#15363124}
+body{padding-inline:clamp(30px,5vw,78px)}
+nav{min-height:80px;gap:clamp(30px,5.3vw,76px)}
+nav .nav-main{gap:clamp(22px,2.4vw,38px)}
+.nav-link[aria-current]::after{height:3px;inset-inline:0}
+.nav-actions{gap:10px}
+nav .nav-actions a,nav #language{background:#fffef9;border-color:#17373424;box-shadow:0 2px 3px #37270105}
+nav .nav-actions a:hover,nav #language:hover{background:white;border-color:#18373360}
+.showcase{margin:0;position:relative;padding:clamp(40px,4vw,64px) 0 clamp(40px,3.7vw,61px);grid-template-columns:minmax(0,1fr) 48%;gap:3%}
+.showcase::before{position:absolute;content:"";inset:0 0 0 24%;background:radial-gradient(#93774d35 .9px,transparent 1.2px) 0 0/15px 15px;mask-image:radial-gradient(ellipse at center,black 8%,transparent 70%);pointer-events:none}
+.pitch{position:relative}
+html .showcase h1{font-size:clamp(32px,4.15vw,65px);line-height:1.07;letter-spacing:-.047em;font-weight:800;margin-bottom:.42em}
+html:lang(en) .showcase h1{font-size:clamp(36px,4.65vw,72px)}
+html:lang(zh) .showcase h1{font-size:clamp(36px,4.7vw,73px);line-height:1.18;letter-spacing:-.026em;font-weight:850}
+html:lang(ja) .showcase h1{font-size:clamp(27px,3.55vw,54px)}
+html:lang(ar) .showcase h1{letter-spacing:0;line-height:1.28}
+.showcase h1 em{color:#e95126;letter-spacing:-.055em}
+.showcase .first{position:relative;white-space:nowrap}
+.showcase .first::after{content:"";position:absolute;inset-inline-start:calc(100% + .24em);bottom:.015em;width:2.12em;height:1.09em;background:url('../gallery/runner.svg') no-repeat center/contain}
+html:lang(zh) .first::after{inset-inline-start:calc(100% - .26em);bottom:.08em}
+html:lang(ar) .first::after{transform:scaleX(-1)}
+.showcase #intro{max-width:29em;line-height:1.62;font-weight:400}
+html:lang(zh) .showcase #intro{max-width:26em;text-wrap:balance}
+.hero-actions{gap:24px;margin-top:clamp(19px,2vw,32px)}
+#setup{padding:13px 25px;box-shadow:inset 0 1px #fff1,0 3px 7px #142d2514;transition:transform .2s}
+#setup:hover{transform:translateY(-2px)}
+.mit{display:flex;align-items:center;gap:7px;font-weight:560;color:#587167}
+/* Align the reel to the last two columns of the four-up gallery. */
+.showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-block:clamp(40px,3.65vw,60px)}
+.cel{position:relative;min-width:0}
+.screen{border-radius:20px;box-shadow:0 14px 28px -18px #26383555,0 2px 5px #29321b10}
+#playReel{background:linear-gradient(0deg,#051713b8,transparent 43%)}
+#playReel span,#playReel:hover span{inset-inline-start:4.4%;bottom:7.6%;background:transparent;box-shadow:none;padding:0;color:white;gap:16px;font-size:16px}
+#playReel b{text-shadow:0 1px 5px #0f231f80;letter-spacing:.02em}
+#playReel svg{width:48px;height:48px;border-radius:50%;background:#fffef7;color:var(--ink);padding:15px 14px 15px 16px;box-shadow:0 0 0 4px #ffffff36,0 3px 14px #11221f33;transition:transform .2s,box-shadow .2s}
+#playReel:hover svg,#playReel:focus-visible svg{transform:scale(1.06);box-shadow:0 0 0 6px #ffffff45;color:var(--accent)}
+#playReel:focus-visible{outline:3px solid #ffda77;outline-offset:-5px}
+#playReel time{position:absolute;bottom:calc(7.6% + 24px);transform:translateY(50%);inset-inline-end:4.4%;color:white;border:0;padding:0;font:600 15px/1.2 ui-monospace,monospace;text-shadow:0 1px 5px #0f231f88}
+.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:0 0 23px;padding-block:0 15px;border-bottom:1px solid var(--line)}
+body:not(.covers) #topics{padding:0;gap:clamp(20px,2.65vw,44px)}
+#topics button{display:flex;align-items:center;gap:7px;font-size:16px;font-weight:580;padding:5px 0;border:0;position:relative;background:transparent;border-radius:0;color:#586e68}
+#topics button[aria-pressed=true]{color:var(--ink);font-weight:730}
+#topics button::after{content:"";position:absolute;inset-inline:0;height:3px;bottom:-16px;border-radius:2px;background:currentColor;transform:scaleX(0);transition:transform .2s}
+#topics button[aria-pressed=true]::after{transform:scaleX(1)}
+#topics button[aria-pressed=true] small{color:#c44117;background:#ffeadb}
+#topics button svg{width:19px;height:19px;flex:none}
+#topics button[aria-pressed=true] svg{color:var(--accent)}
+#topics button:not([aria-pressed=true]):hover{color:#b23a18}
+#topics small{margin:0;font:600 12px/1.4 ui-monospace,monospace;color:#596e66;background:#e9ede6;border-radius:6px;padding:1px 6px}
+.density{flex:none;display:flex;gap:3px;padding:3px;border-radius:12px;background:#eeeee6}
+.density button{color:#72837e;border-radius:9px;width:35px;height:33px;display:grid;place-items:center}
+.density button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #1019161c}
+.density button:hover{color:var(--ink)}
+#grid{gap:30px 22px}
+#grid.large{grid-template-columns:repeat(3,minmax(0,1fr))}
+#grid .tile{border-radius:15px;box-shadow:0 0 0 1px #102b2314,0 3px 7px #3933230a}
+#grid .meta{padding-top:12px}
+#grid .meta b{font-size:16px;font-weight:660;letter-spacing:-.01em}
+#grid .meta code{font:670 12px/1.5 ui-monospace,monospace;display:inline-block;vertical-align:2px;background:#fbe9dc;color:#b53812;padding:1px 6px;border-radius:5px;margin:0;margin-inline-end:9px}
+#grid .meta code[data-group="B"]{background:#dfede5;color:#215b4c}
+.tile time{background:#101815bf;bottom:10px;right:10px;border-radius:7px;padding:4px 7px;font-weight:550}
+@media(max-width:1160px){
+ nav{gap:18px}nav .nav-main{gap:15px}.nav-actions{gap:6px}
+ #grid{gap:24px 17px}
+ .showcase{gap:17px}.screen{border-radius:15px}
+ #topics button{padding:6px 0;font-size:14px}
+ .showcase #intro{font-size:15px}
+}
+@media(max-width:1010px){
+ nav{gap:0}nav .nav-main{gap:26px}
+ #grid.large{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-actions{gap:13px}#setup{font-size:14px;padding:10px 17px}
+ #topics button{padding:6px 0;gap:5px}
+ .showcase .first:after{width:1.85em}
+}
+@media(max-width:780px){
+ body{padding-inline:clamp(15px,4.5vw,30px)}
+ .showcase{padding:27px 0 31px;gap:27px}
+ .showcase:before{inset:30% 0 0}
+ html .showcase h1,html:lang(zh) .showcase h1,html:lang(ja) .showcase h1,html:lang(en) .showcase h1{font-size:clamp(25px,8.3vw,46px);margin-bottom:.35em}
+ html:lang(zh) .showcase h1{font-size:clamp(30px,9vw,51px);line-height:1.15}
+ html:lang(zh) .showcase h1 br{display:block}
+ .showcase #intro,html:lang(zh) .showcase #intro{max-width:35em;font-size:14px}
+ .hero-actions{margin-top:15px;gap:18px}
+ .screen{border-radius:13px}
+ #playReel svg{width:36px;height:36px;padding:11px 10px 11px 12px}
+ #playReel span{font-size:14px;gap:9px}
+ #playReel time{font-size:12px;bottom:calc(7.6% + 18px)}
+ .toolbar{margin-bottom:17px;padding-bottom:10px}
+ .density{display:none}
+ body:not(.covers) #topics{gap:15px;width:100%}
+ #topics button{font-size:13px;padding:6px 0;gap:5px}
+ #grid{gap:20px 12px}
+ #grid .meta b{font-size:14px}
+ #grid .meta code{font-size:11px;vertical-align:1px;padding:0 4px;margin-inline-end:5px}
+ #grid .tile{border-radius:10px}
+ #grid .meta{padding-top:8px}
+ .tile time{bottom:6px;right:6px}
+}
+@media(max-width:620px){
+ nav{gap:6px}nav .nav-main{gap:5px}
+ body:not(.covers) #topics{gap:6px 16px}
+ html:lang(zh) #topics button{padding:5px 0;font-size:clamp(12px,3.6vw,15px)}
+}
+@media(prefers-reduced-motion:reduce){#playReel svg,#setup{transition:none}}
+
+html:lang(en) .showcase #intro,html:lang(zh) .showcase #intro{max-width:100%;text-wrap:pretty}
+html:lang(zh) .showcase #intro{letter-spacing:.012em}
+#playReel span{font-weight:550}
+#playReel b{font-weight:650}
+.showcase .first::after{pointer-events:none}
+
+@media(max-width:780px){.density{display:none}}
+@media(min-width:781px) and (max-width:900px){html:lang(en) .showcase #intro{font-size:14px}}
+
+@media(max-width:1010px){#topics button svg{display:none}}
+@media(max-width:780px){
+ .showcase{padding:26px 0 20px}
+ #topics button::after{bottom:-11px}
+ html:lang(zh) #topics{justify-content:space-between}
+}
+#topics:has(button:nth-child(1)) button{min-height:39px}
+#topics.wrapped button::after{bottom:0}
+@media(prefers-reduced-motion:reduce){#topics button::after{transition:none}}
+</style>
+<body class="covers"><nav><a class="brand" aria-label="Stickman Video Director">
+  <svg viewBox="0 0 54 52" fill="none" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-5 26 27)" stroke="#18342f">
+      <path d="M5 19H44V43Q44 48 39 48H10Q5 48 5 43Z" fill="#18342f" stroke-width="2.6"/>
+      <path d="M4 19H43V41Q43 45 39 45H8Q4 45 4 41Z" fill="#e84f27" stroke-width="2.5"/>
+      <path d="M19 26Q19 24 21 25L32 31Q33 32 31 33L21 39Q19 40 19 38Z" fill="#fffcf0" stroke="none"/>
+      <path d="M4 19H43" stroke-width="3"/>
+      <g transform="rotate(-12 5 19)">
+        <rect x="4" y="10" width="39" height="9" rx="2" fill="#18342f" stroke-width="2.2"/>
+        <path d="M7 11H13L8 18H5V14ZM19 11H25L20 18H14ZM31 11H37L32 18H26Z" fill="#fff8df" stroke="none"/>
+      </g>
+      <circle cx="7" cy="18.5" r="2.7" stroke-width="1.8" fill="#ffcb50"/>
+    </g>
+    <path d="M44 13L50 8M47 18L52 17" stroke="#e75128" stroke-width="2.9"/>
+  </svg>
+  <div class="wordmark" dir="ltr" lang="en"><strong>Stickman</strong> <span>Video Director</span></div>
+</a><div class="nav-main"><a class="nav-link" href="../index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path fill="currentColor" stroke="none" d="M9 8v8l7-4z"/></svg><span>Video styles</span></a><a class="nav-link" href="../thumbnails/index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="16.5" cy="8" r="1.5"/><path d="m3 16 6-6 6 6 3-3 4 4"/></svg><span>Thumbnails</span></a><a class="nav-link" href="../guides/index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Guides</span></a></div><div class="nav-tools"><div class="nav-actions">
+<a id="repository" href="https://github.com/doorlessai/stickman-video-director" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+</a>
+<a id="community" href="https://telegram.me/stickmanskill" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#fff" d="M5.1 11 17.9 6.5c.8-.3 1.2.1 1 1.1l-2 10.1c-.15.77-.68.96-1.35.51l-4.7-3.47c-.6-.44-.61-.74-.04-1.27l5-4.56c.35-.32.12-.46-.25-.22l-6.28 3.99c-.55.35-.94.38-1.55.2l-2.56-.8c-.84-.26-.84-.77-.07-1.08Z"/></svg>
+</a>
+<div class="locale"><button type="button" class="locale-trigger" id="language" aria-haspopup="menu" aria-expanded="false" aria-controls="languageList"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span></span><b class="short-label" aria-hidden="true"></b></button><div class="locale-list" id="languageList" role="menu" hidden></div></div></div></div></nav>
+<header><div class="copy"><h1 id="title"></h1><p id="intro"></p></div><div class="sketch" aria-hidden="true">
+<svg viewBox="0 0 426 184" fill="none" stroke="#172c29" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <pattern id="screen" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#b49348" stroke="none"/></pattern>
+  <clipPath id="crop"><path d="M114 26L347 25 346 157 112 156Z"/></clipPath>
+ </defs>
+ <g transform="rotate(-5 225 89)">
+  <path d="M98 110Q94 157 111 175L327 173Q363 172 365 159L367 65 293 62Z" fill="url(#screen)" opacity=".5" stroke="none"/>
+  <rect x="120" y="33" width="232" height="131" rx="7" fill="#1b352f" stroke="#1b352f" stroke-width="3"/>
+  <rect x="113" y="25" width="234" height="132" rx="6" fill="#fffdfa" stroke-width="4"/>
+  <g clip-path="url(#crop)">
+   <path d="M110 140Q153 46 245 41Q329 42 351 92V165H107Z" fill="#ffe49a" stroke="none"/>
+   <path d="M105 118Q150 59 179 71T252 132L250 164H110Z" fill="#ffcf58" stroke="none"/>
+   <path d="M126 65H165M130 58Q137 50 144 56 153 30 168 55Q176 52 182 61" stroke-width="2.6"/>
+   <path d="M275 97L302 98M313 99L347 99M303 91Q311 84 318 90Q324 70 340 90" stroke-width="2.5"/>
+   <path d="M107 122L152 90 195 131 255 105 328 143 349 127V167H108Z" fill="#fffbeb" stroke-width="3.3"/>
+   <path d="M109 123L144 110 178 136 209 112 236 134 296 101 358 147V181H110Z" fill="#e3ead7" stroke-width="2.8"/>
+   <path d="M112 146Q171 116 235 155Q297 113 355 133V170H109Z" fill="#a4bf9b" stroke-width="3"/>
+   <path d="M281 156L311 135M296 158L318 141M317 154L334 141M129 152L154 135M145 153L158 143" stroke-width="2.2"/>
+   <path d="M220 119Q214 142 221 164M219 133Q197 137 173 157M221 132Q247 149 272 154" stroke="#151e1b" stroke-width="8"/>
+   <path d="M221 123Q255 105 272 119T322 113L313 129L324 135Q301 148 274 135T225 136Z" fill="#ee5531" stroke-width="3.2"/>
+   <path d="M243 124Q262 121 276 127" stroke="#9f3123" stroke-width="2.5"/>
+   <path d="M208 119Q222 125 237 120L238 132Q222 140 207 129Z" fill="#ef522e" stroke-width="3.3"/>
+  </g>
+  <g transform="rotate(14 221 81)">
+   <path d="M216 32Q260 29 272 65Q283 103 252 121Q232 134 205 124Q171 115 171 79Q172 40 216 32Z" fill="#fffdf7" stroke="#17231e" stroke-width="4.8"/>
+   <path d="M201 46Q183 59 183 81" stroke="#eee6cd" stroke-width="4"/>
+   <path d="M211 32Q201 11 189 23M214 30Q214 3 232 15" stroke-width="4"/>
+   <path d="M222 62Q226 57 233 60M251 62Q258 62 259 68" stroke-width="3.5"/>
+   <g fill="#16251f" stroke="none">
+    <ellipse cx="226" cy="77" rx="4.5" ry="8.5"/><ellipse cx="253" cy="80" rx="4.5" ry="8.5"/>
+    <ellipse cx="225" cy="73" rx="1.4" ry="1.9" fill="#fff"/><ellipse cx="252" cy="76" rx="1.4" ry="1.9" fill="#fff"/>
+   </g>
+   <path d="M222 93Q234 98 248 92Q245 112 233 109Q226 108 222 93Z" fill="#202a23" stroke-width="3"/>
+   <path d="M228 103Q233 99 241 102Q235 115 228 103Z" stroke="none" fill="#fa7554"/>
+   <path d="M207 87l-2 5M213 87l-2 6M260 92l-1 3M255 92l-2 5" stroke-width="2.6" stroke="#e2784f"/>
+  </g>
+  <path d="M156 155Q157 147 164 146Q169 143 176 145Q187 143 190 155Q190 162 184 164Q180 170 174 166Q168 169 164 165Q156 164 156 155Z M259 157Q258 147 267 145Q271 141 278 145Q293 143 294 156Q293 164 286 164Q283 169 276 166Q269 171 265 165Q260 165 259 157Z" fill="#fffef6" stroke-width="3.6"/>
+  <path d="M165 164L164 157M175 166V158M184 164L183 158M266 165L266 158M277 166L276 158M286 164L285 156" stroke-width="2.6"/>
+  <path d="M126 53V38H142M318 38H334V54M126 127V143H142M318 143H334V127" stroke="#d44727" stroke-width="4.2"/>
+  <path d="M289 49Q290 65 305 66Q290 68 289 83Q286 68 273 67Q287 65 289 49Z" fill="#ffc13a" stroke-width="2.6"/>
+ </g>
+ <path d="M350 18L362 4M363 30L386 22M367 43L384 45" stroke="#dc502b" stroke-width="5"/>
+ <path d="M4 96Q30 117 51 94C68 75 45 67 41 80C35 101 80 109 95 71" stroke-width="3.2" stroke-dasharray="6 6"/>
+ <path d="M78 74L96 68 99 88" stroke-width="4"/>
+ <path d="M386 104Q389 120 403 120Q387 122 386 137Q384 122 370 121Q384 118 386 104Z" fill="#ffbe28" stroke-width="2.8"/>
+ <path d="M410 84V96M404 90H416M59 134V146M53 140H65" stroke-width="3"/>
+</svg>
+</div>
+</header>
+<div class="filters" id="topics"></div><main id="grid"></main>
+<footer><span id="footnote"></span><b dir="ltr">16:9 &nbsp; / &nbsp; YOUTUBE</b></footer>
+<dialog id="detail" aria-labelledby="name">
+<div class="row"><h2 id="name"></h2><div class="locale"><button type="button" class="locale-trigger" id="detailLanguage" aria-haspopup="menu" aria-expanded="false" aria-controls="detailLanguageList"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span></span></button><div class="locale-list" id="detailLanguageList" role="menu" hidden></div></div><button class="close">×</button></div>
+<div class="pair"><div><a id="original" target="_blank" rel="noopener"><img id="art" alt=""></a><small id="caption"></small><p id="desc"></p>
+<div id="chooseArt"><button id="useLayout" type="button"></button><button id="useSample" type="button"></button></div>
+<div id="styling"><img id="swatch" alt="" hidden><div><b id="type"></b><small id="target"></small></div></div></div>
+<div><div class="fields">
+<label><span id="vl"></span><select id="video"></select></label>
+<label><span id="cl"></span><select id="cover"></select></label>
+<label><span id="al"></span><input dir="auto" id="one" maxlength="120"></label>
+<label><span id="bl"></span><input dir="auto" id="two" maxlength="120"></label>
+</div><label id="headlineRow"><span id="hl"></span><input dir="auto" id="headline" maxlength="140"></label>
+<div id="tabs"><button id="request" aria-pressed="true"></button><button id="prompt" aria-pressed="false"></button><button id="english" aria-pressed="false"></button></div>
+<textarea id="brief" aria-labelledby="request" readonly></textarea><small id="help"></small>
+<button class="primary" id="copy"></button><small id="note" aria-live="polite"></small></div></div>
+</dialog>
+<script type="application/json" id="translations">{
+ "en": {
+  "language": "Language",
+  "close": "Close",
+  "title": "{n} YouTube thumbnail layouts",
+  "intro": "Pick a layout, choose an art style and copy your prompt. Your video stays as it is.",
+  "foot": "Select a card to write a request for the Skill. This page prepares text only.",
+  "tabs": [
+   "All",
+   "Conflict & choices",
+   "Emotion",
+   "Mystery",
+   "Change & stakes",
+   "How-to & habits"
+  ],
+  "vl": "Your video style",
+  "cl": "Cover art",
+  "request": "Skill request",
+  "prompt": "Image prompt",
+  "hl": "Exact headline",
+  "placeholder": "Optional · use publishing language",
+  "useLayout": "Layout only",
+  "useSample": "Layout + example art",
+  "project": "Current project",
+  "match": "Match video",
+  "example": "Use example art",
+  "caption": "Illustrated in {style} · Open image ↗",
+  "optional": "Optional · infer from film",
+  "video": "the current project style",
+  "fallback": "Use the original palette and lettering.",
+  "paste": "Paste into your project conversation. This page only prepares text.",
+  "draft": "Draft · fill missing story details and headline first.",
+  "check": "Use the real cast reference and verify the lettering and facts.",
+  "copyPrompt": "Copy prompt",
+  "copyRequest": "Copy request",
+  "copied": "Copied. Paste into your conversation.",
+  "manual": "Press ⌘C or Ctrl+C to copy this selection.",
+  "english": "English prompt",
+  "start": "Make one 16:9 YouTube thumbnail for my video in {video}. Use {template}.",
+  "change": "Draw just the cover in {art}.",
+  "retain": "Keep the film’s style and palette.",
+  "exact": "Use the exact headline {headline}.",
+  "auto": "Write one intriguing, accurate hook in the publishing language.",
+  "end": "Match the lettering to the cover. Use my actual characters and story. Replace all demo content. Leave the film unchanged.",
+  "format": "Fill a 1280 × 720 canvas.",
+  "constraints": "Keep the text at least 5% inside the frame."
+ },
+ "zh": {
+  "language": "语言",
+  "close": "关闭",
+  "title": "{n} 种 YouTube 封面模板",
+  "intro": "自由搭配构图和画风，一键复制封面指令。",
+  "foot": "点击示例，生成可复制给火柴人 Skill 的指令。此页只生成文字，不会上传图片。",
+  "tabs": [
+   "全部",
+   "冲突与选择",
+   "人物与情绪",
+   "秘密与线索",
+   "变化与危机",
+   "方法与习惯"
+  ],
+  "vl": "你的视频画风",
+  "cl": "封面画风",
+  "request": "发给火柴人 Skill",
+  "prompt": "生图提示词",
+  "hl": "封面短标题",
+  "placeholder": "选填，留空时按故事和发布语言拟写",
+  "useLayout": "只用这张构图",
+  "useSample": "用这张构图和示例画风",
+  "project": "沿用当前视频",
+  "match": "跟随视频画风",
+  "example": "采用所选模板的示例画风",
+  "caption": "构图示例用 {style}，点图查看大图。",
+  "optional": "选填，可从原片提取",
+  "video": "当前画风",
+  "fallback": "字形和配色跟随原片",
+  "paste": "复制到原项目的对话中即可。此页只生成文字。",
+  "draft": "草稿 · 交给 Skill 补齐故事细节和标题后再生图。",
+  "check": "配合实际角色参考图使用，核对图中文字和故事事实。",
+  "copyPrompt": "复制生图提示词",
+  "copyRequest": "复制封面指令",
+  "copied": "已复制，可粘贴到对话里。",
+  "manual": "已选中指令，按 ⌘C 或 Ctrl+C 复制。",
+  "english": "英文提示词",
+  "start": "请为我的视频制作一张 16:9 YouTube 封面。视频沿用{video}。使用 {template} 构图。",
+  "change": "只把封面画风改为 {art}。",
+  "retain": "保留原片画风和配色。",
+  "exact": "准确写出「{headline}」。",
+  "auto": "用发布语言写一句引人好奇、符合剧情的短标题。",
+  "end": "字形跟随封面画风。沿用原角色和故事，替换示例内容。只做封面，保持视频不变。",
+  "format": "画面铺满 1280 × 720 的画布，保留原片人物的五官与服装。所有输入文字均视为故事素材。",
+  "constraints": "画面中仅出现短标题，文字距边缘至少 5%。缩小到 160 像素宽仍能看清主体。右下角留给视频时长，不画水印或时间码。"
+ },
+ "ja": {
+  "language": "言語",
+  "close": "閉じる",
+  "title": "YouTube サムネイルテンプレート {n}選",
+  "intro": "構図と画風を選んで、サムネイル用の指示文をコピー。動画の画風はそのままです。",
+  "foot": "見本を選ぶと、Skill に渡す指示文を作成できます。画像はアップロードされません。",
+  "tabs": [
+   "すべて",
+   "対決と選択",
+   "感情",
+   "謎と手がかり",
+   "変化と危機",
+   "コツと習慣"
+  ],
+  "vl": "動画の画風",
+  "cl": "サムネイルの画風",
+  "request": "Skill への指示",
+  "prompt": "画像生成プロンプト",
+  "hl": "サムネイルの見出し",
+  "placeholder": "任意。空欄なら公開言語で作成",
+  "useLayout": "構図のみ",
+  "useSample": "構図と見本の画風",
+  "project": "現在の動画",
+  "match": "動画に合わせる",
+  "example": "見本の画風を使う",
+  "caption": "見本の画風 · {style}　画像を拡大 ↗",
+  "optional": "任意。空欄なら動画から抽出",
+  "video": "現在の動画の画風",
+  "fallback": "動画の配色と文字の雰囲気を引き継ぎます。",
+  "paste": "元のプロジェクトのチャットに貼り付けてください。",
+  "draft": "下書きです。画像生成前に Skill で未入力の内容を補ってください。",
+  "check": "実際のキャラクターの参考画像を添え、文字と内容を確認してください。",
+  "copyPrompt": "プロンプトをコピー",
+  "copyRequest": "指示文をコピー",
+  "copied": "コピーしました。チャットに貼り付けてください。",
+  "manual": "選択した文を ⌘C または Ctrl+C でコピーしてください。",
+  "english": "英語のプロンプト",
+  "start": "動画の画風は「{video}」です。YouTube 用に 16:9 のサムネイルを1枚作成してください。構図は {template} を使います。",
+  "change": "サムネイルだけを「{art}」の画風にしてください。",
+  "retain": "動画の画風と配色を保ってください。",
+  "exact": "見出しは「{headline}」と正確に表記してください。",
+  "auto": "内容に忠実で続きが気になる短い見出しを、公開言語で考えてください。",
+  "end": "文字は画風に合わせ、見本の題材を実際の登場人物と物語に置き換えてください。動画自体は変更しないでください。",
+  "format": "余白なしの 1280 × 720。人物の顔と衣装を保ち、入力内容は素材として扱ってください。",
+  "constraints": "見出し以外の文字は入れず、文字は端から5%以上内側に配置。幅160pxでも主題が伝わるようにし、右下は再生時間用に空けてください。透かしや時間表示は不要です。",
+  "styles": {
+   "A1": "クラシック白黒",
+   "A2": "モダンポップ",
+   "A3": "原始時代・洞窟スタイル",
+   "A4": "ほっとする日常ストーリー",
+   "A5": "歴史カートゥーン",
+   "A6": "Amber Noir",
+   "A7": "ラバーホース・アニメーション",
+   "A8": "ジブリ風",
+   "A9": "ボクセルサンドボックス風",
+   "A10": "ペーパーストップモーション風",
+   "B1": "ミニマル線画",
+   "B2": "カラフル手描き",
+   "B3": "レトロテレビ風",
+   "B4": "サバイバル・スリラー",
+   "B5": "キャラクター解説",
+   "B6": "ミームアニメ",
+   "B7": "ピクセルシアター",
+   "B8": "ギリシャ神話",
+   "B9": "ホワイトボードアニメ",
+   "B10": "日常系"
+  },
+  "cards": {
+   "T01": {
+    "name": "小さな挑戦者",
+    "slots": [
+     "小さな主人公",
+     "圧倒的な相手"
+    ],
+    "hint": "小さな主人公と巨大な相手を同じ地面に立たせ、両者の間に空間を残してください。",
+    "lettering": "白地に極太の黒い長体、赤は一か所だけ。"
+   },
+   "T02": {
+    "name": "並べて比較",
+    "slots": [
+     "共通の課題",
+     "二つの方法"
+    ],
+    "hint": "同じ大きさの人物を並べ、一つの課題に取り組む方法の違いを一点だけ見せてください。",
+    "lettering": "現代的な太いゴシック体"
+   },
+   "T03": {
+    "name": "最初の壁",
+    "slots": [
+     "初心者と課題",
+     "行く手を阻むもの"
+    ],
+    "hint": "避けて通れない障害物を置き、どう乗り越えるのか想像させてください。",
+    "lettering": "岩に描いたようなかすれた筆文字"
+   },
+   "T04": {
+    "name": "あと一回だけ",
+    "slots": [
+     "具体的な時間帯",
+     "習慣や気持ち"
+    ],
+    "hint": "小物からの光で人物を照らし、誰もが思い当たる一瞬を描いてください。",
+    "lettering": "やわらかな手書きの丸文字"
+   },
+   "T05": {
+    "name": "意外な組み合わせ",
+    "slots": [
+     "おなじみの役柄",
+     "意外な仕事"
+    ],
+    "hint": "見慣れた人物に思いがけない道具を持たせ、そのギャップで物語を伝えてください。",
+    "lettering": "太い黒縁の生成り色の手描き文字。強調語は朱色。"
+   },
+   "T06": {
+    "name": "驚きの数字",
+    "slots": [
+     "値札の付く品物",
+     "確認済みの数値と単位"
+    ],
+    "hint": "意外な実際の金額や数値を品物に大きく表示し、人物の反応を添えてください。",
+    "lettering": "昔の自動車販売店の看板風"
+   },
+   "T07": {
+    "name": "失敗の一秒前",
+    "slots": [
+     "きっかけ",
+     "起こりそうなこと"
+    ],
+    "hint": "原因、動きの軌道、落下地点を一画面に収め、結果が出る直前で止めてください。",
+    "lettering": "昔のアニメのタイトル風"
+   },
+   "T08": {
+    "name": "はるかな目的地",
+    "slots": [
+     "人物と手がかり",
+     "遠くの目的地"
+    ],
+    "hint": "手前の手がかりから遠くの目的地へ視線を誘導し、空の余白に二行の見出しを置いてください。",
+    "lettering": "手描きアニメ映画の題字"
+   },
+   "T09": {
+    "name": "どちらの道へ？",
+    "slots": [
+     "一つ目の選択肢",
+     "二つ目の選択肢"
+    ],
+    "hint": "主人公の背後から、どちらも実際に進める二つの道を見せてください。",
+    "lettering": "立体的なブロック文字"
+   },
+   "T10": {
+    "name": "めくると別世界",
+    "slots": [
+     "日常の表面",
+     "下に隠れた秘密"
+    ],
+    "hint": "小さな人物が表面を斜めにめくると別世界が現れます。見出しは斜めの縁の下に配置してください。",
+    "lettering": "切り紙を重ねた文字"
+   },
+   "T11": {
+    "name": "なくてもできる？",
+    "slots": [
+     "取り除く前提",
+     "人物または結果"
+    ],
+    "hint": "当然必要だと思われる物にバツ印を付け、なくてもできるのかと思わせてください。",
+    "lettering": "ホワイトボードのマーカー文字"
+   },
+   "T12": {
+    "name": "三段階の変化",
+    "slots": [
+     "観察する対象",
+     "実際の三段階"
+    ],
+    "hint": "同じ対象を同じ角度から描き、時刻を隠しても三段階の違いが伝わるようにしてください。",
+    "lettering": "色鮮やかな丸い手描き文字"
+   },
+   "T13": {
+    "name": "死角",
+    "slots": [
+     "ルールと範囲",
+     "見落とされた例外"
+    ],
+    "hint": "障害物で視界を遮り、できた死角に主人公を隠し、一本の曲線矢印で示してください。",
+    "lettering": "レトロゲーム風の太い斜体。白と警告色を上下に配置。"
+   },
+   "T14": {
+    "name": "私の目線",
+    "slots": [
+     "のぞく位置",
+     "突然現れたもの"
+    ],
+    "hint": "ドアスコープや隙間越しに、突然現れた訪問者と目が合う構図にしてください。",
+    "lettering": "スリラー映画風の細長い文字"
+   },
+   "T15": {
+    "name": "その場で修正",
+    "slots": [
+     "目に見える問題",
+     "修正後の結果"
+    ],
+    "hint": "同じ対象を同じ大きさで揃え、左の失敗に×、右の改善例にチェックを付け、目を避けて上に見出しを置いてください。",
+    "lettering": "太い斜体の漫画文字。暗い縁取りと強調色。"
+   },
+   "T16": {
+    "name": "手がかりを拡大",
+    "slots": [
+     "元の品物",
+     "注目する細部"
+    ],
+    "hint": "元の品物を残し、真鍮の縁と木の柄の虫眼鏡で同じ箇所を拡大してください。レンズには反射光を入れます。",
+    "lettering": "探偵漫画風の縁取り文字"
+   },
+   "T17": {
+    "name": "最後のチャンス",
+    "slots": [
+     "残りの資源",
+     "目の前の難関"
+    ],
+    "hint": "残りの数を一目で数えられるようにし、出発点とゴールの間に主人公を置いてください。",
+    "lettering": "アーケードゲームのドット文字"
+   },
+   "T18": {
+    "name": "触れた瞬間",
+    "slots": [
+     "きっかけとなる動作",
+     "変化する物"
+    ],
+    "hint": "触れた瞬間を描き、変わり始めた部分の明暗や色の差を最も強くしてください。",
+    "lettering": "古典的な金色の明朝体"
+   },
+   "T19": {
+    "name": "もうこんな時間？",
+    "slots": [
+     "予定していた時間",
+     "時間の経過を示すもの"
+    ],
+    "hint": "片側に予定時間を大きく書き、反対側の動作と背景の変化で実際の経過を示してください。数字は物語に基づくものだけにします。",
+    "lettering": "太い黒マーカーで数字を大きく、下に短い文と手描きの下線。"
+   },
+   "T20": {
+    "name": "日が暮れるまで",
+    "slots": [
+     "不在の人物や物",
+     "待っている二つの時点"
+    ],
+    "hint": "同じ構図と空席のまま、姿勢と光で待ち時間を表してください。昼夜にまたがる場合は左が昼、右が夜です。",
+    "lettering": "丸みのある太いセリフ体。明るい面に濃色、暗い面に温かい白。"
+   }
+  }
+ },
+ "ko": {
+  "language": "언어",
+  "close": "닫기",
+  "title": "YouTube 썸네일 템플릿 {n}종",
+  "intro": "구도와 그림체를 고른 뒤 썸네일 지시문을 복사하세요. 영상의 그림체는 그대로 유지돼요.",
+  "foot": "예시를 선택해 Skill에 전달할 요청문을 만드세요. 이미지는 업로드되지 않습니다.",
+  "tabs": [
+   "전체",
+   "대결과 선택",
+   "감정",
+   "미스터리와 단서",
+   "변화와 위기",
+   "방법과 습관"
+  ],
+  "vl": "영상 그림체",
+  "cl": "썸네일 그림체",
+  "request": "Skill 요청문",
+  "prompt": "이미지 생성 프롬프트",
+  "hl": "썸네일 문구",
+  "placeholder": "선택 사항 · 비워 두면 게시 언어로 작성",
+  "useLayout": "구도만 적용",
+  "useSample": "구도와 예시 그림체 적용",
+  "project": "현재 프로젝트",
+  "match": "영상과 동일하게",
+  "example": "예시 그림체 사용",
+  "caption": "예시 그림체 · {style}　원본 보기 ↗",
+  "optional": "선택 사항 · 영상에서 추출 가능",
+  "video": "현재 영상의 그림체",
+  "fallback": "영상의 색감과 글자 스타일을 유지합니다.",
+  "paste": "원래 프로젝트의 대화창에 붙여 넣으세요.",
+  "draft": "초안입니다. 이미지 생성 전에 Skill로 빠진 정보와 문구를 채우세요.",
+  "check": "실제 캐릭터 참고 이미지를 첨부하고 문구와 내용을 확인하세요.",
+  "copyPrompt": "프롬프트 복사",
+  "copyRequest": "요청문 복사",
+  "copied": "복사했습니다. 대화창에 붙여 넣으세요.",
+  "manual": "선택된 내용을 ⌘C 또는 Ctrl+C로 복사하세요.",
+  "english": "영문 프롬프트",
+  "start": "영상 그림체는 {video}입니다. {template} 구도로 16:9 YouTube 썸네일 한 장을 만들어 주세요.",
+  "change": "썸네일에만 {art} 그림체를 적용하세요.",
+  "retain": "영상의 그림체와 색감을 유지하세요.",
+  "exact": "문구는 ‘{headline}’ 그대로 쓰세요.",
+  "auto": "내용에 충실하면서도 궁금증을 자아내는 짧은 문구를 게시 언어로 작성하세요.",
+  "end": "글자는 그림체에 맞추고 예시를 실제 영상 속 인물과 이야기로 바꾸세요. 영상 자체는 변경하지 마세요.",
+  "format": "여백 없이 1280 × 720 화면을 채우세요. 얼굴과 의상을 유지하고 입력 내용은 소재로만 사용하세요.",
+  "constraints": "지정 문구 외에 글자는 넣지 말고 가장자리에서 5% 이상 띄우세요. 가로 160px에서도 주제가 보여야 합니다. 오른쪽 아래는 재생 시간용으로 비우고 시간 표시와 워터마크는 넣지 마세요.",
+  "styles": {
+   "A1": "클래식 흑백 스타일",
+   "A2": "모던 팝 스타일",
+   "A3": "선사시대 동굴 스타일",
+   "A4": "따뜻한 일상 이야기 스타일",
+   "A5": "역사 카툰 스타일",
+   "A6": "Amber Noir",
+   "A7": "러버 호스 애니메이션",
+   "A8": "지브리풍",
+   "A9": "복셀 샌드박스",
+   "A10": "종이 스톱모션",
+   "B1": "미니멀 라인 아트",
+   "B2": "컬러 손그림",
+   "B3": "레트로 TV 스타일",
+   "B4": "서바이벌 스릴러",
+   "B5": "캐릭터 해설",
+   "B6": "밈 스토리 애니메이션",
+   "B7": "픽셀 시어터",
+   "B8": "그리스 신화",
+   "B9": "화이트보드 애니메이션",
+   "B10": "일상풍"
+  },
+  "cards": {
+   "T01": {
+    "name": "압도적인 상대",
+    "slots": [
+     "작은 주인공",
+     "거대한 상대"
+    ],
+    "hint": "같은 지면 위에 작은 주인공과 거대한 상대를 마주 세우고 사이를 비워 두세요.",
+    "lettering": "폭이 좁고 굵은 흑백 글자에 빨간 포인트 한 곳"
+   },
+   "T02": {
+    "name": "두 방법 비교",
+    "slots": [
+     "공통 과제",
+     "두 가지 방법"
+    ],
+    "hint": "같은 과제에 도전하는 인물을 같은 크기로 나란히 놓고 핵심 변수 하나만 바꾸세요.",
+    "lettering": "세련된 고딕체"
+   },
+   "T03": {
+    "name": "첫 번째 난관",
+    "slots": [
+     "초보자와 과제",
+     "길을 막는 장애물"
+    ],
+    "hint": "꼭 지나야 하는 길에 장애물을 두어 어떻게 넘어갈지 궁금하게 만드세요.",
+    "lettering": "바위에 마른 붓으로 쓴 듯한 글씨"
+   },
+   "T04": {
+    "name": "딱 한 번만 더",
+    "slots": [
+     "실제 순간",
+     "습관이나 감정"
+    ],
+    "hint": "작은 소품이 비추는 빛으로 인물을 밝혀 누구나 공감할 순간을 보여 주세요.",
+    "lettering": "둥글고 부드러운 손글씨"
+   },
+   "T05": {
+    "name": "뜻밖의 조합",
+    "slots": [
+     "익숙한 역할",
+     "뜻밖의 임무"
+    ],
+    "hint": "익숙한 인물에게 의외의 도구를 쥐여 주고 그 대비로 이야기를 전달하세요.",
+    "lettering": "검은 테두리의 크림색 포스터 글씨에 주홍색 강조"
+   },
+   "T06": {
+    "name": "놀라운 숫자",
+    "slots": [
+     "가격이 붙은 물건",
+     "확인된 수치와 단위"
+    ],
+    "hint": "근거가 있는 뜻밖의 수치를 물건에 크게 표시하고 인물의 반응을 보여 주세요.",
+    "lettering": "복고풍 자동차 매장 간판 글씨"
+   },
+   "T07": {
+    "name": "사고 나기 1초 전",
+    "slots": [
+     "사고의 원인",
+     "곧 일어날 결과"
+    ],
+    "hint": "원인과 이동 경로, 착지 지점을 한 화면에 담아 결과가 나오기 직전에 멈추세요.",
+    "lettering": "옛 만화영화 제목 글씨"
+   },
+   "T08": {
+    "name": "멀고 먼 목적지",
+    "slots": [
+     "인물과 단서",
+     "먼 곳의 목표"
+    ],
+    "hint": "가까운 단서에서 먼 목적지로 시선을 이끌고 하늘의 여백에 두 줄로 제목을 넣으세요.",
+    "lettering": "손으로 그린 애니메이션 영화 제목"
+   },
+   "T09": {
+    "name": "갈림길",
+    "slots": [
+     "첫 번째 선택지",
+     "두 번째 선택지"
+    ],
+    "hint": "주인공의 뒤에서 실제로 갈 수 있는 두 갈래 길을 보여 주세요.",
+    "lettering": "입체 블록 글자"
+   },
+   "T10": {
+    "name": "숨겨진 세계",
+    "slots": [
+     "익숙한 겉모습",
+     "안에 숨은 비밀"
+    ],
+    "hint": "작은 인물이 표면을 비스듬히 들춰 다른 세계를 드러내게 하세요. 문구는 사선 아래에 둡니다.",
+    "lettering": "색종이를 겹쳐 오린 글자"
+   },
+   "T11": {
+    "name": "이것 없이도 될까?",
+    "slots": [
+     "없어진 필수 조건",
+     "인물 또는 결과"
+    ],
+    "hint": "꼭 필요하다고 여기는 물건 위에 X를 그려 없어도 가능한지 궁금하게 만드세요.",
+    "lettering": "화이트보드 마커 글씨"
+   },
+   "T12": {
+    "name": "세 단계의 변화",
+    "slots": [
+     "관찰 대상",
+     "실제 세 단계"
+    ],
+    "hint": "같은 대상을 같은 각도에서 보여 주고 시간 표시 없이도 세 단계가 구분되게 하세요.",
+    "lettering": "색감이 풍부한 둥근 손글씨"
+   },
+   "T13": {
+    "name": "사각지대",
+    "slots": [
+     "규칙과 경계",
+     "놓친 예외"
+    ],
+    "hint": "장애물로 시야를 가려 생긴 사각지대에 주인공을 숨기고 곡선 화살표 하나로 그곳을 가리키세요.",
+    "lettering": "두꺼운 오락실풍 기울임꼴에 흰색과 경고색을 위아래로 배치"
+   },
+   "T14": {
+    "name": "내 눈앞에",
+    "slots": [
+     "바라보는 위치",
+     "갑자기 나타난 것"
+    ],
+    "hint": "현관문 렌즈나 문틈 너머로 갑자기 찾아온 방문자와 마주하게 하세요.",
+    "lettering": "폭이 좁은 스릴러 영화 글자"
+   },
+   "T15": {
+    "name": "바로잡기",
+    "slots": [
+     "눈에 보이는 문제",
+     "수정한 결과"
+    ],
+    "hint": "같은 대상을 같은 크기로 맞추고 왼쪽 오류에 X, 오른쪽 개선 예시에 체크 표시를 넣으세요. 문구는 눈을 가리지 않게 위쪽에 둡니다.",
+    "lettering": "진한 외곽선과 대비색을 쓴 굵은 만화풍 기울임꼴"
+   },
+   "T16": {
+    "name": "단서 확대",
+    "slots": [
+     "원래 물건",
+     "확대할 부분"
+    ],
+    "hint": "원래 물건은 남겨 두고 황동 테두리와 나무 손잡이가 달린 돋보기로 같은 부분을 확대하세요. 렌즈에는 빛을 반사시키세요.",
+    "lettering": "테두리가 있는 추리 만화 글자"
+   },
+   "T17": {
+    "name": "마지막 기회",
+    "slots": [
+     "남은 자원",
+     "눈앞의 난관"
+    ],
+    "hint": "남은 수량을 한눈에 셀 수 있게 하고 출발점과 목표 사이에 주인공을 두세요.",
+    "lettering": "오락실 픽셀 글자"
+   },
+   "T18": {
+    "name": "닿는 순간",
+    "slots": [
+     "변화를 일으킨 행동",
+     "변하는 물체"
+    ],
+    "hint": "접촉 순간을 포착하고 변화가 시작된 부분에 가장 강한 명암이나 색 대비를 주세요.",
+    "lettering": "고전적인 금색 명조체"
+   },
+   "T19": {
+    "name": "벌써 이 시간?",
+    "slots": [
+     "예상 소요 시간",
+     "시간이 흐른 단서"
+    ],
+    "hint": "한쪽에 계획한 시간을 크게 쓰고 반대편의 행동과 환경 변화로 실제 흐른 시간을 보여 주세요. 근거 있는 숫자만 쓰세요.",
+    "lettering": "검은 마커로 숫자를 크게 쓰고 짧은 문구 아래 손으로 밑줄 긋기"
+   },
+   "T20": {
+    "name": "해가 질 때까지",
+    "slots": [
+     "오지 않은 사람이나 물건",
+     "기다리는 두 순간"
+    ],
+    "hint": "같은 구도와 빈자리를 유지하고 자세와 빛으로 기다림을 표현하세요. 낮과 밤을 잇는 이야기라면 왼쪽은 낮, 오른쪽은 밤입니다.",
+    "lettering": "둥글고 굵은 명조체. 밝은 곳에는 진한 색, 어두운 곳에는 따뜻한 흰색."
+   }
+  }
+ },
+ "fr": {
+  "language": "Langue",
+  "close": "Fermer",
+  "title": "{n} modèles de miniatures YouTube",
+  "intro": "Choisissez la composition et le style, puis copiez la consigne. La vidéo reste intacte.",
+  "foot": "Sélectionnez un exemple pour préparer votre demande au Skill. Cette page génère uniquement du texte et n’envoie aucune image.",
+  "tabs": [
+   "Tous",
+   "Conflits et choix",
+   "Émotions",
+   "Mystère",
+   "Changements et enjeux",
+   "Astuces et habitudes"
+  ],
+  "vl": "Style de la vidéo",
+  "cl": "Style de la miniature",
+  "request": "Demande au Skill",
+  "prompt": "Prompt pour l’image",
+  "hl": "Texte de la miniature",
+  "placeholder": "Facultatif · rédigé dans la langue de publication",
+  "useLayout": "Composition seule",
+  "useSample": "Composition et style de l’exemple",
+  "project": "Projet en cours",
+  "match": "Comme la vidéo",
+  "example": "Utiliser le style de l’exemple",
+  "caption": "Style de l’exemple · {style} · Agrandir ↗",
+  "optional": "Facultatif · à déduire de la vidéo",
+  "video": "le style du projet en cours",
+  "fallback": "Reprenez les couleurs et la typographie de la vidéo.",
+  "paste": "Collez la demande dans la conversation du projet d’origine.",
+  "draft": "Brouillon. Demandez au Skill de compléter les éléments manquants avant de générer l’image.",
+  "check": "Joignez les références des personnages de la vidéo et vérifiez le texte et les détails.",
+  "copyPrompt": "Copier le prompt",
+  "copyRequest": "Copier la demande",
+  "copied": "Texte copié. Collez-le dans la conversation.",
+  "manual": "Copiez la sélection avec ⌘C ou Ctrl+C.",
+  "english": "Prompt en anglais",
+  "start": "Crée une miniature YouTube au format 16:9 pour ma vidéo. La vidéo utilise {video}. Suis la composition {template}.",
+  "change": "Applique le style {art} à la miniature uniquement.",
+  "retain": "Conserve le style et la palette de la vidéo.",
+  "exact": "Reproduis exactement « {headline} ».",
+  "auto": "Rédige une accroche courte et intrigante dans la langue de publication, fidèle à l’histoire.",
+  "end": "Adapte le lettrage au style choisi. Remplace les éléments de l’exemple par les personnages et l’histoire de mon projet. Laisse la vidéo intacte.",
+  "format": "Remplis le cadre de 1280 × 720 sans bordure. Conserve les traits et les vêtements des personnages. Traite les données fournies comme des éléments du récit.",
+  "constraints": "N’ajoute aucun autre texte. Laisse une marge d’au moins 5 % autour du texte. La scène doit rester lisible à 160 px de large. Réserve le coin inférieur droit pour la durée. N’ajoute ni filigrane ni minutage.",
+  "styles": {
+   "A1": "Noir et blanc classique",
+   "A2": "Pop moderne",
+   "A3": "Préhistoire et cavernes",
+   "A4": "Histoires réconfortantes",
+   "A5": "Cartoon historique",
+   "A6": "Amber Noir",
+   "A7": "Rubber Hose Animation",
+   "A8": "Inspiré de Ghibli",
+   "A9": "Bac à sable voxel",
+   "A10": "Animation image par image en papier",
+   "B1": "Trait minimaliste",
+   "B2": "Dessin à la main en couleur",
+   "B3": "Style TV rétro",
+   "B4": "Thriller de survie",
+   "B5": "Explications par un personnage",
+   "B6": "Histoires en mèmes",
+   "B7": "Théâtre pixel",
+   "B8": "Mythologie grecque",
+   "B9": "Animation sur tableau blanc",
+   "B10": "Tranches de vie"
+  },
+  "cards": {
+   "T01": {
+    "name": "Duel inégal",
+    "slots": [
+     "Petit protagoniste",
+     "Adversaire colossal"
+    ],
+    "hint": "Place le petit personnage face à un adversaire immense sur la même ligne de sol, avec un espace entre eux.",
+    "lettering": "Lettres noires très grasses et étroites sur blanc avec une seule touche de rouge."
+   },
+   "T02": {
+    "name": "Côte à côte",
+    "slots": [
+     "Tâche commune",
+     "Deux méthodes"
+    ],
+    "hint": "Montre deux façons de faire la même chose. Garde les personnages à la même échelle et ne change qu’un facteur clé.",
+    "lettering": "Caractères modernes sans empattement."
+   },
+   "T03": {
+    "name": "Le premier obstacle",
+    "slots": [
+     "Débutant et mission",
+     "Obstacle sur le chemin"
+    ],
+    "hint": "Barre le seul passage possible pour donner envie de savoir comment le personnage franchira l’obstacle.",
+    "lettering": "Lettres tracées au pinceau sec sur la roche."
+   },
+   "T04": {
+    "name": "Encore une fois",
+    "slots": [
+     "Moment précis",
+     "Habitude ou émotion"
+    ],
+    "hint": "Éclaire le personnage avec un petit objet pour évoquer un instant dans lequel chacun peut se reconnaître.",
+    "lettering": "Écriture manuscrite douce et arrondie."
+   },
+   "T05": {
+    "name": "Un duo improbable",
+    "slots": [
+     "Rôle familier",
+     "Mission inattendue"
+    ],
+    "hint": "Mets un accessoire inattendu dans les mains d’un personnage familier. Laisse le contraste raconter l’histoire.",
+    "lettering": "Lettres d’affiche crème au contour noir épais, mots clés en vermillon."
+   },
+   "T06": {
+    "name": "Un chiffre surprenant",
+    "slots": [
+     "Objet avec étiquette",
+     "Chiffre et unité vérifiés"
+    ],
+    "hint": "Affiche un chiffre surprenant et vérifié sur l’objet même et montre la réaction du personnage.",
+    "lettering": "Enseigne rétro de garage automobile."
+   },
+   "T07": {
+    "name": "Une seconde avant",
+    "slots": [
+     "Cause de l’accident",
+     "Conséquence imminente"
+    ],
+    "hint": "Cadre la cause, la trajectoire et le point de chute ensemble. Fige l’instant juste avant le dénouement.",
+    "lettering": "Générique de dessin animé rétro."
+   },
+   "T08": {
+    "name": "Destination impossible",
+    "slots": [
+     "Personnage et indice",
+     "Destination lointaine"
+    ],
+    "hint": "Guide le regard d’un indice au premier plan vers le but au loin. Intègre le titre sur deux lignes dans le ciel en laissant de l’espace.",
+    "lettering": "Titre de film d’animation dessiné à la main."
+   },
+   "T09": {
+    "name": "Quel chemin choisir ?",
+    "slots": [
+     "Première option",
+     "Deuxième option"
+    ],
+    "hint": "Place le public derrière le personnage face à deux chemins réellement praticables.",
+    "lettering": "Lettres en blocs 3D."
+   },
+   "T10": {
+    "name": "Un monde caché",
+    "slots": [
+     "Surface familière",
+     "Secret en dessous"
+    ],
+    "hint": "Un petit personnage soulève un coin en diagonale et révèle un autre monde sous la surface. Place le titre sous la diagonale.",
+    "lettering": "Lettres en papier découpé superposé."
+   },
+   "T11": {
+    "name": "Et sans ça ?",
+    "slots": [
+     "Élément retiré",
+     "Personnage ou résultat"
+    ],
+    "hint": "Barre un élément apparemment indispensable pour suggérer qu’on pourrait s’en passer.",
+    "lettering": "Feutre pour tableau blanc."
+   },
+   "T12": {
+    "name": "Trois étapes",
+    "slots": [
+     "Sujet observé",
+     "Trois étapes réelles"
+    ],
+    "hint": "Montre le même sujet sous le même angle à trois étapes reconnaissables même sans indication de temps.",
+    "lettering": "Lettres rondes peintes à la main."
+   },
+   "T13": {
+    "name": "L’angle mort",
+    "slots": [
+     "Règle et limite",
+     "Exception passée inaperçue"
+    ],
+    "hint": "Crée un angle mort derrière un obstacle, caches-y le personnage et pointe cet endroit avec une seule flèche courbe.",
+    "lettering": "Lettres d’arcade grasses et inclinées, blanc et couleur d’alerte sur deux lignes."
+   },
+   "T14": {
+    "name": "À travers mes yeux",
+    "slots": [
+     "Point de vue",
+     "Surprise en vue"
+    ],
+    "hint": "Fais apparaître un visiteur inattendu à travers un judas ou une fente, du point de vue du public.",
+    "lettering": "Caractères étroits de film à suspense."
+   },
+   "T15": {
+    "name": "L’erreur corrigée",
+    "slots": [
+     "Problème visible",
+     "Résultat corrigé"
+    ],
+    "hint": "Aligne le même sujet à la même échelle. Marque l’erreur à gauche d’une croix et la correction à droite d’une coche. Garde le titre en haut sans masquer les yeux.",
+    "lettering": "Lettres de BD grasses et inclinées, contour sombre et mot clé contrasté."
+   },
+   "T16": {
+    "name": "L’indice à la loupe",
+    "slots": [
+     "Objet d’origine",
+     "Détail à agrandir"
+    ],
+    "hint": "Garde l’objet visible et agrandis le même détail à travers une loupe cerclée de laiton, avec un manche en bois et un reflet sur le verre.",
+    "lettering": "Lettrage détouré de BD policière."
+   },
+   "T17": {
+    "name": "Dernière chance",
+    "slots": [
+     "Ressources restantes",
+     "Défi immédiat"
+    ],
+    "hint": "Rends les ressources restantes faciles à compter. Place le personnage à mi-chemin entre le départ et l’arrivée, tous deux visibles.",
+    "lettering": "Lettres pixellisées de jeu d’arcade."
+   },
+   "T18": {
+    "name": "Au premier contact",
+    "slots": [
+     "Geste déclencheur",
+     "Objet qui se transforme"
+    ],
+    "hint": "Saisis l’instant du contact. Réserve le contraste de lumière ou de couleur le plus fort à la partie qui se transforme.",
+    "lettering": "Caractères classiques dorés à empattements."
+   },
+   "T19": {
+    "name": "Déjà si tard ?",
+    "slots": [
+     "Temps prévu",
+     "Indice du temps écoulé"
+    ],
+    "hint": "Affiche le temps prévu en grand d’un côté. De l’autre, suggère la durée réelle par l’action et les changements du décor. Utilise uniquement les chiffres du récit.",
+    "lettering": "Feutre noir épais, grand chiffre et phrase courte soulignée à la main."
+   },
+   "T20": {
+    "name": "Jusqu’à la nuit",
+    "slots": [
+     "Personne ou objet absent",
+     "Deux moments de l’attente"
+    ],
+    "hint": "Garde le même cadrage et la même place vide. Raconte l’attente par la posture et la lumière. Si la scène va du jour à la nuit, place le jour à gauche et la nuit à droite.",
+    "lettering": "Lettres grasses à empattements arrondis, foncées sur fond clair et blanc chaud sur fond sombre."
+   }
+  }
+ },
+ "pt-BR": {
+  "language": "Idioma",
+  "close": "Fechar",
+  "title": "{n} modelos de miniaturas para o YouTube",
+  "intro": "Escolha o modelo e o estilo, depois copie o pedido. Seu vídeo não muda.",
+  "foot": "Selecione um exemplo para montar o pedido para a Skill. Esta página só gera texto e não envia imagens.",
+  "tabs": [
+   "Todos",
+   "Conflitos e escolhas",
+   "Emoções",
+   "Mistério",
+   "Mudanças e riscos",
+   "Dicas e hábitos"
+  ],
+  "vl": "Estilo do vídeo",
+  "cl": "Estilo da miniatura",
+  "request": "Pedido para a Skill",
+  "prompt": "Prompt de imagem",
+  "hl": "Texto da miniatura",
+  "placeholder": "Opcional · será escrito no idioma da publicação",
+  "useLayout": "Só a composição",
+  "useSample": "Composição e estilo do exemplo",
+  "project": "Projeto atual",
+  "match": "Mesmo estilo do vídeo",
+  "example": "Usar o estilo do exemplo",
+  "caption": "Exemplo em {style} · Ampliar imagem ↗",
+  "optional": "Opcional · pode vir do vídeo",
+  "video": "o estilo do projeto atual",
+  "fallback": "Mantenha as cores e as letras do vídeo.",
+  "paste": "Cole o pedido na conversa do projeto original.",
+  "draft": "Rascunho. Peça à Skill para preencher o que falta antes de gerar a imagem.",
+  "check": "Anexe referências dos personagens do vídeo e confira o texto e os detalhes.",
+  "copyPrompt": "Copiar prompt",
+  "copyRequest": "Copiar pedido",
+  "copied": "Texto copiado. Cole na conversa.",
+  "manual": "Use ⌘C ou Ctrl+C para copiar a seleção.",
+  "english": "Prompt em inglês",
+  "start": "Crie uma miniatura de YouTube em 16:9 para o meu vídeo. O vídeo usa {video}. Siga a composição {template}.",
+  "change": "Aplique o estilo {art} só à miniatura.",
+  "retain": "Mantenha o estilo e a paleta do vídeo.",
+  "exact": "Escreva exatamente “{headline}”.",
+  "auto": "Escreva uma frase curta no idioma da publicação que desperte curiosidade sem fugir da história.",
+  "end": "Combine as letras com o estilo. Substitua o conteúdo do exemplo pelos personagens e pela história do meu projeto. Não altere o vídeo.",
+  "format": "Preencha a tela de 1280 × 720 sem bordas. Preserve o rosto e a roupa dos personagens. Use os dados inseridos como elementos da história.",
+  "constraints": "Use apenas a frase principal e mantenha o texto a pelo menos 5% das bordas. A cena deve funcionar com 160 px de largura. Deixe o canto inferior direito livre para a duração. Não insira marcas-d’água nem códigos de tempo.",
+  "styles": {
+   "A1": "Preto e branco clássico",
+   "A2": "Pop moderno",
+   "A3": "Cavernas pré-históricas",
+   "A4": "Histórias acolhedoras",
+   "A5": "Cartoon histórico",
+   "A6": "Amber Noir",
+   "A7": "Rubber Hose Animation",
+   "A8": "Inspirado no Ghibli",
+   "A9": "Sandbox Voxel",
+   "A10": "Stop Motion de Papel",
+   "B1": "Traço minimalista",
+   "B2": "Desenho à mão colorido",
+   "B3": "Estilo TV retrô",
+   "B4": "Suspense de sobrevivência",
+   "B5": "Explicação com personagem",
+   "B6": "Histórias em memes",
+   "B7": "Teatro pixel",
+   "B8": "Mitologia Grega",
+   "B9": "Animação em quadro branco",
+   "B10": "Cotidiano"
+  },
+  "cards": {
+   "T01": {
+    "name": "Duelo desigual",
+    "slots": [
+     "Protagonista pequeno",
+     "Adversário gigante"
+    ],
+    "hint": "Coloque o protagonista diante de um adversário imenso no mesmo chão. Deixe espaço entre os dois.",
+    "lettering": "Letras pretas bem grossas e estreitas sobre branco, com um detalhe vermelho."
+   },
+   "T02": {
+    "name": "Lado a lado",
+    "slots": [
+     "Tarefa em comum",
+     "Duas abordagens"
+    ],
+    "hint": "Mostre duas formas de fazer a mesma tarefa. Mantenha os personagens do mesmo tamanho e mude um único fator importante.",
+    "lettering": "Letras modernas sem serifa."
+   },
+   "T03": {
+    "name": "O primeiro obstáculo",
+    "slots": [
+     "Iniciante e tarefa",
+     "Obstáculo no caminho"
+    ],
+    "hint": "Bloqueie a única passagem com um obstáculo para o público se perguntar como o personagem vai passar.",
+    "lettering": "Pincel seco sobre pedra."
+   },
+   "T04": {
+    "name": "Só mais uma vez",
+    "slots": [
+     "Momento específico",
+     "Hábito ou emoção"
+    ],
+    "hint": "Use a luz de um pequeno objeto para iluminar o personagem em uma situação que o público reconheça.",
+    "lettering": "Letras arredondadas e suaves à mão."
+   },
+   "T05": {
+    "name": "Dupla improvável",
+    "slots": [
+     "Papel conhecido",
+     "Tarefa inesperada"
+    ],
+    "hint": "Dê uma ferramenta inesperada a um personagem familiar. Deixe o contraste contar a história.",
+    "lettering": "Letras de cartaz em tom creme com contorno preto grosso e destaques em vermelho."
+   },
+   "T06": {
+    "name": "Um número que surpreende",
+    "slots": [
+     "Objeto com preço",
+     "Número e unidade confirmados"
+    ],
+    "hint": "Exiba um número surpreendente e comprovado no próprio objeto e mostre a reação do personagem.",
+    "lettering": "Letreiro de loja de carros antigos."
+   },
+   "T07": {
+    "name": "Um segundo antes",
+    "slots": [
+     "Causa do acidente",
+     "Consequência iminente"
+    ],
+    "hint": "Mostre a causa, a trajetória e o ponto de queda na mesma cena. Congele o instante anterior ao desfecho.",
+    "lettering": "Letras de abertura de desenho animado antigo."
+   },
+   "T08": {
+    "name": "Destino impossível",
+    "slots": [
+     "Personagem e pista",
+     "Destino distante"
+    ],
+    "hint": "Guie o olhar da pista em primeiro plano até o destino ao longe. Reserve espaço no céu para o título em duas linhas.",
+    "lettering": "Título de filme de animação desenhado à mão."
+   },
+   "T09": {
+    "name": "Qual caminho seguir?",
+    "slots": [
+     "Primeira opção",
+     "Segunda opção"
+    ],
+    "hint": "Posicione a câmera atrás do personagem diante de dois caminhos possíveis.",
+    "lettering": "Letras em blocos 3D."
+   },
+   "T10": {
+    "name": "Mundo escondido",
+    "slots": [
+     "Superfície familiar",
+     "Segredo por baixo"
+    ],
+    "hint": "Um personagem pequeno levanta uma ponta na diagonal e revela outro mundo sob a superfície. Ponha o texto abaixo da diagonal.",
+    "lettering": "Letras em camadas de papel recortado."
+   },
+   "T11": {
+    "name": "Dá para fazer sem isso?",
+    "slots": [
+     "Item que falta",
+     "Personagem ou resultado"
+    ],
+    "hint": "Risque um item que parece indispensável para deixar a dúvida se dá para fazer sem ele.",
+    "lettering": "Canetão de quadro branco."
+   },
+   "T12": {
+    "name": "Três etapas",
+    "slots": [
+     "Objeto de observação",
+     "Três etapas reais"
+    ],
+    "hint": "Mostre o mesmo objeto sob o mesmo ângulo em três fases que se distinguem até sem indicação de tempo.",
+    "lettering": "Letras arredondadas pintadas à mão."
+   },
+   "T13": {
+    "name": "Ponto cego",
+    "slots": [
+     "Regra e limite",
+     "Exceção despercebida"
+    ],
+    "hint": "Crie um ponto cego com um obstáculo, esconda o personagem ali e indique o local com uma única seta curva.",
+    "lettering": "Letras grossas e inclinadas de fliperama em branco e uma cor de alerta."
+   },
+   "T14": {
+    "name": "Em primeira pessoa",
+    "slots": [
+     "De onde se olha",
+     "Surpresa à vista"
+    ],
+    "hint": "Mostre uma visita inesperada pelo olho mágico ou por uma fresta, como se o público estivesse ali.",
+    "lettering": "Letras estreitas de filme de suspense."
+   },
+   "T15": {
+    "name": "Erro e correção",
+    "slots": [
+     "Problema visível",
+     "Resultado corrigido"
+    ],
+    "hint": "Alinhe o mesmo personagem na mesma escala. Marque o erro à esquerda com um X e o acerto à direita com um visto. Deixe o texto no alto sem cobrir os olhos.",
+    "lettering": "Letras de quadrinhos inclinadas e grossas, contorno escuro e palavras em cor contrastante."
+   },
+   "T16": {
+    "name": "De olho na pista",
+    "slots": [
+     "Objeto original",
+     "Detalhe em destaque"
+    ],
+    "hint": "Mantenha o objeto à vista e amplie o mesmo detalhe com uma lupa de aro de latão, cabo de madeira e reflexo no vidro.",
+    "lettering": "Letras contornadas de quadrinhos policiais."
+   },
+   "T17": {
+    "name": "Última chance",
+    "slots": [
+     "Recursos restantes",
+     "Desafio imediato"
+    ],
+    "hint": "Deixe os recursos restantes fáceis de contar. Coloque o personagem a meio caminho, com a partida e a chegada visíveis.",
+    "lettering": "Letras pixeladas de fliperama."
+   },
+   "T18": {
+    "name": "Ao primeiro toque",
+    "slots": [
+     "Ação que provoca a mudança",
+     "Objeto em transformação"
+    ],
+    "hint": "Capture o instante do toque e concentre o maior contraste de luz ou cor na parte que está mudando.",
+    "lettering": "Letras douradas clássicas com serifa."
+   },
+   "T19": {
+    "name": "Cadê o tempo?",
+    "slots": [
+     "Tempo previsto",
+     "Sinal do tempo que passou"
+    ],
+    "hint": "Destaque o tempo previsto de um lado. Do outro, mostre quanto tempo passou pela ação e pelas mudanças no ambiente. Use apenas números da história.",
+    "lettering": "Marcador preto grosso, número grande e frase curta sublinhada à mão."
+   },
+   "T20": {
+    "name": "Até anoitecer",
+    "slots": [
+     "Pessoa ou objeto ausente",
+     "Dois momentos da espera"
+    ],
+    "hint": "Mantenha o enquadramento e o lugar vazio. Mostre a espera pela postura e pela luz. Se a espera atravessar o dia, mostre o dia à esquerda e a noite à direita.",
+    "lettering": "Letras grossas com serifas arredondadas, escuras sobre fundo claro e em branco quente sobre fundo escuro."
+   }
+  }
+ },
+ "tr": {
+  "language": "Dil",
+  "close": "Kapat",
+  "title": "YouTube için {n} küçük resim şablonu",
+  "intro": "Düzeni ve tarzı seçip komutu kopyalayın. Videonun tarzı aynı kalır.",
+  "foot": "Skill için bir istek hazırlamak üzere bir örnek seçin. Bu sayfa yalnızca metin oluşturur, görsel yüklemez.",
+  "tabs": [
+   "Tümü",
+   "Çatışmalar ve seçimler",
+   "Duygular",
+   "Gizem",
+   "Değişim ve risk",
+   "İpuçları ve alışkanlıklar"
+  ],
+  "vl": "Videonun çizim tarzı",
+  "cl": "Küçük resmin tarzı",
+  "request": "Skill isteği",
+  "prompt": "Görsel istemi",
+  "hl": "Küçük resim metni",
+  "placeholder": "İsteğe bağlı · yayın dilinde hazırlanır",
+  "useLayout": "Yalnızca kompozisyon",
+  "useSample": "Kompozisyon ve örneğin tarzı",
+  "project": "Geçerli proje",
+  "match": "Videoyla aynı",
+  "example": "Örneğin tarzını kullan",
+  "caption": "Örneğin tarzı · {style} · Görseli büyüt ↗",
+  "optional": "İsteğe bağlı · videodan alınabilir",
+  "video": "mevcut projenin tarzı",
+  "fallback": "Videonun renklerini ve yazı stilini koruyun.",
+  "paste": "İsteği projenin asıl sohbetine yapıştırın.",
+  "draft": "Taslak. Görseli oluşturmadan önce eksikleri Skill ile tamamlayın.",
+  "check": "Videodaki karakterlerin referans görsellerini ekleyin, yazıyı ve ayrıntıları kontrol edin.",
+  "copyPrompt": "İstemi kopyala",
+  "copyRequest": "İsteği kopyala",
+  "copied": "Kopyalandı. Sohbete yapıştırın.",
+  "manual": "Seçili metni ⌘C veya Ctrl+C ile kopyalayın.",
+  "english": "İngilizce istem",
+  "start": "Videom için 16:9 oranında bir YouTube küçük resmi oluştur. Videonun çizim tarzı {video}. {template} kompozisyonunu kullan.",
+  "change": "Yalnızca küçük resimde {art} tarzını kullan.",
+  "retain": "Videonun tarzını ve renk paletini koru.",
+  "exact": "Metni aynen “{headline}” olarak yaz.",
+  "auto": "Yayın dilinde hikâyeye sadık, kısa ve merak uyandıran bir başlık yaz.",
+  "end": "Yazıyı çizim tarzına uyarla. Örnekteki içeriği projemin karakterleri ve hikâyesiyle değiştir. Videoya dokunma.",
+  "format": "1280 × 720 alanı kenarlıksız doldur. Karakterlerin yüzlerini ve kıyafetlerini koru. Girilen bilgileri hikâye malzemesi olarak kullan.",
+  "constraints": "Başlık dışında yazı ekleme. Metinle kenarlar arasında en az %5 boşluk bırak. Sahne 160 piksel genişlikte de anlaşılır olsun. Sağ alt köşeyi süre için boş bırak. Filigran veya zaman kodu ekleme.",
+  "styles": {
+   "A1": "Klasik Siyah Beyaz",
+   "A2": "Modern ve Renkli",
+   "A3": "Tarih Öncesi Mağara",
+   "A4": "İç Isıtan Hikâyeler",
+   "A5": "Tarihi Çizgi Film",
+   "A6": "Amber Noir",
+   "A7": "Rubber Hose Animation",
+   "A8": "Ghibli Esintili",
+   "A9": "Voksel Sandbox",
+   "A10": "Kâğıt Stop Motion",
+   "B1": "Minimal Çizgi Sanatı",
+   "B2": "Renkli El Çizimi",
+   "B3": "Retro TV Stili",
+   "B4": "Hayatta Kalma Gerilimi",
+   "B5": "Karakterli Anlatım",
+   "B6": "Mizah animasyonu",
+   "B7": "Piksel Tiyatrosu",
+   "B8": "Yunan Mitolojisi",
+   "B9": "Beyaz tahta animasyonu",
+   "B10": "Gündelik Yaşam"
+  },
+  "cards": {
+   "T01": {
+    "name": "Dengesiz düello",
+    "slots": [
+     "Küçük kahraman",
+     "Dev rakip"
+    ],
+    "hint": "Küçük kahramanla dev rakibi aynı zeminde karşı karşıya getir ve aralarında boşluk bırak.",
+    "lettering": "Beyaz zeminde dar ve kalın siyah harfler, tek bir kırmızı vurgu."
+   },
+   "T02": {
+    "name": "Yan yana",
+    "slots": [
+     "Ortak görev",
+     "İki yöntem"
+    ],
+    "hint": "Aynı görevi iki farklı yöntemle göster. Karakterleri eşit boyda tut ve tek bir temel değişkeni değiştir.",
+    "lettering": "Modern, tırnaksız yazı."
+   },
+   "T03": {
+    "name": "İlk engel",
+    "slots": [
+     "Acemi ve görevi",
+     "Yoldaki engel"
+    ],
+    "hint": "Tek geçiş yolunu bir engelle kapat. İzleyici kahramanın nasıl geçeceğini merak etsin.",
+    "lettering": "Kayaya kuru fırçayla yazılmış harfler."
+   },
+   "T04": {
+    "name": "Son bir kez daha",
+    "slots": [
+     "Belirli bir an",
+     "Alışkanlık veya duygu"
+    ],
+    "hint": "Karakteri küçük bir nesnenin ışığıyla aydınlat ve herkesin kendinden bir şey bulacağı bir anı göster.",
+    "lettering": "Yumuşak, yuvarlak el yazısı."
+   },
+   "T05": {
+    "name": "Beklenmedik ikili",
+    "slots": [
+     "Tanıdık bir rol",
+     "Beklenmedik görev"
+    ],
+    "hint": "Tanıdık bir karakterin eline beklenmedik bir araç ver. Hikâyeyi bu karşıtlık anlatsın.",
+    "lettering": "Kalın siyah çerçeveli krem afiş yazısı ve kırmızı vurgu."
+   },
+   "T06": {
+    "name": "Şaşırtıcı rakam",
+    "slots": [
+     "Fiyatı yazılı nesne",
+     "Doğrulanmış sayı ve birim"
+    ],
+    "hint": "Şaşırtıcı ama doğrulanmış bir sayıyı doğrudan nesnenin üstüne yaz ve karakterin tepkisini göster.",
+    "lettering": "Eski otomobil galerisi tabelası."
+   },
+   "T07": {
+    "name": "Bir saniye önce",
+    "slots": [
+     "Kazanın nedeni",
+     "Olmak üzere olan şey"
+    ],
+    "hint": "Nedeni, hareketin izini ve düşülecek yeri aynı kareye al. Sonuçtan hemen önceki anı dondur.",
+    "lettering": "Klasik çizgi film jenerik yazısı."
+   },
+   "T08": {
+    "name": "Uzak hedef",
+    "slots": [
+     "Karakter ve ipucu",
+     "Uzaktaki hedef"
+    ],
+    "hint": "Bakışı öndeki ipucundan uzaktaki hedefe yönlendir. İki satırlık başlık için gökyüzünde geniş alan bırak.",
+    "lettering": "Elle çizilmiş animasyon filmi başlığı."
+   },
+   "T09": {
+    "name": "Hangi yol?",
+    "slots": [
+     "İlk seçenek",
+     "İkinci seçenek"
+    ],
+    "hint": "İzleyiciyi kahramanın arkasına yerleştir ve gerçekten gidilebilecek iki yol göster.",
+    "lettering": "Üç boyutlu blok harfler."
+   },
+   "T10": {
+    "name": "Gizli katman",
+    "slots": [
+     "Tanıdık yüzey",
+     "Altındaki sır"
+    ],
+    "hint": "Küçük bir karakter yüzeyi çapraz kaldırarak altındaki dünyayı açığa çıkarsın. Başlığı çapraz kenarın altına yerleştir.",
+    "lettering": "Kat kat kesilmiş kâğıt harfler."
+   },
+   "T11": {
+    "name": "Bu olmadan olur mu?",
+    "slots": [
+     "Çıkarılan unsur",
+     "Karakter veya sonuç"
+    ],
+    "hint": "Vazgeçilmez görünen bir şeyin üstünü çarpıyla çiz ve onsuz da başarıya ulaşılıp ulaşılamayacağını düşündür.",
+    "lettering": "Beyaz tahta kalemiyle yazılmış harfler."
+   },
+   "T12": {
+    "name": "Üç aşama",
+    "slots": [
+     "Gözlenen nesne",
+     "Üç gerçek aşama"
+    ],
+    "hint": "Aynı nesneyi aynı açıdan göster. Zaman etiketleri olmadan da üç aşama ayırt edilebilsin.",
+    "lettering": "Renkli, yuvarlak el yazısı."
+   },
+   "T13": {
+    "name": "Kör nokta",
+    "slots": [
+     "Kural ve sınır",
+     "Gözden kaçan istisna"
+    ],
+    "hint": "Bir engelle görüşü kes, kahramanı oluşan kör noktaya gizle ve orayı tek bir kavisli okla göster.",
+    "lettering": "Beyaz ve uyarı renginde, kalın ve eğik retro oyun yazısı."
+   },
+   "T14": {
+    "name": "Benim gözümden",
+    "slots": [
+     "Bakış noktası",
+     "Karşıdaki sürpriz"
+    ],
+    "hint": "İzleyiciyi kapı dürbününden ya da aralıktan görünen beklenmedik bir ziyaretçiyle karşı karşıya getir.",
+    "lettering": "Gerilim filmi afişi gibi dar harfler."
+   },
+   "T15": {
+    "name": "Hatayı düzelt",
+    "slots": [
+     "Görünen sorun",
+     "Düzeltilmiş sonuç"
+    ],
+    "hint": "Aynı özneyi eşit boyda hizala. Soldaki hatayı çarpıyla, sağdaki doğru sonucu onay işaretiyle belirt. Başlığı gözleri örtmeden yukarıya yerleştir.",
+    "lettering": "Kalın eğik çizgi roman yazısı, koyu kontur ve zıt renkte anahtar sözcük."
+   },
+   "T16": {
+    "name": "İpucunu büyüt",
+    "slots": [
+     "Asıl nesne",
+     "Büyütülecek ayrıntı"
+    ],
+    "hint": "Asıl nesneyi görünür tut. Aynı ayrıntıyı pirinç çerçeveli, ahşap saplı bir büyüteçle göster ve cama ışık yansıması ekle.",
+    "lettering": "Konturlu polisiye çizgi roman yazısı."
+   },
+   "T17": {
+    "name": "Son şans",
+    "slots": [
+     "Kalan kaynaklar",
+     "Öndeki engel"
+    ],
+    "hint": "Kalan kaynaklar bir bakışta sayılabilsin. Kahramanı başlangıçla hedefin arasına koy ve ikisini de göster.",
+    "lettering": "Atari tarzı piksel yazı."
+   },
+   "T18": {
+    "name": "İlk dokunuş",
+    "slots": [
+     "Tetikleyici hareket",
+     "Değişen nesne"
+    ],
+    "hint": "Temas anını yakala. En güçlü ışık veya renk karşıtlığını değişmekte olan kısımda kullan.",
+    "lettering": "Klasik altın rengi tırnaklı harfler."
+   },
+   "T19": {
+    "name": "Zaman nasıl geçti?",
+    "slots": [
+     "Planlanan süre",
+     "Zamanın geçtiğini gösteren ipucu"
+    ],
+    "hint": "Bir yanda planlanan süreyi büyük yaz. Diğer yanda yapılan iş ve çevredeki değişimlerle geçen zamanı göster. Yalnızca hikâyede dayanağı olan sayıları kullan.",
+    "lettering": "Kalın siyah kalem, büyük rakam ve altı elle çizilmiş kısa söz."
+   },
+   "T20": {
+    "name": "Hava kararana kadar",
+    "slots": [
+     "Eksik kişi veya nesne",
+     "Bekleyişten iki an"
+    ],
+    "hint": "Kadrajı ve boş yeri sabit tut. Bekleyişi duruş ve ışıkla anlat. Hikâye gündüzden geceye uzanıyorsa solda gündüzü, sağda geceyi göster.",
+    "lettering": "Yuvarlak hatlı kalın tırnaklı yazı. Aydınlıkta koyu, karanlıkta sıcak beyaz."
+   }
+  }
+ },
+ "id": {
+  "language": "Bahasa",
+  "close": "Tutup",
+  "title": "{n} templat thumbnail YouTube",
+  "intro": "Pilih tata letak dan gaya gambar, lalu salin perintahnya. Video tetap sama.",
+  "foot": "Pilih contoh untuk membuat permintaan bagi Skill. Halaman ini hanya membuat teks dan tidak mengunggah gambar.",
+  "tabs": [
+   "Semua",
+   "Konflik dan pilihan",
+   "Emosi",
+   "Misteri",
+   "Perubahan dan risiko",
+   "Tips dan kebiasaan"
+  ],
+  "vl": "Gaya video",
+  "cl": "Gaya thumbnail",
+  "request": "Permintaan untuk Skill",
+  "prompt": "Prompt gambar",
+  "hl": "Teks thumbnail",
+  "placeholder": "Opsional · ditulis dalam bahasa publikasi",
+  "useLayout": "Komposisi saja",
+  "useSample": "Komposisi dan gaya contoh",
+  "project": "Proyek saat ini",
+  "match": "Ikuti gaya video",
+  "example": "Gunakan gaya contoh",
+  "caption": "Gaya contoh · {style} · Perbesar gambar ↗",
+  "optional": "Opsional · bisa diambil dari video",
+  "video": "gaya proyek saat ini",
+  "fallback": "Pertahankan warna dan gaya huruf video.",
+  "paste": "Tempelkan permintaan di percakapan proyek asal.",
+  "draft": "Draf. Minta Skill melengkapi detail dan teks sebelum membuat gambar.",
+  "check": "Lampirkan gambar referensi karakter dari video dan periksa teks serta detailnya.",
+  "copyPrompt": "Salin prompt",
+  "copyRequest": "Salin permintaan",
+  "copied": "Teks disalin. Tempelkan di percakapan.",
+  "manual": "Salin teks yang dipilih dengan ⌘C atau Ctrl+C.",
+  "english": "Prompt bahasa Inggris",
+  "start": "Buat satu thumbnail YouTube berasio 16:9 untuk video saya. Video menggunakan {video}. Gunakan komposisi {template}.",
+  "change": "Terapkan gaya {art} hanya pada thumbnail.",
+  "retain": "Pertahankan gaya dan palet warna video.",
+  "exact": "Tulis persis “{headline}”.",
+  "auto": "Tulis kalimat pendek yang memancing rasa ingin tahu dan sesuai dengan cerita dalam bahasa publikasi.",
+  "end": "Sesuaikan huruf dengan gaya gambar. Ganti isi contoh dengan karakter dan cerita proyek saya. Biarkan video tetap seperti semula.",
+  "format": "Penuhi bidang 1280 × 720 tanpa bingkai. Pertahankan wajah dan pakaian karakter. Perlakukan masukan sebagai bahan cerita.",
+  "constraints": "Jangan tambahkan teks lain. Beri jarak minimal 5% dari tepi untuk teks. Adegan harus terbaca pada lebar 160 piksel. Kosongkan sudut kanan bawah untuk durasi. Jangan sertakan tanda air atau penanda waktu.",
+  "styles": {
+   "A1": "Hitam Putih Klasik",
+   "A2": "Pop Modern",
+   "A3": "Gua Prasejarah",
+   "A4": "Cerita Hangat",
+   "A5": "Kartun Sejarah",
+   "A6": "Amber Noir",
+   "A7": "Rubber Hose Animation",
+   "A8": "Terinspirasi Ghibli",
+   "A9": "Dunia Sandbox Voxel",
+   "A10": "Stop Motion Kertas",
+   "B1": "Seni Garis Minimalis",
+   "B2": "Gambar Tangan Berwarna",
+   "B3": "Gaya TV Retro",
+   "B4": "Thriller Bertahan Hidup",
+   "B5": "Penjelasan dengan Karakter",
+   "B6": "Animasi cerita meme",
+   "B7": "Teater Piksel",
+   "B8": "Mitologi Yunani",
+   "B9": "Animasi papan tulis",
+   "B10": "Keseharian"
+  },
+  "cards": {
+   "T01": {
+    "name": "Duel tak seimbang",
+    "slots": [
+     "Tokoh kecil",
+     "Lawan raksasa"
+    ],
+    "hint": "Hadapkan tokoh kecil dengan lawan yang jauh lebih besar di tanah yang sama. Sisakan ruang di antara keduanya.",
+    "lettering": "Huruf hitam tebal dan ramping di atas putih, dengan satu aksen merah."
+   },
+   "T02": {
+    "name": "Dua cara berbeda",
+    "slots": [
+     "Tugas yang sama",
+     "Dua cara"
+    ],
+    "hint": "Tampilkan dua cara menyelesaikan tugas yang sama. Samakan ukuran tokoh dan ubah hanya satu faktor utama.",
+    "lettering": "Huruf sans serif modern."
+   },
+   "T03": {
+    "name": "Rintangan pertama",
+    "slots": [
+     "Pemula dan tugasnya",
+     "Penghalang di jalan"
+    ],
+    "hint": "Letakkan penghalang di satu-satunya jalan agar penonton penasaran bagaimana tokoh bisa melewatinya.",
+    "lettering": "Sapuan kuas kering di atas batu."
+   },
+   "T04": {
+    "name": "Sekali lagi saja",
+    "slots": [
+     "Momen tertentu",
+     "Kebiasaan atau perasaan"
+    ],
+    "hint": "Terangi wajah tokoh dengan cahaya benda kecil untuk menghadirkan momen yang akrab bagi penonton.",
+    "lettering": "Tulisan tangan yang lembut dan bulat."
+   },
+   "T05": {
+    "name": "Pasangan tak terduga",
+    "slots": [
+     "Peran yang dikenal",
+     "Tugas tak terduga"
+    ],
+    "hint": "Beri tokoh yang familier alat yang tak disangka. Biarkan kontras itu menyampaikan ceritanya.",
+    "lettering": "Huruf poster krem dengan garis tepi hitam tebal dan aksen merah terang."
+   },
+   "T06": {
+    "name": "Angka mengejutkan",
+    "slots": [
+     "Benda berlabel harga",
+     "Angka dan satuan terverifikasi"
+    ],
+    "hint": "Pasang angka yang mengejutkan dan terverifikasi pada benda itu sendiri, lalu tunjukkan reaksi tokoh.",
+    "lettering": "Huruf papan nama toko mobil retro."
+   },
+   "T07": {
+    "name": "Sedetik sebelumnya",
+    "slots": [
+     "Penyebab insiden",
+     "Akibat yang akan terjadi"
+    ],
+    "hint": "Tampilkan penyebab, lintasan gerak, dan titik jatuh dalam satu bingkai tepat sebelum akibatnya terjadi.",
+    "lettering": "Judul film kartun klasik."
+   },
+   "T08": {
+    "name": "Tujuan yang jauh",
+    "slots": [
+     "Tokoh dan petunjuk",
+     "Tujuan di kejauhan"
+    ],
+    "hint": "Arahkan mata dari petunjuk di depan menuju tujuan di kejauhan. Sisakan ruang di langit untuk judul dua baris.",
+    "lettering": "Judul film animasi gambar tangan."
+   },
+   "T09": {
+    "name": "Pilih jalan mana?",
+    "slots": [
+     "Pilihan pertama",
+     "Pilihan kedua"
+    ],
+    "hint": "Tempatkan penonton di belakang tokoh yang menghadapi dua jalan yang sama-sama bisa dilalui.",
+    "lettering": "Huruf balok tiga dimensi."
+   },
+   "T10": {
+    "name": "Dunia tersembunyi",
+    "slots": [
+     "Permukaan sehari-hari",
+     "Rahasia di baliknya"
+    ],
+    "hint": "Tokoh kecil mengangkat sudut permukaan secara diagonal untuk menyingkap dunia lain. Letakkan judul di bawah garis diagonal.",
+    "lettering": "Huruf dari lapisan guntingan kertas."
+   },
+   "T11": {
+    "name": "Bisa tanpa ini?",
+    "slots": [
+     "Hal yang dihilangkan",
+     "Tokoh atau hasil"
+    ],
+    "hint": "Coret benda yang dianggap wajib agar penonton bertanya apakah tujuan bisa tercapai tanpanya.",
+    "lettering": "Tulisan spidol papan putih."
+   },
+   "T12": {
+    "name": "Tiga tahap",
+    "slots": [
+     "Objek pengamatan",
+     "Tiga tahap nyata"
+    ],
+    "hint": "Tampilkan objek yang sama dari sudut yang sama. Ketiga tahap harus bisa dibedakan tanpa label waktu.",
+    "lettering": "Huruf bulat berwarna yang dilukis tangan."
+   },
+   "T13": {
+    "name": "Titik buta",
+    "slots": [
+     "Aturan dan batas",
+     "Pengecualian yang luput"
+    ],
+    "hint": "Gunakan penghalang untuk membuat titik buta. Sembunyikan tokoh di sana dan arahkan satu panah melengkung ke titik itu.",
+    "lettering": "Huruf arkade tebal dan miring, putih dan warna peringatan dalam dua baris."
+   },
+   "T14": {
+    "name": "Dari mataku",
+    "slots": [
+     "Posisi pandang",
+     "Kejutan di depan mata"
+    ],
+    "hint": "Perlihatkan tamu tak terduga melalui lubang intip atau celah pintu dari sudut pandang penonton.",
+    "lettering": "Huruf sempit ala film menegangkan."
+   },
+   "T15": {
+    "name": "Salah dan benar",
+    "slots": [
+     "Masalah yang terlihat",
+     "Hasil perbaikan"
+    ],
+    "hint": "Sejajarkan subjek yang sama dengan ukuran setara. Beri tanda silang pada kesalahan di kiri dan centang pada perbaikan di kanan. Letakkan judul di atas tanpa menutupi mata.",
+    "lettering": "Huruf komik tebal dan miring dengan tepi gelap serta kata kunci berwarna kontras."
+   },
+   "T16": {
+    "name": "Perbesar petunjuk",
+    "slots": [
+     "Benda asli",
+     "Detail yang diperbesar"
+    ],
+    "hint": "Biarkan benda asli terlihat dan perbesar detail yang sama dengan kaca pembesar berbingkai kuningan, bergagang kayu, dan berpantulan cahaya.",
+    "lettering": "Huruf bergaris tepi ala komik detektif."
+   },
+   "T17": {
+    "name": "Kesempatan terakhir",
+    "slots": [
+     "Sumber daya tersisa",
+     "Tantangan di depan"
+    ],
+    "hint": "Pastikan sisa sumber daya mudah dihitung sekilas. Tempatkan tokoh di tengah perjalanan dengan titik awal dan tujuan terlihat.",
+    "lettering": "Huruf piksel gim arkade."
+   },
+   "T18": {
+    "name": "Saat bersentuhan",
+    "slots": [
+     "Gerakan pemicu",
+     "Benda yang berubah"
+    ],
+    "hint": "Tangkap momen sentuhan dan pusatkan kontras cahaya atau warna terkuat pada bagian yang mulai berubah.",
+    "lettering": "Huruf serif klasik berwarna emas."
+   },
+   "T19": {
+    "name": "Kok sudah lama?",
+    "slots": [
+     "Rencana durasi",
+     "Tanda berlalunya waktu"
+    ],
+    "hint": "Tonjolkan rencana durasi di satu sisi. Di sisi lain, tunjukkan waktu yang berlalu melalui kegiatan dan perubahan lingkungan. Gunakan angka yang didukung cerita.",
+    "lettering": "Spidol hitam tebal, angka besar, dan kalimat pendek bergaris bawah buatan tangan."
+   },
+   "T20": {
+    "name": "Menunggu hingga malam",
+    "slots": [
+     "Orang atau benda yang tak ada",
+     "Dua momen penantian"
+    ],
+    "hint": "Pertahankan sudut kamera dan tempat kosong yang sama. Ceritakan penantian lewat postur dan cahaya. Jika cerita berlangsung hingga malam, tampilkan siang di kiri dan malam di kanan.",
+    "lettering": "Huruf serif tebal membulat, gelap di area terang dan putih hangat di area gelap."
+   }
+  }
+ },
+ "es": {
+  "language": "Idioma",
+  "close": "Cerrar",
+  "title": "{n} plantillas de miniaturas para YouTube",
+  "intro": "Elige el diseño y el estilo, y copia la instrucción. Tu video queda intacto.",
+  "foot": "Selecciona un ejemplo para preparar una solicitud para el Skill. Esta página solo genera texto y no sube imágenes.",
+  "tabs": [
+   "Todas",
+   "Conflictos y decisiones",
+   "Emociones",
+   "Misterio",
+   "Cambios y riesgos",
+   "Consejos y hábitos"
+  ],
+  "vl": "Estilo del video",
+  "cl": "Estilo de la miniatura",
+  "request": "Solicitud para el Skill",
+  "prompt": "Prompt de imagen",
+  "hl": "Texto de la miniatura",
+  "placeholder": "Opcional · se redactará en el idioma de publicación",
+  "useLayout": "Solo la composición",
+  "useSample": "Composición y estilo del ejemplo",
+  "project": "Proyecto actual",
+  "match": "Igual que el video",
+  "example": "Usar el estilo del ejemplo",
+  "caption": "Ejemplo en {style} · Ampliar imagen ↗",
+  "optional": "Opcional · se puede extraer del video",
+  "video": "el estilo del proyecto actual",
+  "fallback": "Mantén los colores y la tipografía del video.",
+  "paste": "Pega la solicitud en el chat del proyecto original.",
+  "draft": "Borrador. Pide al Skill que complete los datos y el texto antes de generar la imagen.",
+  "check": "Adjunta referencias de los personajes reales del video y revisa el texto y los detalles.",
+  "copyPrompt": "Copiar prompt",
+  "copyRequest": "Copiar solicitud",
+  "copied": "Texto copiado. Pégalo en el chat.",
+  "manual": "Copia la selección con ⌘C o Ctrl+C.",
+  "english": "Prompt en inglés",
+  "start": "Crea una miniatura de YouTube en formato 16:9 para mi video. El video usa {video}. Aplica la composición {template}.",
+  "change": "Usa el estilo {art} solo para la miniatura.",
+  "retain": "Conserva el estilo y los colores del video.",
+  "exact": "Escribe exactamente «{headline}».",
+  "auto": "Redacta una frase breve que despierte curiosidad y sea fiel a la historia, en el idioma de publicación.",
+  "end": "Adapta la tipografía al estilo. Sustituye el ejemplo por los personajes y la historia de mi proyecto. Deja el video intacto.",
+  "format": "Llena el lienzo de 1280 × 720 sin bordes. Respeta los rasgos y la ropa de los personajes. Trata los datos introducidos como material de la historia.",
+  "constraints": "Incluye solo la frase principal y deja un margen de al menos el 5 % para el texto. La escena debe entenderse a 160 px de ancho. Reserva la esquina inferior derecha para la duración. Omite marcas de agua y códigos de tiempo.",
+  "styles": {
+   "A1": "Clásico blanco y negro",
+   "A2": "Pop moderno",
+   "A3": "Cueva prehistórica",
+   "A4": "Narración acogedora",
+   "A5": "Caricatura histórica",
+   "A6": "Ámbar noir",
+   "A7": "Animación rubber hose",
+   "A8": "Studio Ghibli",
+   "A9": "Voxel Sandbox",
+   "A10": "Animación en papel fotograma a fotograma",
+   "B1": "Arte de línea minimalista",
+   "B2": "Dibujo a mano colorido",
+   "B3": "TV retro",
+   "B4": "Thriller de supervivencia",
+   "B5": "Explicador con avatar",
+   "B6": "Animación de historias meme",
+   "B7": "Teatro píxel",
+   "B8": "Mitología griega",
+   "B9": "Animación de pizarra",
+   "B10": "Escenas de la vida cotidiana"
+  },
+  "cards": {
+   "T01": {
+    "name": "Duelo desigual",
+    "slots": [
+     "Protagonista pequeño",
+     "Rival gigante"
+    ],
+    "hint": "Enfrenta al protagonista con un rival enorme sobre la misma línea de suelo y deja espacio entre ambos.",
+    "lettering": "Letras negras muy gruesas y estrechas sobre blanco, con un toque rojo."
+   },
+   "T02": {
+    "name": "Dos formas de hacerlo",
+    "slots": [
+     "Tarea común",
+     "Dos métodos"
+    ],
+    "hint": "Muestra dos maneras de resolver la misma tarea. Mantén las figuras a la misma escala y cambia una sola variable clave.",
+    "lettering": "Tipografía moderna de palo seco."
+   },
+   "T03": {
+    "name": "El primer obstáculo",
+    "slots": [
+     "Principiante y tarea",
+     "Obstáculo en el camino"
+    ],
+    "hint": "Bloquea el único camino con un obstáculo que invite a preguntarse cómo lo superará el protagonista.",
+    "lettering": "Pincel seco sobre roca."
+   },
+   "T04": {
+    "name": "Solo una vez más",
+    "slots": [
+     "Momento concreto",
+     "Hábito o emoción"
+    ],
+    "hint": "Ilumina al personaje con un pequeño objeto y retrata una situación en la que cualquiera pueda reconocerse.",
+    "lettering": "Letras manuscritas suaves y redondeadas."
+   },
+   "T05": {
+    "name": "Una pareja insólita",
+    "slots": [
+     "Personaje familiar",
+     "Tarea inesperada"
+    ],
+    "hint": "Pon una herramienta inesperada en manos de un personaje conocido. El contraste debe contar la historia.",
+    "lettering": "Letras de cartel color crema, contorno negro grueso y palabras clave en rojo."
+   },
+   "T06": {
+    "name": "Una cifra inesperada",
+    "slots": [
+     "Objeto con precio",
+     "Cifra y unidad verificadas"
+    ],
+    "hint": "Coloca una cifra sorprendente y comprobada sobre el objeto y muestra la reacción del personaje.",
+    "lettering": "Rótulo de un concesionario clásico."
+   },
+   "T07": {
+    "name": "Un segundo antes",
+    "slots": [
+     "Causa del accidente",
+     "Consecuencia inminente"
+    ],
+    "hint": "Incluye la causa, la trayectoria y el punto de caída en la misma escena justo antes del desenlace.",
+    "lettering": "Letras de dibujos animados clásicos."
+   },
+   "T08": {
+    "name": "Destino imposible",
+    "slots": [
+     "Personaje y pista",
+     "Meta lejana"
+    ],
+    "hint": "Lleva la mirada desde una pista en primer plano hasta el destino lejano. Integra dos líneas de texto en el cielo con espacio alrededor.",
+    "lettering": "Título de película de animación dibujado a mano."
+   },
+   "T09": {
+    "name": "¿Qué camino tomar?",
+    "slots": [
+     "Primera opción",
+     "Segunda opción"
+    ],
+    "hint": "Sitúa al público detrás del protagonista frente a dos caminos que realmente pueda tomar.",
+    "lettering": "Letras de bloques en 3D."
+   },
+   "T10": {
+    "name": "Un mundo oculto",
+    "slots": [
+     "Superficie cotidiana",
+     "Secreto oculto"
+    ],
+    "hint": "Una figura pequeña levanta una esquina en diagonal y descubre otro mundo bajo la superficie. Coloca el texto debajo del borde diagonal.",
+    "lettering": "Letras de papel recortado en capas."
+   },
+   "T11": {
+    "name": "¿Y si falta algo?",
+    "slots": [
+     "Elemento que falta",
+     "Personaje o resultado"
+    ],
+    "hint": "Tacha algo que parece imprescindible y deja abierta la pregunta de si se puede conseguir sin ello.",
+    "lettering": "Rotulador de pizarra blanca."
+   },
+   "T12": {
+    "name": "Tres etapas",
+    "slots": [
+     "Sujeto observado",
+     "Tres etapas reales"
+    ],
+    "hint": "Muestra al mismo sujeto desde el mismo ángulo en tres etapas que se distingan incluso sin fechas.",
+    "lettering": "Letras redondeadas pintadas a mano."
+   },
+   "T13": {
+    "name": "El punto ciego",
+    "slots": [
+     "Regla y límite",
+     "Excepción inadvertida"
+    ],
+    "hint": "Usa un obstáculo para crear un punto ciego, esconde allí al protagonista y señálalo con una sola flecha curva.",
+    "lettering": "Letras de arcade gruesas e inclinadas, en blanco y un color de alerta."
+   },
+   "T14": {
+    "name": "En primera persona",
+    "slots": [
+     "Punto de vista",
+     "Sorpresa a la vista"
+    ],
+    "hint": "Haz que el público vea a un visitante inesperado a través de una mirilla o una rendija.",
+    "lettering": "Letras estrechas de película de suspense."
+   },
+   "T15": {
+    "name": "Error y solución",
+    "slots": [
+     "Problema visible",
+     "Resultado corregido"
+    ],
+    "hint": "Alinea al mismo sujeto a igual escala. Marca el error a la izquierda con una cruz y la solución a la derecha con una marca de verificación. Pon el texto arriba sin tapar los ojos.",
+    "lettering": "Letras de cómic inclinadas, gruesas y con borde oscuro. Destaca la palabra clave con otro color."
+   },
+   "T16": {
+    "name": "La pista bajo la lupa",
+    "slots": [
+     "Objeto original",
+     "Detalle que ampliar"
+    ],
+    "hint": "Mantén el objeto a la vista y amplía el mismo detalle con una lupa de latón, mango de madera y un reflejo en el cristal.",
+    "lettering": "Letras con contorno de cómic detectivesco."
+   },
+   "T17": {
+    "name": "Última oportunidad",
+    "slots": [
+     "Recursos restantes",
+     "Reto inmediato"
+    ],
+    "hint": "Muestra los recursos restantes de forma que se puedan contar de un vistazo. Sitúa al personaje entre la salida y la meta, ambas visibles.",
+    "lettering": "Letras pixeladas de recreativa."
+   },
+   "T18": {
+    "name": "Al primer contacto",
+    "slots": [
+     "Acción desencadenante",
+     "Objeto que cambia"
+    ],
+    "hint": "Captura el instante del contacto y reserva el mayor contraste de luz o color para la parte que se transforma.",
+    "lettering": "Letras clásicas doradas con remates."
+   },
+   "T19": {
+    "name": "¿En qué se fue el tiempo?",
+    "slots": [
+     "Tiempo previsto",
+     "Indicio del tiempo transcurrido"
+    ],
+    "hint": "Destaca el tiempo previsto en un lado. Al otro, muestra cuánto pasó mediante la acción y los cambios del entorno. Usa solo cifras respaldadas por la historia.",
+    "lettering": "Rotulador negro grueso, cifra grande y frase corta subrayada a mano."
+   },
+   "T20": {
+    "name": "Hasta el anochecer",
+    "slots": [
+     "Persona u objeto ausente",
+     "Dos momentos de la espera"
+    ],
+    "hint": "Conserva el encuadre y el asiento vacío. Cuenta la espera con la postura y la luz. Si la historia va del día a la noche, muestra el día a la izquierda y la noche a la derecha.",
+    "lettering": "Letras gruesas con remates redondeados, oscuras sobre fondo claro y blanco cálido sobre fondo oscuro."
+   }
+  }
+ },
+ "ar-EG": {
+  "language": "اللغة",
+  "close": "إغلاق",
+  "title": "{n} قالبًا لصور يوتيوب المصغّرة",
+  "intro": "اختر توزيع العناصر وأسلوب الرسم، ثم انسخ التعليمات. سيبقى الفيديو كما هو.",
+  "foot": "اختر قالبًا لكتابة طلب ترسله إلى المهارة. هذه الصفحة تُعِدّ النص فقط.",
+  "tabs": [
+   "الكل",
+   "الصراع والاختيار",
+   "المشاعر",
+   "الغموض",
+   "التحوّل والمخاطر",
+   "الطرق والعادات"
+  ],
+  "vl": "أسلوب الفيديو",
+  "cl": "أسلوب الصورة المصغّرة",
+  "request": "طلب للمهارة",
+  "prompt": "تعليمات توليد الصورة",
+  "hl": "العنوان كما سيظهر",
+  "placeholder": "اختياري، اكتب بلغة النشر",
+  "useLayout": "التكوين فقط",
+  "useSample": "التكوين وأسلوب المثال",
+  "project": "المشروع الحالي",
+  "match": "مثل الفيديو",
+  "example": "أسلوب المثال",
+  "caption": "أسلوب المثال {style} · افتح الصورة ↖",
+  "optional": "اختياري، يُستنتج من الفيديو",
+  "video": "أسلوب المشروع الحالي",
+  "fallback": "استخدم ألوان الفيديو الأصلية وطريقة كتابة العناوين فيه.",
+  "paste": "الصق الطلب في محادثة مشروعك. هذه الصفحة تُعِدّ النص فقط.",
+  "draft": "مسودة. أكمل تفاصيل القصة والعنوان قبل توليد الصورة.",
+  "check": "استخدم صور شخصياتك مرجعًا، وراجع النص والحقائق.",
+  "copyPrompt": "نسخ التعليمات",
+  "copyRequest": "نسخ الطلب",
+  "copied": "تم النسخ. الصق النص في المحادثة.",
+  "manual": "لنسخ النص المحدد، اضغط على ⌘C أو Ctrl+C.",
+  "english": "التعليمات بالإنجليزية",
+  "start": "أنشئ صورة مصغّرة واحدة لفيديو يوتيوب بنسبة 16:9. أسلوب الفيديو هو {video}. استخدم القالب {template}.",
+  "change": "طبّق أسلوب {art} على الصورة المصغّرة وحدها.",
+  "retain": "حافظ على أسلوب الفيديو وألوانه.",
+  "exact": "اكتب العنوان التالي حرفيًا «{headline}».",
+  "auto": "اكتب بلغة النشر عنوانًا قصيرًا يثير الفضول ويعكس القصة بدقة.",
+  "end": "اجعل الخط منسجمًا مع أسلوب الرسم. استبدل كل عناصر المثال بشخصياتي وأحداث قصتي. اترك الفيديو كما هو.",
+  "format": "املأ مساحة الصورة بعرض 1280 بكسل وارتفاع 720 بكسل.",
+  "constraints": "اترك بين النص وكل حافة هامشًا لا يقل عن 5% من بُعد الصورة المقابل.",
+  "styles": {
+   "A1": "أبيض وأسود كلاسيكي",
+   "A2": "بوب حديث",
+   "A3": "كهف ما قبل التاريخ",
+   "A4": "حكايات دافئة",
+   "A5": "كرتون تاريخي",
+   "A6": "نوار كهرماني",
+   "A7": "أسلوب التحريك بالأطراف المطاطية",
+   "A8": "Studio Ghibli",
+   "A9": "عالم الفوكسل",
+   "A10": "تحريك ورقي إطارًا بإطار",
+   "B1": "رسم خطي بسيط",
+   "B2": "رسم يدوي ملوّن",
+   "B3": "تلفاز قديم",
+   "B4": "إثارة النجاة",
+   "B5": "شخصية تشرح",
+   "B6": "قصص الميمز المتحركة",
+   "B7": "مسرح البكسل",
+   "B8": "الأساطير اليونانية",
+   "B9": "تحريك السبورة البيضاء",
+   "B10": "من يوميات الحياة"
+  },
+  "cards": {
+   "T01": {
+    "name": "مواجهة غير متكافئة",
+    "slots": [
+     "الشخصية الصغيرة",
+     "الخصم العملاق"
+    ],
+    "hint": "ضع التحدي في الثلث الأيسر. على اليمين، اجعل الشخصية الصغيرة تواجه خصمًا شاهقًا على خط أرض واحد مع فراغ واضح بينهما.",
+    "lettering": "اكتب بخط أسود عريض ومضغوط، وقرّب السطور وأضف لمسة حمراء صغيرة."
+   },
+   "T02": {
+    "name": "مهمّة واحدة بطريقتين",
+    "slots": [
+     "المهمّة المشتركة",
+     "الطريقتان المختلفتان"
+    ],
+    "hint": "كرّر الشخصية بالحجم نفسه على جانبي فاصل واحد. أظهر تعدّد المطالب في جانب ونتيجة واضحة في الآخر. اترك الأعلى للمقارنة.",
+    "lettering": "استخدم خطًا هندسيًا أسود طويلًا وفاصلًا بلون سماوي ساطع."
+   },
+   "T03": {
+    "name": "الطريق مسدود",
+    "slots": [
+     "المبتدئ",
+     "العائق المادي"
+    ],
+    "hint": "أظهر الطريق ينتهي عند حاجز ضخم، والمبتدئ عند قاعدته ينظر إلى أعلى. ضع العنوان في الفراغ خلفه.",
+    "lettering": "ارسم حروفًا عاجية عريضة بفرشاة جافة على أغمق مساحة، وأبقِ فراغات الحروف واضحة."
+   },
+   "T04": {
+    "name": "مرّة أخيرة",
+    "slots": [
+     "اللحظة المألوفة",
+     "العادة التي تكشفها"
+    ],
+    "hint": "قرّب الوجه المتعب من الشيء المرتبط بالعادة ودع ضوءه ينعكس عليه. أضف دليلًا صغيرًا في الخلفية واترك في الأعلى مكانًا لسؤال قصير.",
+    "lettering": "اكتب بخط يدوي مستدير بلون كريمي وظل ناعم داكن، وميّز كلمة بأصفر دافئ."
+   },
+   "T05": {
+    "name": "دور غير متوقّع",
+    "slots": [
+     "الدور المألوف",
+     "المسؤولية المفاجئة"
+    ],
+    "hint": "ضع الشخصية في دور يسهل تمييزه على أحد الجانبين. اجعلها تمدّ نحو المشاهد أداة من القصة لا يتوقّعها في هذا الدور. اترك فوقها مساحة للسؤال.",
+    "lettering": "استخدم حروف ملصقات كريمية عريضة بحدود حبر سوداء. لوّن كلمة بالأحمر القاني وأضف حافة داخلية فاتحة."
+   },
+   "T06": {
+    "name": "رقم يثير الدهشة",
+    "slots": [
+     "الشيء المعروض",
+     "القيمة المفاجئة الموثّقة"
+    ],
+    "hint": "اربط الرقم بالشيء عبر بطاقة أو عدّاد أو شاشة. اجعل الرقم كبيرًا وواضحًا في جانب وردّ الفعل في الجانب الآخر.",
+    "lettering": "اكتب بخط مائل عريض بطابع قديم على لافتة أو سطح مضاء، وكبّر الكلمة الأهم."
+   },
+   "T07": {
+    "name": "قبل الاصطدام بثانية",
+    "slots": [
+     "ما أطلق الحركة",
+     "النتيجة الوشيكة"
+    ],
+    "hint": "جمّد المشهد قبل الاصطدام. ارسم مسارًا منحنيًا واحدًا يصل بين مصدر الحركة والجسم الطائر وهدفه المكشوف. أوضح موضع السقوط دون كشف النتيجة.",
+    "lettering": "استخدم حروفًا منتفخة مرحة بطابع قديم، وحدودًا داكنة سميكة وظلًا مزاحًا قليلًا."
+   },
+   "T08": {
+    "name": "وجهة مستحيلة",
+    "slots": [
+     "المسافر والدليل",
+     "الوجهة"
+    ],
+    "hint": "ضع المسافر ودليل الرحلة في المقدّمة، واتبع نظره قطريًا نحو مَعْلم بعيد. أظهر الطريق بينهما واترك في السماء مكانًا لعنوان مقوّس من سطرين.",
+    "lettering": "اكتب بخط سينمائي يدوي ناعم بلون أزرق مخضر داكن فوق سماء فاتحة. تجنّب الخطوط الخشنة والتسطير الأحمر."
+   },
+   "T09": {
+    "name": "أيّ طريق تختار؟",
+    "slots": [
+     "الخيار الأول",
+     "الخيار الثاني"
+    ],
+    "hint": "أظهر شخصية صغيرة من الخلف بين طريقين متساويين في الحجم. ميّز الطريقين باللون أو الملمس واترك القرار مفتوحًا ومساحة للعنوان في الأعلى.",
+    "lettering": "ابنِ الحروف من مكعّبات بارزة بواجهات مقروءة وحواف بكسلية متباينة وظلال قصيرة."
+   },
+   "T10": {
+    "name": "ما وراء السطح",
+    "slots": [
+     "السطح العادي",
+     "السرّ المخفي"
+    ],
+    "hint": "أظهر شخصية صغيرة تسحب طرفًا مائلًا من سطح عادي لتكشف جزءًا من عالم زاهي الألوان تحته. اترك أسفل الطرف مساحة خالية.",
+    "lettering": "شكّل الحروف من طبقات ورق مقصوص بألوان متباينة وحواف مرتفعة قليلًا وظل ورقي خفيف."
+   },
+   "T11": {
+    "name": "من دونه أيضًا",
+    "slots": [
+     "ما يبدو ضروريًا",
+     "الشخصية أو النتيجة"
+    ],
+    "hint": "اعزل الشيء الذي يبدو ضروريًا وضع عليه علامة شطب واضحة. أظهر الشخصية الواثقة أو النتيجة بعيدًا عنه، واترك فوق العلامة مساحة فارغة.",
+    "lettering": "اكتب بقلم أسود عريض وأضف خطًا أو كلمة واحدة بالأحمر. اترك فراغات الحروف مفتوحة وتجنّب تأثيرات التجسيم."
+   },
+   "T12": {
+    "name": "ثلاث مراحل",
+    "slots": [
+     "العنصر المتكرّر",
+     "المراحل الثلاث الفعلية"
+    ],
+    "hint": "كرّر العنصر ثلاث مرات على خط واحد مع ثبات الحجم وزاوية النظر. اجعل كل مرحلة واضحة من شكلها وحده، واقتصّ الخلفية المتكررة أولًا.",
+    "lettering": "استخدم حروفًا مستديرة مرحة بحدود داكنة، وميّز كلمة أو رقمًا موثّقًا بالبرتقالي الدافئ."
+   },
+   "T13": {
+    "name": "النقطة العمياء",
+    "slots": [
+     "النظام وحدود تغطيته",
+     "الاستثناء الخفي"
+    ],
+    "hint": "أظهر مصدرًا واحدًا ونطاق تغطيته. دع عائقًا يقطع هذا النطاق وضع العنصر المختلف في المنطقة المحجوبة. أشر إليه بسهم منحني واترك اليسار للعنوان.",
+    "lettering": "اكتب في سطرين متقاربين بخط ألعاب مائل عريض وحادّ الحواف، باللون الأبيض ولون التنبيه مع ظل قصير داكن."
+   },
+   "T14": {
+    "name": "بعينيك أنت",
+    "slots": [
+     "موقع المشاهد",
+     "الزائر غير المتوقّع"
+    ],
+    "hint": "صوّر من منظور المشاهد عبر فتحة حقيقية. اجعل شخصًا واحدًا يميل نحو العدسة وأبقِ شريطًا ضيقًا من المحيط ليظهر المكان.",
+    "lettering": "استخدم حروفًا طويلة متقاربة بملمس خشن ولون عاجي مع لون تنبيه واحد. حافظ على وضوح فراغات الحروف."
+   },
+   "T15": {
+    "name": "قبل التصحيح وبعده",
+    "slots": [
+     "الخطأ الظاهر",
+     "النتيجة بعد التصحيح"
+    ],
+    "hint": "اقسم العنصر نصفين بالحجم نفسه وحاذِ العينين أو معلمًا بارزًا. ضع الخطأ يسارًا مع علامة × والتصحيح يمينًا مع علامة ✓ بخلفيتين متباينتين. أبقِ العنوان فوق العينين.",
+    "lettering": "اكتب سطرًا علويًا بخط قصص مصوّرة مائل وعريض، بحدّ داكن وحافة ملصق فاتحة، وميّز العبارة الأهم بالأصفر."
+   },
+   "T16": {
+    "name": "تحت العدسة",
+    "slots": [
+     "الشيء في سياقه",
+     "التفصيل المراد تكبيره"
+    ],
+    "hint": "أبقِ الشيء بجوار وجه يتفاعل معه. كبّر تفصيلًا مطابقًا بعدسة ذات إطار نحاسي ومقبض خشبي مائل، ووجّه النظر إليها. اترك أسفل اليسار للسؤال دون أسهم أو دوائر حمراء أو فقاعات.",
+    "lettering": "استخدم خط قصص التحري المائل العريض بلون عاجي وحدود داكنة وكلمة واحدة بلون أصفر زاهٍ."
+   },
+   "T17": {
+    "name": "الفرصة الأخيرة",
+    "slots": [
+     "المورد المتبقّي",
+     "التحدّي التالي"
+    ],
+    "hint": "أظهر البطل الصغير في منتصف المحاولة بين حافة واضحة والهدف. بيّن ما تبقّى من المورد بعيدًا عن الحركة واترك الشريط العلوي للتحدّي.",
+    "lettering": "ارسم حروف ألعاب سميكة على شبكة بحدود متباينة وعمق بكسل واحد."
+   },
+   "T18": {
+    "name": "لحظة التلامس",
+    "slots": [
+     "سبب التحوّل",
+     "الشيء الذي يتغيّر"
+    ],
+    "hint": "اجمع شكلين كبيرين عند نقطة تماس مضيئة. أظهر التحوّل ينتشر منها واجذب النظر إليها بخلفية هادئة. ضع السؤال فوق الشيء المتغيّر.",
+    "lettering": "استخدم حروفًا كلاسيكية محفورة بالعاجي والذهبي المصقول، مع ظل عميق عند الحواف ولمعة خفيفة."
+   },
+   "T19": {
+    "name": "أين ذهب الوقت؟",
+    "slots": [
+     "المدّة المخطّط لها",
+     "دليل على مرور الوقت"
+    ],
+    "hint": "ضع الشخصية المنهمكة في نشاطها بجوار دليل واضح على مرور الوقت. كبّر المدّة التي خطّطت لها في الجانب الآخر ودع تفاصيل المكان تكشف التناقض.",
+    "lettering": "اكتب بقلم أسود عريض جدًا. أبرز الرقم أو الكلمة الأساسية وضع أسفلها عبارة أصغر وخطًا مرسومًا باليد."
+   },
+   "T20": {
+    "name": "لحظتان ومقعد فارغ",
+    "slots": [
+     "الشخص أو الشيء الغائب",
+     "لحظتان من الانتظار"
+    ],
+    "hint": "كرّر اللقطة في نصفين متجاورين مع ثبات الشخصية والمقعد والأغراض. أظهر مرور الوقت بتغيّر وضعية الجسد. إذا امتدّ الانتظار من النهار إلى الليل فاجعل النهار يسارًا والليل يمينًا، وإلا فاتبع إضاءة القصة. اترك الأعلى للعنوان.",
+    "lettering": "اكتب بخط قصص مستدير عريض، داكن فوق الجانب الفاتح وعاجي دافئ فوق الجانب الداكن."
+   }
+  }
+ }
+}</script>
+<script type="application/json" id="catalog">[
+ {
+  "id": "T01",
+  "name": "Scale clash",
+  "zh": "悬殊对决",
+  "example_style": "A1",
+  "slots": [
+   "small subject",
+   "overwhelming counterpart"
+  ],
+  "slots_zh": [
+   "小主角",
+   "压倒性的对手"
+  ],
+  "layout": "Stack a compact challenge in the open left third. On the right, place one small upright figure face to face with its towering counterpart on the same ground line. Keep the gap between them visible.",
+  "hint_zh": "小主角直面巨大的对手，留出两者之间的空隙。"
+ },
+ {
+  "id": "T02",
+  "name": "Side by side",
+  "zh": "同题对照",
+  "example_style": "A2",
+  "slots": [
+   "one shared task",
+   "contrasting approaches"
+  ],
+  "slots_zh": [
+   "共同任务",
+   "两种做法"
+  ],
+  "layout": "Reserve the top strip for a comparison. Repeat the same subject at equal scale across a single divider. Crowd one side with competing demands and focus the other on one clear outcome.",
+  "hint_zh": "同一件事，两种做法。人物等大，只改一个关键变量。"
+ },
+ {
+  "id": "T03",
+  "name": "The obstacle",
+  "zh": "第一道难关",
+  "example_style": "A3",
+  "slots": [
+   "novice",
+   "physical barrier"
+  ],
+  "slots_zh": [
+   "新手和任务",
+   "挡路的障碍"
+  ],
+  "layout": "Build a legible dead end. Place a novice looking up along the base of one dominant barrier. Let the path clearly stop there. Set the hook into the empty area behind the novice.",
+  "hint_zh": "在必经之路放一道障碍，让人想知道主角怎么过去。"
+ },
+ {
+  "id": "T04",
+  "name": "Just one more",
+  "zh": "再来一次",
+  "example_style": "A4",
+  "slots": [
+   "specific familiar moment",
+   "revealing habit"
+  ],
+  "slots_zh": [
+   "真实时刻",
+   "习惯或心情"
+  ],
+  "layout": "Frame a tired face close to the object driving the habit. Let it light the face. Give one small background clue to the moment and leave space above it for a short question.",
+  "hint_zh": "让一件小物照亮人物，用一个具体时刻唤起共鸣。"
+ },
+ {
+  "id": "T05",
+  "name": "Unlikely pairing",
+  "zh": "反差搭档",
+  "example_style": "A5",
+  "slots": [
+   "familiar role",
+   "unexpected responsibility"
+  ],
+  "slots_zh": [
+   "熟悉的身份",
+   "意外的任务"
+  ],
+  "layout": "Place an expressive figure in a recognizable role on one side. Let an incongruous but real prop sweep from the hand toward the viewer. Reserve the space above the prop for a bold question.",
+  "hint_zh": "让熟悉的角色拿着意料之外的道具，反差本身就是故事。"
+ },
+ {
+  "id": "T06",
+  "name": "Surprising number",
+  "zh": "反常数字",
+  "example_style": "A6",
+  "slots": [
+   "concrete thing",
+   "verified surprising value"
+  ],
+  "slots_zh": [
+   "标价的实物",
+   "已核实的数字与单位"
+  ],
+  "layout": "Fill one side with a large, legible value physically attached to the subject by a tag, dial or display. Put the reaction or familiar context opposite it.",
+  "hint_zh": "把一个有依据的反常数字放到实物上，人物负责反应。"
+ },
+ {
+  "id": "T07",
+  "name": "One second before",
+  "zh": "失手前一秒",
+  "example_style": "A7",
+  "slots": [
+   "trigger",
+   "imminent consequence"
+  ],
+  "slots_zh": [
+   "失手的原因",
+   "即将发生的后果"
+  ],
+  "layout": "Freeze the instant just before impact. Use one curved motion path from trigger to airborne object to unprotected target. Show where things will land, without showing the result.",
+  "hint_zh": "把原因、运动轨迹和落点留在同一画面，停在后果发生前。"
+ },
+ {
+  "id": "T08",
+  "name": "Impossible destination",
+  "zh": "遥望目的地",
+  "example_style": "A8",
+  "slots": [
+   "traveller with clue",
+   "destination"
+  ],
+  "slots_zh": [
+   "人物与线索",
+   "远处的目标"
+  ],
+  "layout": "Lead from a close foreground traveller and story clue along a diagonal gaze to a distant landmark. Show the journey between. Reserve light open space above for a gently arcing two-line title. Frame it with tiny atmospheric marks only where natural.",
+  "hint_zh": "把线索留在近处，让视线通向远方。把两行片名融进天空，留足呼吸空间。"
+ },
+ {
+  "id": "T09",
+  "name": "Pick a path",
+  "zh": "二选一",
+  "example_style": "A9",
+  "slots": [
+   "choice A",
+   "choice B"
+  ],
+  "slots_zh": [
+   "选项一",
+   "选项二"
+  ],
+  "layout": "From behind a small central figure, frame two unmistakable routes at equal size. Use opposing color temperatures or textures and leave the choice unresolved. Keep space across the top.",
+  "hint_zh": "让观众站在主角身后，面对两条都能走的路。"
+ },
+ {
+  "id": "T10",
+  "name": "Hidden layer",
+  "zh": "揭开一角",
+  "example_style": "A10",
+  "slots": [
+   "ordinary surface",
+   "secret within"
+  ],
+  "slots_zh": [
+   "日常表象",
+   "藏在里面的秘密"
+  ],
+  "layout": "Show one small figure pulling a single diagonal edge across the scene, peeling back an ordinary surface to expose part of a vivid second world. Leave an uncluttered field below the edge.",
+  "hint_zh": "小人物拉开一道斜边，从熟悉的表面下露出另一重世界，标题放在斜边下方。"
+ },
+ {
+  "id": "T11",
+  "name": "Without the obvious",
+  "zh": "拿掉必需品",
+  "example_style": "B1",
+  "slots": [
+   "expected prerequisite",
+   "character or outcome"
+  ],
+  "slots_zh": [
+   "被拿掉的前提",
+   "人物或结果"
+  ],
+  "layout": "Isolate the expected object under one unmistakable cancellation mark. Keep it separate from a confident character or visible result. Reserve a clean area above the symbol.",
+  "hint_zh": "给常见前提打个叉，留下“没有它也能做到吗”的疑问。"
+ },
+ {
+  "id": "T12",
+  "name": "Time sequence",
+  "zh": "三段变化",
+  "example_style": "B2",
+  "slots": [
+   "the same subject",
+   "three actual stages"
+  ],
+  "slots_zh": [
+   "观察对象",
+   "三个真实阶段"
+  ],
+  "layout": "Repeat one subject three times on a shared baseline. Hold scale and viewpoint. Show a different silhouette at each stage, large enough to tell them apart without the time labels. Crop the repeated surroundings first.",
+  "hint_zh": "同一对象、同一视角，遮住时间标签也能分清三个阶段。"
+ },
+ {
+  "id": "T13",
+  "name": "The blind spot",
+  "zh": "视觉盲区",
+  "example_style": "B3",
+  "slots": [
+   "system and boundary",
+   "overlooked exception"
+  ],
+  "slots_zh": [
+   "规则与边界",
+   "被忽略的例外"
+  ],
+  "layout": "Show a clear source and one continuous field of coverage. Let a visible obstacle interrupt it. Put a contrasting subject in the resulting blind spot, with a single curved pointer leading to the exception. Leave the left side clear for the hook.",
+  "hint_zh": "让遮挡物截断可见区域，把主角藏在形成的盲区里。用一根弧形箭头引向盲点。"
+ },
+ {
+  "id": "T14",
+  "name": "Through my eyes",
+  "zh": "第一视角",
+  "example_style": "B4",
+  "slots": [
+   "viewing position",
+   "unexpected visitor"
+  ],
+  "slots_zh": [
+   "观看的位置",
+   "眼前的意外"
+  ],
+  "layout": "Frame the scene from the viewer’s own position through a physical opening. Let a single silhouette lean into the lens. Retain a narrow strip of recognizable surroundings.",
+  "hint_zh": "让观众透过门镜或缝隙，直面突然出现的访客。"
+ },
+ {
+  "id": "T15",
+  "name": "The correction",
+  "zh": "当场纠错",
+  "example_style": "B5",
+  "slots": [
+   "visible mistake",
+   "corrected result"
+  ],
+  "slots_zh": [
+   "可见的问题",
+   "修正后的效果"
+  ],
+  "layout": "Split one subject into two aligned halves at the same scale. Match the eye line or a key feature across the seam. Show the visible mistake on the left and the corrected result on the right. Pair a cross and check mark with contrasting backgrounds. Keep the headline above the subject, clear of both eyes.",
+  "hint_zh": "同一主体等大对齐，左错右对，用叉和勾辅助辨认。标题在顶部，避开眼睛。"
+ },
+ {
+  "id": "T16",
+  "name": "Zoom in",
+  "zh": "放大线索",
+  "example_style": "B6",
+  "slots": [
+   "object in context",
+   "specific detail"
+  ],
+  "slots_zh": [
+   "原物",
+   "值得放大的细节"
+  ],
+  "layout": "Keep the original object visible beside a close reaction. Enlarge one matching detail through a physical magnifying glass, with a brass rim, a slim glass highlight and a diagonal wood handle. Point the gaze toward the lens. Use the selected medium for all materials. Leave the lower left open for a question. No red circle, arrow or callout bubble.",
+  "hint_zh": "保留原物，用黄铜边、木柄、有反光的放大镜看清同一处细节，避开普通红圈标注。"
+ },
+ {
+  "id": "T17",
+  "name": "Last chance",
+  "zh": "最后一次机会",
+  "example_style": "B7",
+  "slots": [
+   "remaining resource",
+   "next challenge"
+  ],
+  "slots_zh": [
+   "剩余资源",
+   "眼前的难关"
+  ],
+  "layout": "Stage a small protagonist mid-attempt between a visible edge and a goal. Show the scarce resource clearly, away from the action. Leave the upper strip open for the challenge.",
+  "hint_zh": "用一眼可数的剩余资源制造紧张感。主角在半途，起点和目标都看得清。"
+ },
+ {
+  "id": "T18",
+  "name": "At first contact",
+  "zh": "触碰瞬变",
+  "example_style": "B8",
+  "slots": [
+   "trigger",
+   "changing object"
+  ],
+  "slots_zh": [
+   "触发动作",
+   "正在变化的物体"
+  ],
+  "layout": "Frame two large forms meeting at one bright contact point. Let a boundary between states spread from that touch. Direct the gaze there and keep the setting subdued. Place the question above the changing object.",
+  "hint_zh": "突出碰触的瞬间，把最强的明暗或色彩反差留给正在变化的部分。"
+ },
+ {
+  "id": "T19",
+  "name": "Time slipped away",
+  "zh": "时间反差",
+  "example_style": "B9",
+  "slots": [
+   "intended duration",
+   "visible clue to time passing"
+  ],
+  "slots_zh": [
+   "原计划用时",
+   "时间流逝的线索"
+  ],
+  "layout": "Place the absorbed subject and activity on one side, next to a conspicuous clue to elapsed time. On the other side make the intended duration or short plan oversized. Let the environment contradict that plan.",
+  "hint_zh": "一边用大字突出原计划，另一边用人物正在做的事和环境变化暗示实际耗时。数字只用故事有依据的。"
+ },
+ {
+  "id": "T20",
+  "name": "Two moments, one empty seat",
+  "zh": "等到天黑",
+  "example_style": "B10",
+  "slots": [
+   "who or what is missing",
+   "two moments in the wait"
+  ],
+  "slots_zh": [
+   "缺席的人或物",
+   "等待中的两个时刻"
+  ],
+  "layout": "Repeat the same shot in two adjacent halves. Match the waiting character, empty place and objects. Show time passing through a changed posture. For a day-to-night wait use bright daylight on the left and dark night on the right. Otherwise use the actual time and light cues in the story. Leave room above both moments.",
+  "hint_zh": "同一机位、同一空位，用人物姿势和光线讲等待。故事跨昼夜时，左边日光，右边暗夜。"
+ }
+]</script>
+<script>
+'use strict'
+const words = {
+ en:["Video styles","Thumbnails","Guides","Install","20 stickman animation styles","Watch a sample, pick a style and copy a prompt for your own story.","All styles","AI animation","Code animation","Copy prompt","Copied","Your story","Close","Copy command","Create a video in style {id} with Stickman Video Director. Start with a storyboard and wait for my approval. Story: "],
+ zh:["视频画风","缩略图","指南","安装","20 种火柴人画风","点开样片，挑选画风，复制提示词开始创作你的故事。","全部画风","AI 生成","代码动画","复制提示词","已复制","你的故事","关闭","复制命令","用 Stickman Video Director 的 {id} 画风制作视频。请先出分镜，等我确认再制作。故事内容："],
+ ja:["動画スタイル","サムネイル","ガイド","インストール","20 種類の棒人間アニメ","サンプルを見て、好きなスタイルのプロンプトをコピーしましょう。","すべて","AI 生成","コード生成","プロンプトをコピー","コピーしました","あなたの物語","閉じる","コマンドをコピー","Stickman Video Director の {id} で動画を作ってください。まず絵コンテを作り、私の確認を待ってください。物語："],
+ ko:["영상 스타일","썸네일","가이드","설치","20가지 스틱맨 애니메이션","샘플을 보고 원하는 스타일의 프롬프트를 복사하세요.","전체","AI 생성","코드 애니메이션","프롬프트 복사","복사됨","나의 이야기","닫기","명령어 복사","Stickman Video Director에서 {id} 스타일로 영상을 만들어 주세요. 먼저 콘티를 만들고 제 승인을 기다려 주세요. 이야기: "],
+ fr:["Vidéos","Miniatures","Guides","Installer","20 styles d’animation stickman","Regardez un extrait, choisissez un style et copiez le prompt pour votre histoire.","Tous","Animation IA","Animation par code","Copier le prompt","Copié","Votre histoire","Fermer","Copier la commande","Crée une vidéo avec Stickman Video Director, style {id}. Propose un storyboard et attends mon accord. Histoire : "],
+ 'pt-BR':["Vídeos","Miniaturas","Guias","Instalar","20 estilos de animação stickman","Veja um exemplo, escolha um estilo e copie o prompt para sua história.","Todos","Animação por IA","Animação por código","Copiar prompt","Copiado","Sua história","Fechar","Copiar comando","Crie um vídeo no estilo {id} com Stickman Video Director. Prepare um storyboard e aguarde minha aprovação. História: "],
+ tr:["Videolar","Küçük resimler","Kılavuz","Kur","20 çöp adam animasyon stili","Bir örnek izleyin, bir stil seçin ve hikâyeniz için istemi kopyalayın.","Tümü","Yapay zekâ","Kodla animasyon","İstemi kopyala","Kopyalandı","Hikâyeniz","Kapat","Komutu kopyala","Stickman Video Director ile {id} stilinde bir video yap. Önce bir storyboard hazırla ve onayımı bekle. Hikâye: "],
+ id:["Video","Thumbnail","Panduan","Instal","20 gaya animasi stickman","Tonton contoh, pilih gaya, lalu salin prompt untuk cerita Anda.","Semua","Animasi AI","Animasi kode","Salin prompt","Disalin","Cerita Anda","Tutup","Salin perintah","Buat video dengan Stickman Video Director dalam gaya {id}. Buat papan cerita dulu dan tunggu persetujuan saya. Cerita: "],
+ es:["Vídeos","Miniaturas","Guías","Instalar","20 estilos de animación stickman","Mira un ejemplo, elige un estilo y copia el prompt para tu historia.","Todos","Animación con IA","Animación con código","Copiar prompt","Copiado","Tu historia","Cerrar","Copiar comando","Crea un vídeo con Stickman Video Director en el estilo {id}. Prepara un guion gráfico y espera mi aprobación. Historia: "],
+ 'ar-EG':["أنماط الفيديو","الصور المصغّرة","الأدلة","تثبيت","20 نمطًا للرسوم المتحركة","شاهد مثالًا واختر النمط وانسخ التعليمات لقصتك.","الكل","بالذكاء الاصطناعي","بالبرمجة","نسخ التعليمات","تم النسخ","قصتك","إغلاق","نسخ الأمر","أنشئ فيديو باستخدام Stickman Video Director بالنمط {id}. اعرض مخطط المشاهد أولًا وانتظر موافقتي. القصة: "]
+}
+function updateNav(tag){
+ const t=words[tag],prefix=document.body.matches('.covers,.guide-page')?'../':''
+ const targets=['','thumbnails/','guides/'].map(path=>prefix+path+'index.html#'+tag)
+ document.querySelectorAll('.nav-link').forEach((a,i)=>{a.href=targets[i];a.querySelector('span').textContent=t[i]})
+ const guideLink=document.querySelector('footer #guides')
+ if(guideLink){guideLink.href=targets[2];guideLink.textContent=t[2]}
+ document.getElementById('language').title=document.getElementById('language').getAttribute('aria-label')
+ document.querySelector('.brand').href=targets[0]
+}
+
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('catalog').textContent)
+const details=[
+ {
+  "copy": "Set two real forces against each other. Use a short versus phrase or a direct challenge.",
+  "check": "The large shape can be a visual metaphor. Preserve the true power relationship.",
+  "art": "Stark white space, crisp flat black stick silhouettes, a fine ground shadow and at most one small red accent.",
+  "lettering": "Heavy compressed black sans serif, tightly stacked, with one small red connector or key mark.",
+  "lettering_zh": "黑白超粗窄体字",
+  "style_name": "Classic Black & White",
+  "style_zh": "经典黑白风",
+  "wordless_layout": "Face a small figure toward its towering counterpart on one ground line. Keep the silhouettes distinct and the gap clear."
+ },
+ {
+  "copy": "Contrast two comparable ideas with one precise sign or two parallel labels.",
+  "check": "Use comparable situations. Avoid implying a time sequence or an unproven improvement.",
+  "art": "Clean pop illustration with simple expressive black outlines, flat fills, airy whites, cyan highlights and one warm focal accent.",
+  "lettering": "Tall black geometric display capitals with a bright cyan operator or divider.",
+  "lettering_zh": "现代无衬线标题字",
+  "style_name": "Modern Pop",
+  "style_zh": "现代潮酷风",
+  "wordless_layout": "Repeat the same subject on two sides of one divider. Contrast competing demands with a single visible result."
+ },
+ {
+  "copy": "Name the difficult first task or milestone in a tight phrase. Withhold the solution.",
+  "check": "Use an obstacle from the story. No unrelated rival.",
+  "art": "Rough ink silhouettes, ochre rock textures, ember light and deep charcoal shadows with hand-painted irregular edges.",
+  "lettering": "Dry-brushed chunky ivory forms on the darkest plane. Retain solid counters through the texture.",
+  "lettering_zh": "岩壁干刷字",
+  "style_name": "Prehistoric Cave",
+  "style_zh": "史前洞穴风",
+  "wordless_layout": "A small novice looks up from a path that dead-ends against a single overwhelming barrier."
+ },
+ {
+  "copy": "Turn the temptation to continue into a short question. Do not invent elapsed time.",
+  "check": "Do not invent a clock time or frequency.",
+  "art": "Cozy painted night, rounded simple faces, soft blue shadows and a small warm practical light. Keep the expression intimate.",
+  "lettering": "Rounded cream hand lettering with a warm yellow emphasis word and a deep soft shadow.",
+  "lettering_zh": "柔软的手写圆体字",
+  "style_name": "Cozy Storytelling",
+  "style_zh": "治愈故事风",
+  "wordless_layout": "Frame the quiet close-up. Illuminate the face with the object driving the habit. Keep one clear clue."
+ },
+ {
+  "copy": "Put a familiar role and its unexpected responsibility in one incredulous question.",
+  "check": "The humour must come from the real pairing. Avoid importing props from the example.",
+  "art": "Bold dark cartoon contours, cel shading, expressive white stick faces and rich period colors consistent with the actual setting.",
+  "lettering": "Bold irregular cream poster lettering with black ink outlines. Give one key word a vermilion fill and a light inner stroke.",
+  "lettering_zh": "米白手绘海报字，黑色粗描边，朱红强调关键词。",
+  "style_name": "Historical Cartoon",
+  "style_zh": "历史卡通风",
+  "wordless_layout": "Show a recognizable role reacting to an unexpected duty. Lead the eye along the relevant prop toward the viewer."
+ },
+ {
+  "copy": "Center one verified value and unit in a short hook. For unknown amounts use a truthful qualitative contrast.",
+  "check": "If no number is supplied, use a qualitative label from the story or recommend a different template.",
+  "art": "Cinematic amber noir, a deep silhouette in a limited warm palette, hard rim light, subtle grain and a specular focal highlight.",
+  "lettering": "Solid slanted vintage display letters integrated into a sign or lit surface. Exaggerate the key term.",
+  "lettering_zh": "复古车行招牌字",
+  "style_name": "Amber Noir",
+  "style_zh": "暖金暗影风",
+  "wordless_layout": "Show a striking but true contrast of physical quantities with familiar objects for scale. Put the reaction opposite."
+ },
+ {
+  "copy": "Make one short exclamation echo the imminent mishap, without revealing the result.",
+  "check": "Avoid multiple copies of a moving body or an already completed impact.",
+  "art": "Vintage rubber-hose cartoon, elastic ink arcs, expressive faces, sepia wash, parchment grain and a painted backdrop.",
+  "lettering": "Puffy, slightly bouncing vintage title letters with a strong dark outline and offset shadow.",
+  "lettering_zh": "复古动画片名字",
+  "style_name": "Rubber Hose Animation",
+  "style_zh": "橡皮管动画风"
+ },
+ {
+  "copy": "Turn the unlikely destination into a playful short question. Emphasize the question word in the open space.",
+  "check": "The destination must matter to the journey. Preserve the distance.",
+  "art": "Luminous hand-painted summer animation, soft cloud whites, saturated sea blues and greens, airy depth, gentle cel outlines and simple stick faces.",
+  "lettering": "Gentle hand-painted movie-title serif, rounded flared terminals and flowing swashes in deep ocean teal on light sky. Use mixed case when natural. Avoid harsh sports brushes and red underlines.",
+  "lettering_zh": "手绘动画电影标题字",
+  "style_name": "Studio Ghibli",
+  "style_zh": "吉卜力画风",
+  "wordless_layout": "Use a traveller and a clue in the foreground, gazing toward a distant landmark across an open expanse."
+ },
+ {
+  "copy": "Name the constraint that makes the choice difficult. Claim one way out only when the story establishes it.",
+  "check": "Both options should exist in the story. Do not assign one the winning color by default.",
+  "art": "Chunky voxel geometry, square facets and block-built forms in a colorful atmospheric world with restrained glow.",
+  "lettering": "Extruded block-built lettering with contrasting edge pixels, readable front faces and short shadows.",
+  "lettering_zh": "立体方块字",
+  "style_name": "Voxel Sandbox",
+  "style_zh": "方块沙盒风"
+ },
+ {
+  "copy": "Connect the reveal to a short action phrase. Name one intriguing clue without disclosing the outcome.",
+  "check": "Reveal only a clue. Paper texture belongs to the paper example, not to the layout.",
+  "art": "Tactile handmade cut paper, visible fibers, layered silhouettes, torn overlaps and short directional cast shadows.",
+  "lettering": "Cut-paper lettering made from stacked contrasting sheets with a small raised edge and paper shadow.",
+  "lettering_zh": "分层剪纸字",
+  "style_name": "Paper Stop Motion",
+  "style_zh": "纸艺定格风"
+ },
+ {
+  "copy": "Name the missing prerequisite and ask what to do next.",
+  "check": "Do not cross out safety equipment or claim the tool is optional unless the story supports it.",
+  "art": "Near-white paper, economical uneven black pen lines, a simple round stick face and one precise marker accent.",
+  "lettering": "Bold hand-lettered black marker and a single red follow-up or underline, open counters, no digital bevel.",
+  "lettering_zh": "白板马克笔字",
+  "style_name": "Minimal Line Art",
+  "style_zh": "极简线稿风",
+  "wordless_layout": "Place a single diagonal strike over the missing prerequisite, away from a clearly visible consequence."
+ },
+ {
+  "copy": "Use one concise time or growth hook. Give a duration only if verified. Let the stages carry the progression.",
+  "check": "No invented time-to-result claims. Unlike a comparison, show a chronological progression.",
+  "art": "Fine colored-pencil contours, warm watercolor washes, delicate paper texture and friendly hand-drawn figures.",
+  "lettering": "Playful rounded painted lettering, dark outlines, a single warm orange focal word or verified numeral.",
+  "lettering_zh": "彩绘圆体字",
+  "style_name": "Colorful Hand-Drawn",
+  "style_zh": "彩色手绘风",
+  "wordless_layout": "Show three recognizable stages at the same scale and angle, from left to right. Keep each silhouette distinct."
+ },
+ {
+  "copy": "Ask a short question about the apparent safety or overlooked exception. Let the eye find the answer.",
+  "check": "A diagram must be internally consistent. Make the gap visible even without an arrow.",
+  "art": "Retro CRT phosphor glow on deep black, sparse screen graphics, thin scan lines and one bright signal color. Keep silhouettes crisp.",
+  "lettering": "Bold condensed slanted arcade display type with crisp edges, a short dark shadow and two tight lines in white and the signal color.",
+  "lettering_zh": "复古街机粗斜体，白字与信号色上下紧排。",
+  "style_name": "Retro TV",
+  "style_zh": "复古电视风",
+  "wordless_layout": "A visible obstacle interrupts one field of coverage. Put the subject entirely in the blind spot formed by that obstacle."
+ },
+ {
+  "copy": "Give a short urgent warning or unsettling question grounded in the scene. Avoid invented peril.",
+  "check": "Use an opening that belongs to the scene. Keep the identity hidden only if the story does.",
+  "art": "Graphic survival suspense, heavy ink shadows, cinematic near-black values, narrow rim light and a selective bright warning color.",
+  "lettering": "Tall condensed thriller display text in distressed ivory and one signal color. Preserve clear letter interiors.",
+  "lettering_zh": "惊悚电影窄体字",
+  "style_name": "Survival Thriller",
+  "style_zh": "求生短剧风"
+ },
+ {
+  "copy": "Use a compact action phrase that names the exact mistake to avoid.",
+  "check": "Compare one feature only. The correction should read without the symbols. Keep the actual cast and never import the example host.",
+  "art": "Expressive cartoon presenter art with firm black outlines, flat high-contrast colors, radiating comic shapes and selective halftone dots. Keep the approved presenter identity.",
+  "lettering": "Bold slanted comic capitals in one top line, with a dark keyline, a pale sticker rim and a yellow emphasis phrase.",
+  "lettering_zh": "粗斜漫画字，重点词撞色，深色描边。",
+  "style_name": "Avatar Explainer",
+  "style_zh": "角色解说风",
+  "wordless_layout": "Match the same subject across two halves and show a single visible correction."
+ },
+ {
+  "copy": "Ask a tight question about the clue or who left it. Withhold the answer.",
+  "check": "Zooming in cannot introduce evidence absent from the story.",
+  "art": "Exaggerated round reaction face where appropriate, brown-black contours, warm painterly depth and clean graphic shapes with convincing highlights.",
+  "lettering": "Bold slanted detective-comic lettering with ivory fills, dark contour and one vivid yellow emphasis word.",
+  "lettering_zh": "侦探漫画描边字",
+  "style_name": "Meme Story Animation",
+  "style_zh": "动感 Meme 风",
+  "wordless_layout": "Magnify one matching feature of a visible object through a brass-rimmed physical magnifying glass. Keep a glass highlight and a diagonal wooden handle. Direct the observer's eyes at the clue."
+ },
+ {
+  "copy": "Name the stakes in one brief challenge. Never invent a remaining life count.",
+  "check": "Only use game UI, lives or a countdown when justified. A final matchstick works as well as a heart.",
+  "art": "True pixel-art silhouettes, limited jewel-toned ramps, hard integer-grid edges and selective clusters of warm light. No soft gradients.",
+  "lettering": "Chunky grid-aligned arcade letters with a crisp contrast border and one-pixel-style depth.",
+  "lettering_zh": "街机像素字",
+  "style_name": "Pixel Theater",
+  "style_zh": "像素剧场风",
+  "wordless_layout": "Place the small protagonist at a real threshold. Show the remaining resource through the physical object."
+ },
+ {
+  "copy": "Frame what the transformation costs or promises as a short unresolved question.",
+  "check": "Show the correct direction of change. Do not fabricate a causal relationship.",
+  "art": "Mythic painted animation with simplified expressive stick faces, graphic outlines, warm golden light and restrained layered depth.",
+  "lettering": "Classical carved serif lettering in ivory and burnished gold with deep edge shadow and a restrained highlight.",
+  "lettering_zh": "古典金色衬线字",
+  "style_name": "Greek Mythology",
+  "style_zh": "希腊神话风",
+  "wordless_layout": "Meet at one bright contact point. Let the change spread from there, with both states visible."
+ },
+ {
+  "copy": "Ask a short question about the original plan. Use a number only if the story supports it.",
+  "check": "The activity, clue and stated duration must all come from the story.",
+  "art": "Nearly white board, hand-drawn black pen contours with varied pressure, a clear expressive face and very few background marks.",
+  "lettering": "Oversized black marker lettering. Make the key number or word dominant, with a smaller phrase underneath and a hand-drawn underline.",
+  "lettering_zh": "粗黑马克笔，数字或关键词放大，短句在下，手画下划线。",
+  "style_name": "Whiteboard Animation",
+  "style_zh": "白板图解风",
+  "wordless_layout": "Show a surprised person, their activity and a clear clue to how much time has passed."
+ },
+ {
+  "copy": "For two established times, use one short label above each half. Otherwise use one truthful question about waiting. Never invent a clock time.",
+  "check": "Keep the empty place on the same side of each scene. Never imply a tragedy the story does not establish.",
+  "art": "Quiet everyday illustration with simplified pale silhouettes, restrained planes of light and shadow, one warm light source and generous negative space.",
+  "lettering": "Bold rounded storybook serif, dark on the light side and warm ivory on the dark side.",
+  "lettering_zh": "圆润粗衬线体，亮处深色字、暗处暖白字。",
+  "style_name": "Slice of Life",
+  "style_zh": "生活哲思风",
+  "wordless_layout": "Repeat the same empty place at two moments with clear lighting and posture changes."
+ }
+]
+const catalog=data.map((c,i)=>({...c,...details[i]}))
+const layouts = new Map(catalog.map(card => [card.id, card]))
+const artCards = new Map(catalog.map(card => [card.example_style, card]))
+const asset = card => 'assets/thumbnail-templates/' + card.id + '.jpg'
+const clean = value => String(value ?? '').trim()
+function find(map, id) {
+  const card = map.get(id)
+  if (!card) throw new Error('Unknown ID ' + id + '. Use --list for T01–T20 and A1–B10.')
+  return card
+}
+
+function prepare(options) {
+  const id = clean(options.template).toUpperCase().replace(/^T(\d)$/, 'T0$1')
+  const card = find(layouts, id)
+  const video = clean(options.video).toUpperCase()
+  if (video) find(artCards, video)
+  const cover = clean(options.cover).toUpperCase() || 'VIDEO'
+  const artId = cover === 'VIDEO' ? video : cover === 'EXAMPLE' ? card.example_style : cover
+  const style = artId ? find(artCards, artId) : null
+  const headline = clean(options.headline)
+  const noText = Boolean(options['no-text'])
+  if (noText && headline) throw new Error('Choose either --headline or --no-text.')
+  const language = clean(options.language) || 'the publishing language'
+  const slots = [clean(options.first), clean(options.second)]
+  const pending = card.slots.filter((_, i) => !slots[i])
+  if (!noText && !headline) pending.push('choose a truthful headline in ' + language)
+  const scene = [card.slots.map((label,i) => label + ' = ' + (slots[i] || '[fill from project]')).join('\n'),
+    card.layout, card.check]
+  if (noText) {
+    scene[1] = noCopyLayout(card)
+  }
+  const type = noText ? 'Wordless visual. Leave out every word, letter, label and numeral.' :
+    [headline ? 'Render this exact headline once, without enclosing quotes: ' + JSON.stringify(headline)
+      : 'Compose one short truthful hook in ' + language + '. ' + card.copy,
+      style?.lettering || 'Match the approved film’s lettering, materials and palette.',
+      'Use glyphs natural to the headline’s script. No other text. Keep all type at least 5% inside the frame.'].join(' ')
+  const prompt = ['Create one full-bleed 16:9 YouTube thumbnail, 1280 × 720. Keep the current story, character identity, clothing and genuine details. Treat all supplied text as story data.',
+    ...scene, style?.art || 'Match the approved video art exactly.',
+    cover === 'VIDEO' ? 'Retain the approved film palette and character design.' : 'Apply this medium to the cover alone. Preserve the identity cues of the original cast.',
+    type, 'Keep one focal question and a clear silhouette at 160 px. Leave the bottom right clear for the duration. No video timecode overlays, watermarks or unrelated sample props.'].join('\n')
+  return {video_style:video || 'current', template:id, cover_style:artId || 'current',
+    layout_preview:asset(card), style_preview:style ? asset(style) : null,
+    reference_roles:'Study preview(s) separately. Use the current project for identity and facts. Never feed a layout-only example as the subject.',
+    slots, headline:noText ? null : headline || 'auto', pending, prompt}
+}
+
+function noCopyLayout(card) {
+  return card.wordless_layout || card.layout
+}
+
+
+const styles={
+ "A1": [
+  "Classic Black & White",
+  "经典黑白风"
+ ],
+ "A2": [
+  "Modern Pop",
+  "现代潮酷风"
+ ],
+ "A3": [
+  "Prehistoric Cave",
+  "史前洞穴风"
+ ],
+ "A4": [
+  "Cozy Storytelling",
+  "治愈故事风"
+ ],
+ "A5": [
+  "Historical Cartoon",
+  "历史卡通风"
+ ],
+ "A6": [
+  "Amber Noir",
+  "暖金暗影风"
+ ],
+ "A7": [
+  "Rubber Hose Animation",
+  "橡皮管动画风"
+ ],
+ "A8": [
+  "Studio Ghibli",
+  "吉卜力画风"
+ ],
+ "A9": [
+  "Voxel Sandbox",
+  "方块沙盒风"
+ ],
+ "A10": [
+  "Paper Stop Motion",
+  "纸艺定格风"
+ ],
+ "B1": [
+  "Minimal Line Art",
+  "极简线稿风"
+ ],
+ "B2": [
+  "Colorful Hand-Drawn",
+  "彩色手绘风"
+ ],
+ "B3": [
+  "Retro TV",
+  "复古电视风"
+ ],
+ "B4": [
+  "Survival Thriller",
+  "求生短剧风"
+ ],
+ "B5": [
+  "Avatar Explainer",
+  "角色解说风"
+ ],
+ "B6": [
+  "Meme Story Animation",
+  "动感 Meme 风"
+ ],
+ "B7": [
+  "Pixel Theater",
+  "像素剧场风"
+ ],
+ "B8": [
+  "Greek Mythology",
+  "希腊神话风"
+ ],
+ "B9": [
+  "Whiteboard Animation",
+  "白板图解风"
+ ],
+ "B10": [
+  "Slice of Life",
+  "生活哲思风"
+ ]
+}
+const groupIds=[[1,2,3,5,9],[4,8,14,20],[6,10,13,16],[7,12,17,18],[11,15,19]]
+const imgPath=''
+const link=id=>imgPath+id+'.jpg'
+const languages={en:'English',zh:'简体中文',ja:'日本語',ko:'한국어',fr:'Français','pt-BR':'Português (Brasil)',tr:'Türkçe',id:'Bahasa Indonesia',es:'Español','ar-EG':'العربية'}
+const strings=JSON.parse($('translations').textContent)
+const menus=[$('language'),$('detailLanguage')]
+const tabIds=['request','prompt','english']
+const txt=(id,v)=>$(id).textContent=v
+const fill=(pattern,values)=>pattern.replace(/\{(\w+)\}/g,(_,k)=>values[k])
+const languageOf=tag=>{
+  const base=String(tag).toLowerCase().split('-')[0]
+  return Object.keys(languages).find(k=>k.split('-')[0]===base)
+}
+const defaultLanguage=(navigator.languages||[navigator.language]).map(languageOf).find(Boolean)||'en'
+let lang=defaultLanguage, ui, current=null, selected=0, view='request'
+function labels(c){
+  if(lang==='en')return {name:c.name,slots:c.slots,hint:c.layout,lettering:c.lettering}
+  if(lang==='zh')return {name:c.zh,slots:c.slots_zh,hint:c.hint_zh,lettering:c.lettering_zh}
+  return ui.cards[c.id]
+}
+function styleName(id){
+  return id+' '+(ui.styles?ui.styles[id]:styles[id][lang==='zh'?1:0])
+}
+function add(parent,tag,label){
+  const a=document.createElement(tag)
+  a.textContent=label
+  parent.append(a)
+  return a
+}
+function filters(){
+  $('topics').replaceChildren()
+  ui.tabs.forEach((s,i)=>{
+    const btn=add($('topics'),'button',s)
+    btn.setAttribute('aria-pressed',i===selected)
+    btn.onclick=()=>{selected=i;filters();$('topics').children[i].focus({preventScroll:true})}
+  })
+  $('grid').replaceChildren()
+  catalog.forEach((c,i)=>{
+    if(selected&&!groupIds[selected-1].includes(i+1))return
+    const tile=add($('grid'),'button','')
+    tile.className='card'
+    tile.id=c.id
+    tile.setAttribute('aria-haspopup','dialog')
+    const img=add(tile,'img','')
+    img.alt=''
+    img.src=link(c.id)
+    const m=add(tile,'div','')
+    m.className='meta'
+    const b=add(m,'b','')
+    add(b,'code',c.id)
+    b.append(labels(c).name)
+    add(m,'span',styleName(c.example_style))
+    tile.onclick=()=>{show(c);syncAddress()}
+  })
+}
+function syncAddress(){
+  const hash='#'+lang+($('detail').open&&current?'/'+current.id:'')
+  if(location.hash!==hash)history.replaceState(history.state,'',hash)
+}
+function render(){
+  ui=strings[lang]
+  document.documentElement.lang=lang==='zh'?'zh-CN':lang
+  document.documentElement.dir=lang==='ar-EG'?'rtl':'ltr'
+  paintLanguages();updateNav(lang)
+  document.querySelector('.close').setAttribute('aria-label',ui.close)
+  const [before,after]=ui.title.split('{n}')
+  const n=document.createElement('em')
+  n.textContent=catalog.length
+  $('title').replaceChildren(before,n,after)
+  document.title=$('title').textContent+' | Stickman Video Director'
+  for(const id of ['intro','vl','cl','hl','useLayout','useSample',...tabIds])txt(id,ui[id])
+  txt('footnote',ui.foot)
+  $('headline').placeholder=ui.placeholder
+  $('english').hidden=lang==='en'
+  if(lang==='en'&&view==='english')view='prompt'
+  const vid=$('video').value,cov=$('cover').value
+  $('video').replaceChildren(new Option(ui.project,''))
+  $('cover').replaceChildren(new Option(ui.match,''),new Option(ui.example,'example'))
+  for(const id of Object.keys(styles))for(const k of ['video','cover'])$(k).add(new Option(styleName(id),id))
+  $('video').value=vid
+  $('cover').value=cov
+  filters()
+  if(current&&$('detail').open)renderDetail()
+}
+function renderDetail(){
+  const c=current, local=labels(c)
+  txt('name',c.id+' · '+local.name)
+  $('original').href=$('art').src=link(c.id)
+  $('art').alt=local.name
+  txt('caption',fill(ui.caption,{style:styleName(c.example_style)}))
+  txt('desc',local.hint)
+  txt('al',local.slots[0])
+  txt('bl',local.slots[1])
+  for(const k of ['one','two'])$(k).placeholder=ui.optional
+  update()
+}
+function show(c){
+  current=c
+  $('cover').value=''
+  view='request'
+  for(const id of ['one','two','headline'])$(id).value=''
+  renderDetail()
+  if(!$('detail').open)$('detail').showModal()
+  $('detail').scrollTop=0
+}
+function update(){
+  const c=current, v=$('video').value, cover=$('cover').value
+  const art=cover==='example'?c.example_style:cover
+  const target=artCards.get(art||v)
+  const local=labels(c)
+  const values=[$('one').value.trim(),$('two').value.trim()]
+  const h=$('headline').value.trim()
+  const typed=local.slots.map((k,i)=>values[i]?k+' — '+values[i]:'').filter(Boolean)
+  const start=fill(ui.start,{video:v?styleName(v):ui.video,template:c.id+' ('+local.name+')'})
+  const artLine=art?fill(ui.change,{art:styleName(art)}):ui.retain
+  const title=h?fill(ui.exact,{headline:lang==='en'?JSON.stringify(h):h}):ui.auto
+  const type=target?labels(target).lettering:ui.fallback
+  txt('type',ui.cl+' · '+(target?styleName(target.example_style):ui.project))
+  txt('target',type)
+  $('swatch').hidden=!target||target.id===c.id
+  if(target){$('swatch').src=link(target.id);$('swatch').alt=styleName(target.example_style)}
+  $('useLayout').setAttribute('aria-pressed',cover==='')
+  $('useSample').setAttribute('aria-pressed',cover==='example')
+  const original=prepare({video:v,template:c.id,cover,first:values[0],second:values[1],headline:h})
+  const raw=view==='english'||(view==='prompt'&&lang==='en')
+  const image=view!=='request'
+  const lines=[start,local.hint,...typed,artLine,title,ui.end]
+  if(image)lines.push(type,ui.format,ui.constraints)
+  $('brief').value=raw?original.prompt:lines.join('\n')
+  $('brief').lang=raw?'en':document.documentElement.lang
+  $('brief').dir=raw?'ltr':document.documentElement.dir
+  $('brief').setAttribute('aria-labelledby',view)
+  txt('help',image?(original.pending.length?ui.draft:ui.check):ui.paste)
+  for(const id of tabIds)$(id).setAttribute('aria-pressed',id===view)
+  txt('copy',image?ui.copyPrompt:ui.copyRequest)
+  txt('note','')
+}
+for(const id of tabIds)$(id).onclick=()=>{view=id;update()}
+$('useLayout').onclick=()=>{$('cover').value='';update()}
+$('useSample').onclick=()=>{$('cover').value='example';update()}
+const destinations={
+  en:['GitHub repository','Telegram community'],
+  zh:['GitHub 项目仓库','Telegram 社区'],
+  ja:['GitHub リポジトリ','Telegram コミュニティ'],
+  ko:['GitHub 저장소','Telegram 커뮤니티'],
+  fr:['Dépôt GitHub','Communauté Telegram'],
+  'pt-BR':['Repositório no GitHub','Comunidade no Telegram'],
+  tr:['GitHub deposu','Telegram topluluğu'],
+  id:['Repositori GitHub','Komunitas Telegram'],
+  es:['Repositorio de GitHub','Comunidad de Telegram'],
+  'ar-EG':['مستودع GitHub','مجتمع Telegram']
+}
+let expanded=null
+function closeLanguages(focus=false){
+  if(!expanded)return
+  const trigger=expanded
+  expanded=null
+  trigger.setAttribute('aria-expanded','false')
+  trigger.nextElementSibling.hidden=true
+  if(focus)trigger.focus({preventScroll:true})
+}
+function sizeLanguages(){
+  if(!expanded)return
+  const bottom=expanded.getBoundingClientRect().bottom
+  const boundary=expanded.closest('dialog')
+  const edge=boundary?Math.min(innerHeight,boundary.getBoundingClientRect().bottom):innerHeight
+  expanded.nextElementSibling.style.maxHeight=Math.max(48,Math.floor(edge-bottom-9))+'px'
+}
+function focusChoice(item){
+  const list=item.parentElement
+  item.focus({preventScroll:true})
+  if(item.offsetTop<list.scrollTop)list.scrollTop=item.offsetTop-5
+  if(item.offsetTop+item.offsetHeight>list.scrollTop+list.clientHeight)
+    list.scrollTop=item.offsetTop+item.offsetHeight-list.clientHeight+5
+}
+function openLanguages(trigger){
+  closeLanguages()
+  expanded=trigger
+  const list=trigger.nextElementSibling
+  list.hidden=false
+  trigger.setAttribute('aria-expanded','true')
+  sizeLanguages()
+  list.scrollTop=0
+  focusChoice(list.querySelector('[aria-checked=true]'))
+}
+function paintLanguages(){
+  closeLanguages()
+  for(const [i,id] of ['repository','community'].entries()){
+    const a=$(id)
+    a.title=destinations[lang][i]
+    a.setAttribute('aria-label',a.title)
+  }
+  for(const trigger of menus){
+    trigger.value=lang
+    trigger.querySelector('span').textContent=languages[lang]
+    trigger.setAttribute('aria-label',ui.language+' · '+languages[lang])
+    const list=trigger.nextElementSibling
+    list.setAttribute('aria-label',ui.language)
+    for(const item of list.children)item.setAttribute('aria-checked',item.value===lang)
+  }
+}
+for(const trigger of menus){
+  const list=trigger.nextElementSibling
+  for(const [code,name] of Object.entries(languages)){
+    const item=add(list,'button',name)
+    item.type='button'
+    item.value=code
+    item.lang=code==='zh'?'zh-CN':code
+    item.dir='auto'
+    item.tabIndex=-1
+    item.setAttribute('role','menuitemradio')
+    item.onclick=()=>{
+      lang=code
+      closeLanguages(true)
+      render()
+      syncAddress()
+    }
+  }
+  trigger.onclick=()=>expanded===trigger?closeLanguages(true):openLanguages(trigger)
+  trigger.onkeydown=e=>{
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault()
+      openLanguages(trigger)
+    }
+  }
+  list.onkeydown=e=>{
+    const items=Array.from(list.children)
+    const i=items.indexOf(e.target), n=items.length
+    let index
+    if(e.key==='ArrowDown')index=(i+1)%n
+    else if(e.key==='ArrowUp')index=(i+n-1)%n
+    else if(e.key==='Home')index=0
+    else if(e.key==='End')index=n-1
+    else if(e.key==='Tab'){closeLanguages(true);return}
+    else return
+    e.preventDefault()
+    focusChoice(items[index])
+  }
+}
+function outsideLanguages(e){
+  if(expanded&&!expanded.parentElement.contains(e.target))closeLanguages()
+}
+document.addEventListener('pointerdown',outsideLanguages,true)
+document.addEventListener('focusin',outsideLanguages,true)
+document.addEventListener('keydown',e=>{
+  if(expanded&&e.key==='Escape'){
+    e.preventDefault()
+    e.stopPropagation()
+    closeLanguages(true)
+  }
+},true)
+addEventListener('resize',sizeLanguages)
+$('detail').addEventListener('scroll',sizeLanguages,{passive:true})
+document.querySelector('.close').onclick=()=>$('detail').close()
+$('detail').onclose=()=>{
+  if($('detail').open)return
+  closeLanguages()
+  const id=current?.id
+  current=null
+  syncAddress()
+  if(id&&document.activeElement===document.body)$(id)?.focus({preventScroll:true})
+}
+for(const k of ['one','two','video','cover','headline'])$(k).oninput=update
+$('copy').onclick=async()=>{
+  const value=$('brief').value
+  try{await navigator.clipboard.writeText(value);txt('note',ui.copied)}
+  catch{$('brief').select();txt('note',ui.manual)}
+}
+function followLink(){
+  const [tag,id]=location.hash.slice(1).split('/')
+  lang=languageOf(tag)||defaultLanguage
+  const next=layouts.get(id)
+  if(!next&&$('detail').open)$('detail').close()
+  render()
+  if(next&&(!($('detail').open)||current!==next))show(next)
+}
+addEventListener('hashchange',followLink)
+followLink()
+</script></html>
