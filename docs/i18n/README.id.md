@@ -16,7 +16,7 @@ Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Code
 
 **Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**
 
-[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeri](https://doorlessai.github.io/stickman-video-director/#id) · [FAQ](#faq) · [Komunitas](#community)
 
 *⭐ Berikan Star pada repositori ini untuk mendapatkan rilis gaya dan fitur terbaru.*
 

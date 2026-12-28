@@ -6,6 +6,11 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-28 — B6 preview and B10 diagnostics
+
+- Studio 62 now honors `preview --seconds N`. Short previews have separate files and cannot enter full review. Preview and render report frame progress on stderr.
+- `doctor --style B10` now checks Pillow, NumPy and the caption font in the selected Python environment. SciPy availability is reported separately for audio synthesis.
+
 ## 2026-12-26 — Multilingual captions in A6
 
 - A6 now reads UTF-8 configuration files with or without a BOM and exports UTF-8 subtitles. This fixes false alignment errors and failed SRT exports with accented text on some Windows systems. Thanks to @HENGXINMAO for the Windows reproduction in [#215](https://github.com/doorlessai/stickman-video-director/pull/215).

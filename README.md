@@ -16,7 +16,7 @@ Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Cod
 
 **No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**
 
-[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)
+[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Community](#community)
 
 ⭐ *Star the project to catch the next style drop and feature unlocks.*
 
@@ -218,8 +218,8 @@ Still deciding on a style? Below, you’ll find detailed descriptions, suggested
 <td><p>OpenSpeaker is an affordable multi-provider AI voiceover &amp; audio API built for creators and AI agents — access ElevenLabs, MiniMax, Fish Audio, Vbee, and Edge voices through one unified API or MCP server (Claude Code / Codex / Cursor), with built-in SRT transcript alignment.</p><p>Pay as you go with no monthly subscription required — <strong>starting at $5 for 1,000,000 credits</strong>. <a href="https://openspeaker.ai/?r=403259&amp;s=stickman">Get Started with OpenSpeaker&nbsp;→</a></p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Realistic footage, AI presenters or product ads? Drop in a reference or idea: top AI video models, one subscription, consistent characters.</p><p>Cutting Room auto-edits captions and sound in minutes on Web, mobile, or Claude Code / Codex via MCP — with 1080p video from $0.033/s.</p><p>🔥 <strong>Advanced annual 79% off for a limited time — under $1.40/day, unlimited popular models for new members.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">Unlock Unlimited + 79% Off&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Make AI videos without leaving Claude Code or Codex. Connect Renoise MCP, describe your idea, and get footage, voiceover and music from top AI models.</p><p>Storyboarding and model selection are built in, no API key needed. Paid plans can also cut clips and add captions and music right from your agent.</p><p>🎁 Connect for the first time and get 20 free credits. <a href="https://renoise.ai/mcp?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><strong>Connect Renoise MCP →</strong></a></p></td>
 </tr>
 </table>
 

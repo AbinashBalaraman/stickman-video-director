@@ -90,7 +90,7 @@ assert "也可以直接贴已有文案或文章" not in cn
 assert "[查看画风一览 ↓]" not in cn, "Do not restore the removed per-mode shortcut links"
 assert "[X 教程](https://x.com/AveryRunsAI/status/2124444676937621723)" in cn, "Link the approved X guide from the opening navigation"
 navigation = next(line for line in cn.splitlines() if line.startswith("[快速上手](#quick-start)"))
-assert navigation.endswith("[常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)"), "Community follows the roadmap shortcut"
+assert navigation.endswith("[画风库](https://doorlessai.github.io/stickman-video-director/#zh) · [常见问题](#faq) · [交流社区](#community)"), "Gallery opens the site before FAQ and Community"
 assert "[最近更新]" not in navigation, "Keep the removed updates shortcut out of the navigation"
 assert '<a id="recent-updates"></a>' not in cn, "Do not restore the removed updates anchor"
 assert "## 最近更新" not in cn, "Do not restore the removed updates section"

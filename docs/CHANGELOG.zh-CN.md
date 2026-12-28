@@ -2,6 +2,11 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
+## 2026-12-28 — B6 预览与 B10 环境检查
+
+- B6 Studio 62 的 `preview --seconds N` 现在按指定时长预览。短片单独保存，不能用于全片审片。预览与正式渲染期间会在标准错误流显示帧数进度。
+- `doctor --style B10` 现在检查所选 Python 环境中的 Pillow、NumPy 和字幕字体。音频合成用的 SciPy 单独提示。
+
 ## 2026-12-26 — A6 多语言字幕
 
 - A6 现在按 UTF-8 读取配置文件（兼容带 BOM 的文件），并以 UTF-8 导出 SRT。修复了部分 Windows 系统上重音字符引发的对齐误报和导出失败。感谢 @HENGXINMAO 在 [#215](https://github.com/doorlessai/stickman-video-director/pull/215) 中提供 Windows 复现步骤。

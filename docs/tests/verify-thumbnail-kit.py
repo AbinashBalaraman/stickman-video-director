@@ -13,7 +13,7 @@ kit = source.split(start, 1)[1].split(end, 1)[0]
 assert "## 🖼️ YouTube Thumbnails & Publishing Kit" in kit
 assert source.index('<a id="b2"></a>') < source.index(start) < source.index('<a id="faq"></a>')
 assert "[Publishing Kit](#thumbnail-publishing-kit)" not in source
-assert "[FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem)" in source
+assert "[Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Community](#community)" in source
 assert "Mix any art style (A/B) with any layout (T)." in kit
 assert "By default, the cover keeps your video’s art style." in kit
 assert '### What the kit delivers:' in kit
@@ -80,17 +80,17 @@ for image_path in image_paths:
         offset += length
     assert dimensions == (1280, 720), (image_path, dimensions)
 
-roadmap_labels = {
-    'en': 'Roadmap', 'zh-CN': '路线图', 'ja': 'ロードマップ', 'ko': '로드맵',
-    'fr': 'Roadmap', 'pt-BR': 'Roadmap',
-    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta', 'ar-EG': 'خريطة الطريق',
+gallery_labels = {
+    'en': 'Gallery', 'zh-CN': '画风库', 'ja': 'ギャラリー', 'ko': '갤러리',
+    'fr': 'Galerie', 'pt-BR': 'Galeria', 'tr': 'Galeri', 'id': 'Galeri',
+    'es': 'Galería', 'ar-EG': 'المعرض',
 }
 kit_labels = {
     'en': 'Thumbnail', 'zh-CN': '视频发布包', 'ja': 'サムネイル', 'ko': '썸네일',
     'fr': 'Miniatures', 'pt-BR': 'Miniaturas', 'tr': 'Küçük resim',
     'id': 'Thumbnail', 'es': 'Miniaturas', 'ar-EG': 'الصور المصغرة',
 }
-for locale, roadmap in roadmap_labels.items():
+for locale, gallery_label in gallery_labels.items():
     filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
     text = (root / filename).read_text()
     assert text.count(start) == text.count(end) == 1, filename
@@ -121,7 +121,8 @@ for locale, roadmap in roadmap_labels.items():
     assert all(token in localized for token in ('YouTube Studio', 'SEO', 'Content-ID', 'TikTok')), filename
     nav = next(line for line in text.splitlines() if '](#quick-start)' in line and '](#faq)' in line)
     kit_label = kit_labels[locale]
-    assert nav.count(f'[{kit_label}](#thumbnail-publishing-kit)') == 1, filename
+    gallery = 'https://doorlessai.github.io/stickman-video-director/' + ('' if locale == 'en' else '#' + lang)
+    assert nav.count(f'[{gallery_label}]({gallery})') == 1, filename
     if locale not in ('en', 'zh-CN'):
         intro = localized.split('<table', 1)[0]
         heading = re.search(r'^## 🖼️ (.+)$', intro, re.M)
@@ -133,13 +134,13 @@ for locale, roadmap in roadmap_labels.items():
         assert '[视频发布包](#thumbnail-publishing-kit)' in finishing_link, filename
     assert text.count('<a id="thumbnail-publishing-kit"></a>') == localized.count('<a id="thumbnail-publishing-kit"></a>') == 1, filename
     targets = re.findall(r'\]\(([^)]+)\)', nav)
-    assert targets == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', '#thumbnail-publishing-kit', '#faq', '#road-to-10000-stars--creator-ecosystem', '#community'], (filename, targets)
-    assert f'[{roadmap}](#road-to-10000-stars--creator-ecosystem)' in nav and nav.endswith('](#community)'), filename
+    assert targets == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', gallery, '#faq', '#community'], (filename, targets)
+    assert '](#road-to-10000-stars--creator-ecosystem)' not in nav and nav.endswith('](#community)'), filename
     if locale != 'en':
         assert 'Your video is only as good as the click.' not in localized, filename
         assert '### What the kit delivers:' not in localized, filename
         assert 'A simple question and one clear symbol.' not in localized, filename
-    print(f'{filename}: localized kit, six featured covers and links to all 20 templates, five deliverables, trigger and {kit_label} → FAQ → Roadmap → Community navigation passed.')
+    print(f'{filename}: localized kit, six featured covers and links to all 20 templates, five deliverables, trigger and {gallery_label} → FAQ → Community navigation passed.')
 
 # Shared routing must be included in the same installed Skill, not a new mode.
 skill = root / 'skills/directing-stickman-videos'
@@ -159,4 +160,4 @@ for document in (skill / 'SKILL.md', skill / 'references/getting-started.md',
         if not target.startswith(('https://', 'http://')):
             assert (document.parent / target).is_file(), (document, target)
 assert len(re.findall(r'^\d\. \*\*', finishing.read_text(), re.M)) == 5
-print(f"All {len(roadmap_labels)} READMEs, 20 landscape covers and the shared layout picker passed.")
+print(f"All {len(gallery_labels)} READMEs, 20 landscape covers and the shared layout picker passed.")
