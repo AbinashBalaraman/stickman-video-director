@@ -16,7 +16,7 @@
 
 **بلا After Effects. بلا اشتراك SaaS بـ 50 دولارًا شهريًا. انشر كل يوم دون إنهاك.**
 
-[البدء السريع](#quick-start) · [دليل X](https://x.com/AveryRunsAI/status/2124444676937621723) · [الصور المصغرة](#thumbnail-publishing-kit) · [الأسئلة الشائعة](#faq) · [خريطة الطريق](#road-to-10000-stars--creator-ecosystem) · [المجتمع](#community)
+[البدء السريع](#quick-start) · [دليل X](https://x.com/AveryRunsAI/status/2124444676937621723) · [المعرض](https://doorlessai.github.io/stickman-video-director/#ar-EG) · [الأسئلة الشائعة](#faq) · [المجتمع](#community)
 
 *⭐ ضع نجمة (Star) على المشروع لتكون أول من يعرف بالأنماط الجديدة والميزات القادمة.*
 

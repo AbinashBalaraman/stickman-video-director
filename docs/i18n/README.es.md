@@ -16,7 +16,7 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 
 **Sin After Effects. Sin impuesto SaaS de $50/mes. Publica a diario sin agotarte.**
 
-[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)
+[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galería](https://doorlessai.github.io/stickman-video-director/#es) · [FAQ](#faq) · [Comunidad](#community)
 
 *⭐ Dale una estrella al proyecto para no perderte los próximos estilos y novedades.*
 
