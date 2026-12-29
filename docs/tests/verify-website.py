@@ -34,7 +34,16 @@ def check(pages=None):
     home = documents['index.html']
     guide = documents['guides/index.html']
     assert 'class="archive"' not in home and 'id="setupStep"' not in home
-    assert 'id="guides" href="guides/index.html"' in home
+    nav = home.split('<nav>', 1)[1].split('</nav>', 1)[0]
+    footer = home.split('<footer>', 1)[1].split('</footer>', 1)[0]
+    assert 'class="nav-link" href="guides/index.html"' in nav
+    assert 'id="resources" href="resources/"' in footer
+    for locale in ('', 'zh'):
+        assert (SITE / locale / 'resources/index.html').is_file()
+        manual = (SITE / locale / 'guides/index.html').read_text(encoding='utf-8')
+        for step in ('setup', 'style', 'story', 'review', 'cover', 'resources'):
+            assert manual.count(f'id="{step}Step"') == 1, (locale, step)
+            assert manual.split('<aside>', 1)[1].split('</aside>', 1)[0].count(f'data-part="{step}"') == 1, (locale, step)
     assert 'id="setupStep"' in guide and guide.count('data-part="') >= 5
     for key in ('quickstart', 'comparison', 'styles', 'faq', 'b9', 'a10', 'b10'):
         anchor = f'<section id="{key}"'
