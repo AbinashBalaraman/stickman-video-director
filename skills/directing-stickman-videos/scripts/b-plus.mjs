@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {pythonFor} from './b-environment.mjs';
 import path from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {execFileSync} from 'node:child_process'
@@ -21,6 +22,7 @@ function validate(r){
  must(Number.isFinite(r.seconds)&&r.seconds>=1&&r.seconds<=(style==='B12'?120:600)&&Number.isInteger(30*r.seconds),'Check seconds and frame boundaries')
 }
 export function run(){
+ const python=opt('--python')||pythonFor(style)
  const id=style.toLowerCase(),dir=path.join(scripts,id),voice=style!=='B12'
  const engine=path.join(dir,'run.py'),guide=path.join(root,'references',id+'-run.md')
  must(fs.existsSync(engine)&&fs.existsSync(guide),'Incomplete installation')
@@ -30,10 +32,10 @@ export function run(){
   if(voice){
    const font=({B11:'Poppins-Bold',B13:'ArchivoBlack'})[style]||'ComicNeue-Bold'
    const fp=path.join(root,'assets','fonts',font+'.ttf')
-   execute('python3',['-c','import numpy,scipy.signal,sys;from PIL import ImageFont;ImageFont.truetype(sys.argv[1],52).getlength("Caption")',fp])
-  }else execute('python3',['--version'],true)
-  if(style==='B14')execute('python3',['-c','import cv2'])
-  if(style==='B15')execute('python3',['-c','import skia'])
+   execute(python,['-c','import numpy,scipy.signal,sys;from PIL import ImageFont;ImageFont.truetype(sys.argv[1],52).getlength("Caption")',fp])
+  }else execute(python,['--version'],true)
+  if(style==='B14')execute(python,['-c','import cv2'])
+  if(style==='B15')execute(python,['-c','import skia'])
   return output({style,ok:true,voice,systemSpeech:fs.existsSync('/usr/bin/say')})
  }
  if(cmd==='style-check'||cmd==='study'){
@@ -80,10 +82,10 @@ export function run(){
   must(proof||!fs.existsSync(out),'Keep existing picture. Use finish if ready.')
   const params=[engine,'--project',project,'--output',proof&&['B12','B13'].includes(style)?file('proof.jpg'):out]
   if(proof)params.push(style==='B15'?'--check':'--proof')
-  execute('python3',params)
+  execute(python,params)
   if(proof||!voice)return
  }
  must(voice&&fs.existsSync(out),'A speaking project with picture.mp4 is required')
- if(args.includes('--local-voice'))execute('python3',[path.join(scripts,'b-voice.py'),project])
- execute('python3',[path.join(scripts,'b-finish.py'),'--project',project])
+ if(args.includes('--local-voice'))execute(python,[path.join(scripts,'b-voice.py'),project])
+ execute(python,[path.join(scripts,'b-finish.py'),'--project',project])
 }

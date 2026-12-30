@@ -15,7 +15,7 @@ For every new B1–B10 story use [sample captions and simulated users](reference
 
 For new B6 projects follow [Studio 62](references/b6-studio.md) for story, acting, references and art. V44, Puppet and image preparation instructions apply only to legacy B6. For B1–B5, legacy B6, B9 and B10 use the [new-story checks](references/b-story-transfer.md) before preview.
 
-For every B project, apply the [installation, language, asset and preview checks](references/b-portability.md) before generating. Keep the local script and verified word boundaries. Use a matching local font when the primary lacks glyphs. Never strip a language or skip a review.
+Before B production or simulation run [setup](references/b-setup.md) for the selected style with `--install`. Stop on failure. Apply [portability checks](references/b-portability.md). Keep local script and verified word boundaries. Use a matching local font for missing glyphs. Never strip a language or skip a review.
 
 For B1, B2, B3, B5, legacy B6, B9 and B10 follow [action direction](references/b-action-review.md) and checks.performance before storyboarding. Use the helper for the actual contact or gesture. B9 starts with an independent story. B10 starts with the [runnable walk and hand-contact study](examples/b10-window/README.md). Add --beats with the actual event times to delivery.compare for these modes only. For B4, B7 and B8 omit --beats and use their native evidence.
 
