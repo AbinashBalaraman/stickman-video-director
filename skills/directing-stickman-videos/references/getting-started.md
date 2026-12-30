@@ -8,6 +8,8 @@
 
 **B8 selection:** when the user names [B8 · 希腊神话风](b8-greek-mythology.md), honor it directly and load its [approved default standard](b8-approved-standard.md) plus bundled drawing/motion references. Do not send the user back to a catalog, ask them to restate the drawing style, or fall back to B1. Its [installed workflow](b8-installed-workflow.md) provides shared `init --style B8`, a dedicated whole-cel renderer, a portable approved replay, drawing prompts and proposal/keypose boards. Author and review story-specific artwork; bundled examples do not approve a new story. Confirm the story/cast/shot proposal, reusing known choices and valid approvals. This does not change any other style.
 
+**B11–B15 selection:** follow [the chosen code workflow](b-plus.md) and its style guide. These styles use their own project files. B12 defaults to a wordless survival story with layered sound.
+
 **B10 selection:** honor B10 / 生活哲思风 / Slice-of-Life directly. Read [production](b10-scene-storytelling.md), [installed execution](b10-installed-workflow.md), [acceptance](b10-scene-storytelling-acceptance.md) and [two-palette references](../assets/b10/reference-index.json). Reuse the user’s palette/ratio/brief choices; if palette is unspecified choose by story and state it. Do not add a default narrator, redirect to B1 or claim shared `--style B10` support. New output requires its own complete picture/caption/audio review; historical sample approvals keep their exact scope.
 
 If installation fails while cloning the repository, follow [installation troubleshooting](installation-troubleshooting.md) before continuing the handoff.

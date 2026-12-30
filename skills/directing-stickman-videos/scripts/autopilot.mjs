@@ -322,4 +322,7 @@ print("ok")`,path.join(ROOT,'scripts')], {encoding: 'utf8'});
     const {render} = await import('./autopilot-render.mjs'); console.log(JSON.stringify(await render(p, {full: command === 'render', seconds, replace: args.includes('--replace')}), null, 2));
   } else throw new Error('Commands: simulate NEW_DIR --style B1..B10 --ratio R --script FILE | caption-check --style B1..B10 --ratio R --script FILE --cues JSON --media FILE --output DIR [--words JSON] | style-check --style B1..B10 --ratio 16:9|9:16 [--media FILE --output DIR] | workflow --style B1..B6 [--ratio 16:9|9:16] [--project PATH] | doctor | probe FILE | init DIR | preflight B6_PROJECT --ratio R | draft B6_PROJECT --ratio R --trusted-code [--draft-scale 0.5|0.75] [--output PATH] | plan-iteration B6_PROJECT --ratio R --report FILE | review-pack B6_PROJECT --ratio R --report FILE --output outputs/review | check-review B6_PROJECT --ratio R --review FILE | captions WORDS OUTPUT [--lead N] | validate PROJECT [--seconds N] | preview PROJECT [--seconds N] [--replace] | approve PROJECT --note TEXT [--visual-review REVIEW_JSON] [--text-review REVIEW_JSON] [--picture-review REVIEW_JSON] | render PROJECT [--replace] | accept-text PROJECT --review REVIEW_JSON | accept-picture PROJECT --review REVIEW_JSON | accept-visual PROJECT --review REVIEW_JSON');
 }
-main().catch(e => { console.error(e.message); process.exitCode = 1; });
+const entry = /^B1[1-5]$/i.test(option('--style',''))
+  ? import('./b-plus.mjs').then(({run}) => run())
+  : main();
+entry.catch(e => { console.error(e.message); process.exitCode = 1; });

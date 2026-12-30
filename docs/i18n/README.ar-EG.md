@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **أرسل رسالة واحدة إلى وكيل الذكاء الاصطناعي (AI agent)، واستلم فيديو رجل عصوي جاهزًا.**<br>
-سيناريو وتعليق صوتي وترجمة نصية وصوت · 20 نمطًا مجرّبًا فعليًا · لـ Claude Code وCodex وغيرهما
+سيناريو وتعليق صوتي وترجمة نصية وصوت · 25 نمطًا مجرّبًا فعليًا · لـ Claude Code وCodex وغيرهما
 
 💬 رسالة واحدة → ✅ وافق على السيناريو والمعاينة → 🎬 فيديو جاهز
 
 **بلا After Effects. بلا اشتراك SaaS بـ 50 دولارًا شهريًا. انشر كل يوم دون إنهاك.**
 
-[البدء السريع](#quick-start) · [دليل X](https://x.com/AveryRunsAI/status/2124444676937621723) · [المعرض](https://doorlessai.github.io/stickman-video-director/#ar-EG) · [الأسئلة الشائعة](#faq) · [المجتمع](#community)
+[البدء السريع](#quick-start) · [دليل X](https://x.com/AveryRunsAI/status/2124444676937621723) · [المعرض](https://doorlessai.github.io/stickman-video-director/#ar-EG) · [الأسئلة الشائعة](#faq) · [خريطة الطريق](#road-to-10000-stars--creator-ecosystem) · [المجتمع](#community)
 
 *⭐ ضع نجمة (Star) على المشروع لتكون أول من يعرف بالأنماط الجديدة والميزات القادمة.*
 
@@ -144,6 +144,47 @@
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · من يوميات الحياة" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>ألعاب نفسية</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-ألعاب نفسية"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>تحريك متعدد الطبقات</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-تحريك متعدد الطبقات"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>تاريخ بسخرية هادئة</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-تاريخ بسخرية هادئة"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>النجاة يومًا بيوم</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-النجاة يومًا بيوم"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>الاقتصاد في قصص مصورة</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-الاقتصاد في قصص مصورة"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ https://github.com/doorlessai/stickman-video-director
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: قريبًا…
+### B11: ألعاب نفسية
+
+نظرة عابرة تكشف ما تحاول الشخصية إخفاءه. مصدر الإلهام · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**٣٠ ألف مشترك خلال شهر**)
+
+- **الأسلوب البصري**: تُبرز إضاءة دافئة وباردة ملامح الوجه ثم تتسع اللقطة لتكشف الدليل.
+- **يناسب**: الخداع والمنافسة في العمل والكوميديا السوداء.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">مثال 1: الجميع يفوز</th>
+    <th width="50%" align="center">مثال 2: آخر نقطة بيانات</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="مثال 1: الجميع يفوز"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="مثال 2: آخر نقطة بيانات"></a></td>
+  </tr>
+  <tr>
+    <td align="center">الضوء والظل · رد الفعل</td>
+    <td align="center">الرسم البياني · تحوّل النظرات</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: تحريك متعدد الطبقات
+
+تتنقل الكاميرا بين مناظر مرسومة باليد. مصدر الإلهام · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**أكثر من مليون مشاهدة في أقل من شهرين**)
+
+- **الأسلوب البصري**: تتحرك الطبقات بسرعات مختلفة وتنذر الأصوات باقتراب الخطر.
+- **يناسب**: التشويق الصامت وقصص النجاة.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">مثال 1: توصيل المنبّه</th>
+    <th width="50%" align="center">مثال 2: نوبة ليلية في المنارة</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="مثال 1: توصيل المنبّه"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="مثال 2: نوبة ليلية في المنارة"></a></td>
+  </tr>
+  <tr>
+    <td align="center">مطاردة · التقاط في الهواء</td>
+    <td align="center">إشارة في البحر · شعاع ضوء</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: تاريخ بسخرية هادئة
+
+يُبرز الراوي بنبرته الجادة غرابة أحداث التاريخ. مصدر الإلهام · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**٣٣ فيديو وأكثر من ١٫٤٥ مليار مشاهدة**)
+
+- **الأسلوب البصري**: تأتي المفارقة بعد لحظة صمت ورد فعل جماعي.
+- **يناسب**: النوادر التاريخية والسخرية.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">مثال 1: ضريبة النوافذ</th>
+    <th width="50%" align="center">مثال 2: زجاجة شامبانيا لا تنكسر</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="مثال 1: ضريبة النوافذ"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="مثال 2: زجاجة شامبانيا لا تنكسر"></a></td>
+  </tr>
+  <tr>
+    <td align="center">البلاط الملكي · نتيجة عكسية</td>
+    <td align="center">الميناء · ردود الأفعال</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: النجاة يومًا بيوم
+
+عليك أن تقرر كيف تنجو ليوم آخر. مصدر الإلهام · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**٤٧ ألف مشترك خلال ما يزيد قليلًا على أسبوعين**)
+
+- **الأسلوب البصري**: يمر الوقت وتتغير البيئة مع تناقص الموارد.
+- **يناسب**: تحديات النجاة والسيناريوهات الافتراضية.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">مثال 1: بعد إغلاق الأكواريوم</th>
+    <th width="50%" align="center">مثال 2: النجاة في إيكيا</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="مثال 1: بعد إغلاق الأكواريوم"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="مثال 2: النجاة في إيكيا"></a></td>
+  </tr>
+  <tr>
+    <td align="center">ارتفاع المياه · خيارات النجاة</td>
+    <td align="center">مطاردة الزومبي · أول ٢٩ ثانية</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: الاقتصاد في قصص مصورة
+
+يكشف منتج مألوف كيف تحقق الشركات أرباحها. مصدر الإلهام · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**نحو ٣٦ ألف مشترك جديد خلال شهر**)
+
+- **الأسلوب البصري**: تدب الحياة في المنتجات وتظهر الأسعار والرسوم البيانية كصفحات من قصة مصورة.
+- **يناسب**: التكاليف الخفية ونماذج الأعمال.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">مثال 1: الطابعة ذات التسعة دولارات</th>
+    <th width="50%" align="center">مثال 2: زجاجة بدولار واحد</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="مثال 1: الطابعة ذات التسعة دولارات"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="مثال 2: زجاجة بدولار واحد"></a></td>
+  </tr>
+  <tr>
+    <td align="center">الحبر · التكلفة الفعلية</td>
+    <td align="center">قيمة الاسترداد · هامش الربح</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: قريبًا…
 
 نُعدّ أنماطًا جديدة لـ Code Engine وتحريكًا إجرائيًا (procedural). [ضع نجمة على المشروع](#road-to-10000-stars--creator-ecosystem) لتتابع التحديثات القادمة.
 

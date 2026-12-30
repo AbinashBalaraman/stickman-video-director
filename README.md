@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 25 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
 **No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**
 
-[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Community](#community)
+[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)
 
 ⭐ *Star the project to catch the next style drop and feature unlocks.*
 
@@ -144,6 +144,47 @@ Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Cod
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Slice of Life" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>Mind Games</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-Mind Games"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>Parallax Animation</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Parallax Animation"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>Deadpan History</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-Deadpan History"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>Day-by-Day Survival</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-Day-by-Day Survival"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>Storybook Economics</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-Storybook Economics"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,159 @@ Everyday distractions and choices become small stories with visible consequences
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: Coming soon…
+### B11: Mind Games
+
+Cinematic lighting and close-ups reveal what each character is trying to hide. The visual style is inspired by YouTube's [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**30K subscribers in one month**).
+
+- **Visual identity**: Small pools of warm and cool light pick out a face or a telling detail against a dark background.
+- **Story in motion**: A close-up catches a glance or a moment of hesitation. A wider shot reveals a missing clue and changes how we read that expression.
+- **Best for**: Office politics, consumer psychology, bluffing and dark comedy with a twist.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: Everyone Wins</th>
+    <th width="50%" align="center">Example 2: The Last Data Point</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="Example 1: Everyone Wins"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="Example 2: The Last Data Point"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Shifting light · Wide reveal · Reaction shot</td>
+    <td align="center">Glowing chart · Shifting gaze · Snapback gag</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: Parallax Animation
+
+The camera moves through layers of hand-drawn scenery, bringing the viewer along for the ride. The visual style is inspired by YouTube's [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**1M+ views in under two months**).
+
+- **Visual identity**: Nearby objects sweep past the camera as the background drifts by. Overlapping layers move at different speeds to give a flat illustration depth.
+- **Story in motion**: Foreground objects hide and reveal clues during a tracking shot. When the camera stops, a glance, a half-finished gesture or a pause carries the story forward.
+- **Best for**: Chases, rescues, mysteries, travel stories and atmospheric adventures.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: The Alarm Clock Delivery</th>
+    <th width="50%" align="center">Example 2: Night Shift at the Lighthouse</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="Example 1: The Alarm Clock Delivery"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Example 2: Night Shift at the Lighthouse"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Alley chase · Parallax · Midair catch</td>
+    <td align="center">Signal at sea · Sweeping beam · A startled look</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: Deadpan History
+
+A straight-faced narrator lets the absurd side of history speak for itself. The visual style is inspired by YouTube's [@OverSimplified](https://www.youtube.com/@OverSimplified) (**33 videos and over 1.45B channel views**).
+
+- **Visual identity**: Simple round faces contrast with detailed period costumes and sets. An exaggerated close-up breaks up a formal crowd scene.
+- **Story in motion**: The narrator explains the plan while the animation shows how it backfires. A pause gives the onlookers time to deliver the punchline.
+- **Best for**: Historical anecdotes, biographies, political satire and comic explainers.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: The Window Tax</th>
+    <th width="50%" align="center">Example 2: Unbreakable Champagne</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="Example 1: The Window Tax"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="Example 2: Unbreakable Champagne"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Royal court · Close-up · Tax backfire</td>
+    <td align="center">Harbor scene · Group reactions · Comic timing</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: Day-by-Day Survival
+
+Second-person narration puts you in the middle of a survival challenge. How long would you last? The visual style is inspired by YouTube's [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**47K subscribers in just over two weeks**).
+
+- **Visual identity**: Day counters and recurring locations make dwindling supplies and approaching threats easy to spot.
+- **Story in motion**: Each day builds on earlier decisions. What you save, overlook or risk today shapes your options tomorrow.
+- **Best for**: Survival challenges, escape rooms, races against time and adventures with limited resources.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: After Hours at the Aquarium</th>
+    <th width="50%" align="center">Example 2: Surviving IKEA</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="Example 1: After Hours at the Aquarium"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="Example 2: Surviving IKEA"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Day counter · Rising water · Survival choices</td>
+    <td align="center">Zombie chase · Early bell · First 29 seconds</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: Storybook Economics
+
+Everyday transactions unfold like an animated picture book, showing how a business makes money. The visual style is inspired by YouTube's [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**about 36K new subscribers in one month**).
+
+- **Visual identity**: Warm colors and hand-drawn outlines give everyday scenes a storybook feel. Playful objects come to life alongside handwritten prices and simple charts.
+- **Story in motion**: Follow a transaction from both sides. When a price, cost or reward changes, we see who makes a different choice and who comes out ahead.
+- **Best for**: Everyday economics, business models, pricing strategies and incentives.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: The $9 Printer</th>
+    <th width="50%" align="center">Example 2: The $1 Bottle</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="Example 1: The $9 Printer"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="Example 2: The $1 Bottle"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Talking printer · Price tags · Ink costs</td>
+    <td align="center">Bottle rewards · Price gap · Profit chart</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 

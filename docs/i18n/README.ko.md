@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 20가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 25가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
 **복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**
 
-[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [갤러리](https://doorlessai.github.io/stickman-video-director/#ko) · [FAQ](#faq) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [갤러리](https://doorlessai.github.io/stickman-video-director/#ko) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
 
 *⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*
 
@@ -144,6 +144,47 @@
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 일상풍" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>심리전</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-심리전"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>시차 애니메이션</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-시차 애니메이션"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>무표정한 역사 유머</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-무표정한 역사 유머"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>하루하루 살아남기</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-하루하루 살아남기"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>그림책 경제학</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-그림책 경제학"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: 곧 공개…
+### B11: 심리전
+
+순간의 눈빛이 숨겨 둔 속마음을 드러냅니다. 영감을 준 채널 · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**한 달 만에 구독자 3만 명**)
+
+- **화면 특징**: 어두운 배경에서 따뜻하고 차가운 빛으로 표정을 강조한 뒤 화면을 넓혀 단서를 보여 줍니다.
+- **추천 주제**: 밀고 당기기, 직장 내 갈등, 블랙 코미디.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 모두가 이긴다</th>
+    <th width="50%" align="center">예시 2: 마지막 데이터</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="예시 1: 모두가 이긴다"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="예시 2: 마지막 데이터"></a></td>
+  </tr>
+  <tr>
+    <td align="center">빛과 그림자 · 표정 변화</td>
+    <td align="center">그래프 · 시선 이동</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: 시차 애니메이션
+
+손으로 그린 풍경 사이를 카메라가 지나갑니다. 영감을 준 채널 · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**두 달도 안 돼 조회수 100만 회 돌파**)
+
+- **화면 특징**: 전경과 배경이 서로 다른 속도로 움직이고 효과음이 위험을 예고합니다.
+- **추천 주제**: 대사 없는 스릴러와 생존 이야기.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 알람 시계 배달</th>
+    <th width="50%" align="center">예시 2: 등대 야간 근무</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="예시 1: 알람 시계 배달"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="예시 2: 등대 야간 근무"></a></td>
+  </tr>
+  <tr>
+    <td align="center">골목 추격 · 공중에서 잡기</td>
+    <td align="center">바다의 신호 · 회전하는 불빛</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: 무표정한 역사 유머
+
+진지한 목소리로 역사의 황당한 순간을 들려줍니다. 영감을 준 채널 · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**영상 33편으로 누적 조회수 14억 5천만 회 돌파**)
+
+- **화면 특징**: 짧은 정적과 주변 인물들의 반응으로 웃음을 이끌어 냅니다.
+- **추천 주제**: 역사 일화와 풍자.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 창문세</th>
+    <th width="50%" align="center">예시 2: 깨지지 않는 샴페인</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="예시 1: 창문세"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="예시 2: 깨지지 않는 샴페인"></a></td>
+  </tr>
+  <tr>
+    <td align="center">왕궁 · 예상 밖의 결과</td>
+    <td align="center">항구 · 군중의 반응</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: 하루하루 살아남기
+
+오늘을 어떻게 버틸지 직접 선택합니다. 영감을 준 채널 · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**2주 남짓 만에 구독자 4만 7천 명**)
+
+- **화면 특징**: 날짜와 주변 환경의 변화로 줄어드는 자원을 보여 줍니다.
+- **추천 주제**: 생존 도전과 가상 상황.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 문 닫은 수족관</th>
+    <th width="50%" align="center">예시 2: 이케아에서 살아남기</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="예시 1: 문 닫은 수족관"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="예시 2: 이케아에서 살아남기"></a></td>
+  </tr>
+  <tr>
+    <td align="center">불어나는 물 · 선택</td>
+    <td align="center">좀비 · 첫 29초</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: 그림책 경제학
+
+익숙한 물건을 통해 기업이 수익을 내는 원리를 풀이합니다. 영감을 준 채널 · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**한 달간 구독자 약 3만 6천 명 증가**)
+
+- **화면 특징**: 의인화한 제품과 가격표, 그래프를 그림책처럼 펼쳐 보입니다.
+- **추천 주제**: 숨은 비용과 비즈니스 모델.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 9달러 프린터</th>
+    <th width="50%" align="center">예시 2: 1달러짜리 병</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="예시 1: 9달러 프린터"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="예시 2: 1달러짜리 병"></a></td>
+  </tr>
+  <tr>
+    <td align="center">잉크값 · 실제 비용</td>
+    <td align="center">보증금 · 수익 차이</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 

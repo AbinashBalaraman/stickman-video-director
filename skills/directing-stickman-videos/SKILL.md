@@ -1,9 +1,11 @@
 ---
 name: directing-stickman-videos
-description: "Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for explainers, short stories, faceless YouTube, Shorts & TikTok across 20 styles (minimal line art, VideoScribe-style whiteboard, Greek myth, thriller, retro CRT, pixel art, rubber hose, Ghibli, meme). Model Engine (A) delivers storyboards & video-model prompts/clips; Code Engine (B, Autopilot) renders voiced, captioned, SFX-mixed videos locally via FFmpeg (including zero-API pure-code styles B3/B7/B9). Use for 火柴人视频, 白板动画, stickman YouTube thumbnails / 缩略图, installation & setup."
+description: "Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for explainers, short stories, faceless YouTube, Shorts & TikTok across 25 styles (minimal line art, VideoScribe-style whiteboard, Greek myth, thriller, retro CRT, pixel art, rubber hose, Ghibli, meme). Model Engine (A) delivers storyboards & video-model prompts/clips; Code Engine (B, Autopilot) renders voiced, captioned, SFX-mixed videos locally via FFmpeg (including zero-API pure-code styles B3/B7/B9 and new workflows B11–B15). Use for 火柴人视频, 白板动画, stickman YouTube thumbnails / 缩略图, installation & setup."
 ---
 
 # Directing Stickman Videos
+
+For B11–B15 follow [the selected code workflow](references/b-plus.md) first. Keep story and cost approvals. B12 defaults to wordless sound.
 
 **Every B1 video, across channels, languages and ratios:** watch and listen to [Ryan V4](assets/b1/approved-2026-10-23.mp4) before writing. Follow [B1 lettering and delivery](references/b1-minimal-handdrawn.md) even for untagged projects and custom renderers. Use quiet, rounded handwritten subtitles. Explain one visible change at a time, pause for its result and time each reveal to the selected voice. Check the encoded picture and sound together.
 

@@ -203,7 +203,16 @@
         "b9-inspiration-source.json": "c3f9c77085c7e9ddd2b6931fa7f6dc23c10a8e4386ef03151652a89aef7449a3",
         "b9-live-sketch-acceptance.md": "a2896d335cbe080e2b1dd25b11118b9141ee1e31cdc75b78e5faa70e9259362c",
         "b9-live-sketch-review-template.json": "0e0216b17ac5f2efb5f0e2f9058c473570c4d60655c552a833c519eaff8f8f6f",
-        "b9-live-sketch.md": "e58716c8bbbe1c1c1657c470a573689036fd7f6a55688acbda55fa48e55684f0"
+        "b9-live-sketch.md": "e58716c8bbbe1c1c1657c470a573689036fd7f6a55688acbda55fa48e55684f0",
+        "b-plus.md": "7954543c964a6e4e54398636e21ff34088778f850dda036164e3b72ccdf84ac4",
+        "b11-cinema.md": "7d21a3b858c081d189c7af38146d0b116c630c07dd5d722993b8ded24f0c3867",
+        "b11-run.md": "0c22581eb2ece0f40cf04b5fffbc3d2271b29f4b83c92cbe66583a0393246b10",
+        "b12-acting.md": "3801b9f82a2741197799cb1ae03ed0ba9b4e6ce65c16aca9c1a934d8faa4ad07",
+        "b12-run.md": "c58d59edc0a343c5368185f1a8fec443269c45c0955dcc2ef1f32a05c7767120",
+        "b13-props.md": "d5c76ad69e91852787ccba9f4a0f8af448dcc1447ed4f0dd88796a7c66d50cce",
+        "b13-run.md": "4dfc57e2f79c95c14ed71a87c8b1f61979a73d5e68976635144ede6912607137",
+        "b14-run.md": "fe386b29c9dcfe45a11751053df4bf2dfbceefd2d90741f93e5fb814f67781ea",
+        "b15-run.md": "6db0200b718375f531a46f4a72e59ae864f4a062c435efa6c5085f85cbeed8ba"
       },
       "source": "Published B1–B10 references on main at 9414250388fd2477f9258e9250713a6321438cde",
       "b_engine_intro_sha256": "c1708175517460159912ce70518fd57c84b21390129677d6d25e11d90b115b92"
