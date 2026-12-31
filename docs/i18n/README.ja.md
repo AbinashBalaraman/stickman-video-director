@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの20画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの25画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
 **面倒な動画編集・アニメ付けは不要。月額50ドルのSaaS税もゼロ。毎日投稿を、もっと楽に。**
 
-[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [ギャラリー](https://doorlessai.github.io/stickman-video-director/#ja) · [FAQ](#faq) · [コミュニティ](#community)
+[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [ギャラリー](https://doorlessai.github.io/stickman-video-director/#ja) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)
 
 *⭐ 次のスタイル追加や新機能を見逃さないよう、ぜひ Star をお願いします！*
 
@@ -144,6 +144,47 @@
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 日常系" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>心理戦</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-心理戦"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>視差アニメーション</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-視差アニメーション"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>淡々と笑える歴史</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-淡々と笑える歴史"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>一日ずつ生き延びる</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-一日ずつ生き延びる"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>絵本で学ぶ経済</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-絵本で学ぶ経済"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: 近日公開…
+### B11：心理戦
+
+隠していた本音が一瞬の視線に表れます。 着想を得たチャンネル · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**1か月で登録者3万人**)
+
+- **映像の特徴**：暗がりの顔を暖色と寒色の光で照らし、引きの画で伏線を明かします。
+- **おすすめの題材**：駆け引き、職場の人間関係、ブラックユーモア。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">作例 1：全員が勝者</th>
+    <th width="50%" align="center">作例 2：最後のデータ</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="作例 1：全員が勝者"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="作例 2：最後のデータ"></a></td>
+  </tr>
+  <tr>
+    <td align="center">光と影・表情の変化</td>
+    <td align="center">グラフ・目線の動き</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12：視差アニメーション
+
+手描きの景色の奥へとカメラが進みます。 着想を得たチャンネル · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**2か月足らずで100万回以上再生**)
+
+- **映像の特徴**：前景と背景の速度差で奥行きを作り、効果音で危険を予感させます。
+- **おすすめの題材**：セリフのないサスペンスやサバイバル。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">作例 1：目覚まし時計の配達</th>
+    <th width="50%" align="center">作例 2：灯台の夜勤</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="作例 1：目覚まし時計の配達"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="作例 2：灯台の夜勤"></a></td>
+  </tr>
+  <tr>
+    <td align="center">路地の追跡・空中キャッチ</td>
+    <td align="center">海上の信号・回転する光</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13：淡々と笑える歴史
+
+真顔の語り口が歴史の不条理を引き立てます。 着想を得たチャンネル · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**動画33本で累計14億5000万回以上再生**)
+
+- **映像の特徴**：短い間と周囲の反応でオチを見せます。
+- **おすすめの題材**：歴史の小話や風刺。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">作例 1：窓税</th>
+    <th width="50%" align="center">作例 2：割れないシャンパン</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="作例 1：窓税"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="作例 2：割れないシャンパン"></a></td>
+  </tr>
+  <tr>
+    <td align="center">王宮・予想外の結末</td>
+    <td align="center">港・群衆の反応</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14：一日ずつ生き延びる
+
+今日をどう生き延びるか、あなたが決めます。 着想を得たチャンネル · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**2週間余りで登録者4万7000人**)
+
+- **映像の特徴**：経過日数と変わりゆく環境で物資が尽きていく様子を伝えます。
+- **おすすめの題材**：サバイバルチャレンジやもしもの話。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">作例 1：閉館後の水族館</th>
+    <th width="50%" align="center">作例 2：IKEAでサバイバル</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="作例 1：閉館後の水族館"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="作例 2：IKEAでサバイバル"></a></td>
+  </tr>
+  <tr>
+    <td align="center">水位の上昇・決断</td>
+    <td align="center">ゾンビ・冒頭29秒</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15：絵本で学ぶ経済
+
+身近な商品の裏側から利益の仕組みを読み解きます。 着想を得たチャンネル · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**1か月で登録者が約3万6000人増加**)
+
+- **映像の特徴**：擬人化した商品や値札、グラフを絵本のように描きます。
+- **おすすめの題材**：隠れたコストやビジネスモデル。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">作例 1：9ドルのプリンター</th>
+    <th width="50%" align="center">作例 2：1ドルのボトル</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="作例 1：9ドルのプリンター"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="作例 2：1ドルのボトル"></a></td>
+  </tr>
+  <tr>
+    <td align="center">インク代・実際の費用</td>
+    <td align="center">返金・利益の差</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: 近日公開…
 
 新しい Code Engine の画風とコードアニメーションを準備中です。[プロジェクトに Star を付けて](#road-to-10000-stars--creator-ecosystem)、今後の更新をチェックしてください！
 

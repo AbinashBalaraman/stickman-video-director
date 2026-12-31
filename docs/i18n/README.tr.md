@@ -10,13 +10,13 @@
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
-Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, Codex ve dahası
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 25 stil · Claude Code, Codex ve dahası
 
 💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
 **Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**
 
-[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeri](https://doorlessai.github.io/stickman-video-director/#tr) · [SSS](#faq) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeri](https://doorlessai.github.io/stickman-video-director/#tr) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
 
 *⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*
 
@@ -144,6 +144,47 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, 
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Gündelik Yaşam" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>Akıl oyunları</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-Akıl oyunları"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>Paralaks animasyonu</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Paralaks animasyonu"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>Ciddi anlatımla komik tarih</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-Ciddi anlatımla komik tarih"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>Gün gün hayatta kalma</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-Gün gün hayatta kalma"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>Resimli ekonomi</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-Resimli ekonomi"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ Günlük dikkat dağınıklıkları ve seçimler, sonuçları görülebilen kıs
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: Yakında…
+### B11: Akıl oyunları
+
+Bir bakış, karakterin sakladığı niyeti ele verir. İlham kaynağı · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**Bir ayda 30 bin abone**)
+
+- **Görsel dil**: Karanlıkta yüze düşen sıcak ve soğuk ışıklar, geniş plana geçmeden önce ifadeyi vurgular.
+- **Uygun konular**: Blöf, iş yerinde rekabet ve kara mizah.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Herkes kazanıyor</th>
+    <th width="50%" align="center">Örnek 2: Son veri noktası</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="Örnek 1: Herkes kazanıyor"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="Örnek 2: Son veri noktası"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Işık ve gölge · Tepki</td>
+    <td align="center">Grafik · Bakışlar</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: Paralaks animasyonu
+
+Kamera elle çizilmiş sahnelerin içinde ilerler. İlham kaynağı · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**İki aydan kısa sürede bir milyondan fazla izlenme**)
+
+- **Görsel dil**: Katmanlar farklı hızlarda kayar, sesler tehlikeyi haber verir.
+- **Uygun konular**: Diyalogsuz gerilim ve hayatta kalma öyküleri.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Çalar saat teslimatı</th>
+    <th width="50%" align="center">Örnek 2: Deniz fenerinde gece nöbeti</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Örnek 1: Çalar saat teslimatı"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Örnek 2: Deniz fenerinde gece nöbeti"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Kovalamaca · Havada yakalama</td>
+    <td align="center">Denizde sinyal · Işık huzmesi</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: Ciddi anlatımla komik tarih
+
+Anlatıcının soğukkanlılığı tarihin tuhaflıklarını açığa çıkarır. İlham kaynağı · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**33 videoda 1,45 milyardan fazla izlenme**)
+
+- **Görsel dil**: Kısa duraklamalar ve toplu tepkiler espriyi tamamlar.
+- **Uygun konular**: Tarih anekdotları ve hiciv.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Pencere vergisi</th>
+    <th width="50%" align="center">Örnek 2: Kırılmaz şampanya</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="Örnek 1: Pencere vergisi"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="Örnek 2: Kırılmaz şampanya"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Saray · Ters tepen vergi</td>
+    <td align="center">Liman · Kalabalığın tepkisi</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: Gün gün hayatta kalma
+
+Bir gün daha hayatta kalmak için karar verirsiniz. İlham kaynağı · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**İki haftayı biraz aşan sürede 47 bin abone**)
+
+- **Görsel dil**: Gün sayacı ilerledikçe ortam değişir ve kaynaklar azalır.
+- **Uygun konular**: Hayatta kalma mücadeleleri ve olası senaryolar.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Kapanıştan sonra akvaryum</th>
+    <th width="50%" align="center">Örnek 2: IKEA’da hayatta kalmak</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="Örnek 1: Kapanıştan sonra akvaryum"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="Örnek 2: IKEA’da hayatta kalmak"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Yükselen su · Seçimler</td>
+    <td align="center">Zombiler · İlk 29 saniye</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: Resimli ekonomi
+
+Gündelik bir ürün, şirketlerin nasıl kâr ettiğini gösterir. İlham kaynağı · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**Bir ayda yaklaşık 36 bin yeni abone**)
+
+- **Görsel dil**: Konuşan nesneler, fiyatlar ve grafikler resimli bir kitap gibi canlanır.
+- **Uygun konular**: Gizli maliyetler ve iş modelleri.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: 9 dolarlık yazıcı</th>
+    <th width="50%" align="center">Örnek 2: 1 dolarlık şişe</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="Örnek 1: 9 dolarlık yazıcı"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="Örnek 2: 1 dolarlık şişe"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Mürekkep · Gerçek maliyet</td>
+    <td align="center">Depozito · Kâr farkı</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: Yakında…
 
 Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
 

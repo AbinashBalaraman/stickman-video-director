@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 25 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
 **告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**
 
-[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [画风库](https://doorlessai.github.io/stickman-video-director/#zh) · [常见问题](#faq) · [交流社区](#community)
+[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [画风库](https://doorlessai.github.io/stickman-video-director/#zh) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
 
 *⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*
 
@@ -144,6 +144,47 @@
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 生活哲思风" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>心理博弈风</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-心理博弈风"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>分层动画风</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-分层动画风"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>历史冷幽默风</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-历史冷幽默风"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>生存挑战风</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-生存挑战风"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>绘本商业风</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-绘本商业风"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,159 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11：待更新…
+### B11：心理博弈风
+
+用电影感的光影和表情特写，拍出人物没说出口的心思。画风灵感来自 YouTube [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV)（**1 个月达到 3 万订阅**）。
+
+- **画面质感**：暗调背景衬出局部光晕，冷暖光勾勒出人物的侧脸，也把视线引向关键道具。
+- **剧情表现**：特写让观众留意一个眼神、一次迟疑。镜头拉远，先前藏在画面外的线索让同一个表情有了另一层意思。
+- **适合内容**：职场博弈、消费心理、人际试探和带有反转的黑色幽默短剧。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：人人有奖</th>
+    <th width="50%" align="center">样片 2：最后一个点</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="样片 1：人人有奖"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="样片 2：最后一个点"></a></td>
+  </tr>
+  <tr>
+    <td align="center">冷暖光影 · 拉远揭晓 · 表情反转</td>
+    <td align="center">局部光晕 · 眼神变化 · 卷帘反转</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12：分层动画风
+
+镜头穿过层层手绘布景，让观众跟着人物走进故事。画风灵感来自 YouTube [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie)（**开通不到 2 个月，累计播放破百万**）。
+
+- **画面质感**：前景掠过镜头，远景缓缓移动。不同图层的速度差和相互遮挡，让二维场景有了纵深。
+- **剧情表现**：追拍时，线索在前景遮挡下时隐时现。镜头停下来，人物的视线、伸到一半的手和短暂的停顿接着讲故事。
+- **适合内容**：追逐救援、悬疑冒险、旅行见闻和强调环境氛围的叙事短片。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：闹钟快递</th>
+    <th width="50%" align="center">样片 2：灯塔夜班</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="样片 1：闹钟快递"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="样片 2：灯塔夜班"></a></td>
+  </tr>
+  <tr>
+    <td align="center">街巷跟拍 · 多层视差 · 凌空接猫</td>
+    <td align="center">海面信号 · 灯光揭晓 · 眼神变化</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13：历史冷幽默风
+
+用一本正经的口吻，讲出历史里最荒诞的一面。画风灵感来自 YouTube [@OverSimplified](https://www.youtube.com/@OverSimplified)（**33 条视频，频道播放超 14.5 亿次**）。
+
+- **画面质感**：简笔圆脸配上细致的时代服饰和布景。群像中偶尔插入一张夸张的表情特写，反差格外有趣。
+- **剧情表现**：旁白讲人物的打算，画面演出意料之外的后果。多停半拍，让旁观者的反应说完笑话。
+- **适合内容**：历史趣闻、人物传记、制度讽刺和带有喜剧色彩的知识科普。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：窗税</th>
+    <th width="50%" align="center">样片 2：不碎的香槟</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="样片 1：窗税"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="样片 2：不碎的香槟"></a></td>
+  </tr>
+  <tr>
+    <td align="center">宫廷群像 · 表情特写 · 政策反转</td>
+    <td align="center">码头远景 · 群体反应 · 喜剧停顿</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14：生存挑战风
+
+用第二人称把观众带进求生现场。换成你，能撑几天？画风灵感来自 YouTube [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn)（**约 2 周达到 4.7 万订阅**）。
+
+- **画面质感**：天数标记交代时间。每次回到同一处场景，观众都能看出物资少了多少、危险离得有多近。
+- **剧情表现**：挑战逐日升级。今天省下的物资、错过的线索，都可能决定明天的求生机会。
+- **适合内容**：多日求生、密室逃脱、限时挑战和需要权衡资源的冒险故事。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：海洋馆</th>
+    <th width="50%" align="center">样片 2：宜家求生</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="样片 1：海洋馆"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="样片 2：宜家求生"></a></td>
+  </tr>
+  <tr>
+    <td align="center">天数推进 · 水位变化 · 求生抉择</td>
+    <td align="center">丧尸追击 · 提前响铃 · 前 29 秒</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15：绘本商业风
+
+把日常买卖画成绘本故事，讲清一门生意靠什么赚钱。画风灵感来自 YouTube [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital)（**1 个月涨粉约 3.6 万**）。
+
+- **画面质感**：暖色平涂配上手绘线条，拟人化的道具、手写价签和小图表自然融入生活场景。
+- **剧情表现**：从买卖双方的角度算同一笔账，看价格、成本和奖励如何影响各自的选择与收益。
+- **适合内容**：生活经济学、商业模式、产品定价和激励机制。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：九美元的打印机</th>
+    <th width="50%" align="center">样片 2：一美元的瓶子</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="样片 1：九美元的打印机"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="样片 2：一美元的瓶子"></a></td>
+  </tr>
+  <tr>
+    <td align="center">拟人道具 · 手绘价签 · 耗材定价</td>
+    <td align="center">回收奖励 · 价差套利 · 收支图解</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 

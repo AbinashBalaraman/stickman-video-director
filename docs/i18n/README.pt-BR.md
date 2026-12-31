@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 25 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
 **Chega de sofrer no After Effects. Sem taxa de US$ 50/mês em SaaS. Poste todo dia sem esgotamento.**
 
-[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeria](https://doorlessai.github.io/stickman-video-director/#pt-BR) · [FAQ](#faq) · [Comunidade](#community)
+[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeria](https://doorlessai.github.io/stickman-video-director/#pt-BR) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)
 
 *⭐ Deixe uma estrela no projeto para acompanhar os próximos estilos e novidades.*
 
@@ -144,6 +144,47 @@ Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, C
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Cotidiano" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>Jogos mentais</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-Jogos mentais"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>Animação em paralaxe</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animação em paralaxe"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>História com humor seco</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-História com humor seco"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>Sobrevivência dia após dia</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-Sobrevivência dia após dia"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>Economia ilustrada</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-Economia ilustrada"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ Distrações e escolhas do cotidiano viram histórias curtas com consequências 
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: Em breve…
+### B11: Jogos mentais
+
+Um olhar revela a intenção que o personagem tenta esconder. Inspiração · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**30 mil inscritos em um mês**)
+
+- **Visual**: Pontos de luz quente e fria destacam uma expressão antes de o plano abrir.
+- **Indicado para**: Blefes, disputas no trabalho e humor ácido.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: Todo mundo ganha</th>
+    <th width="50%" align="center">Exemplo 2: O último dado</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="Exemplo 1: Todo mundo ganha"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="Exemplo 2: O último dado"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Luz e sombra · Reação</td>
+    <td align="center">Gráfico · Troca de olhares</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: Animação em paralaxe
+
+A câmera percorre cenários desenhados à mão. Inspiração · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**Mais de um milhão de visualizações em menos de dois meses**)
+
+- **Visual**: As camadas se movem em ritmos diferentes e o som antecipa o perigo.
+- **Indicado para**: Suspense sem falas e histórias de sobrevivência.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: A entrega do despertador</th>
+    <th width="50%" align="center">Exemplo 2: Turno da noite no farol</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Exemplo 1: A entrega do despertador"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Exemplo 2: Turno da noite no farol"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Perseguição · Resgate no ar</td>
+    <td align="center">Sinal no mar · Facho de luz</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: História com humor seco
+
+Uma narração séria expõe o absurdo dos fatos. Inspiração · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**33 vídeos e mais de 1,45 bilhão de visualizações**)
+
+- **Visual**: Pausas e reações coletivas dão ritmo à piada.
+- **Indicado para**: Curiosidades históricas e sátira.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: O imposto sobre janelas</th>
+    <th width="50%" align="center">Exemplo 2: Champanhe inquebrável</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="Exemplo 1: O imposto sobre janelas"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="Exemplo 2: Champanhe inquebrável"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Corte real · Efeito contrário</td>
+    <td align="center">Porto · Reação coletiva</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: Sobrevivência dia após dia
+
+Você decide como sobreviver a mais um dia. Inspiração · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**47 mil inscritos em pouco mais de duas semanas**)
+
+- **Visual**: A contagem dos dias e as mudanças no cenário mostram os recursos se esgotando.
+- **Indicado para**: Desafios de sobrevivência e cenários hipotéticos.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: No aquário depois do expediente</th>
+    <th width="50%" align="center">Exemplo 2: Sobrevivendo na IKEA</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="Exemplo 1: No aquário depois do expediente"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="Exemplo 2: Sobrevivendo na IKEA"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Água subindo · Escolhas</td>
+    <td align="center">Zumbis · Primeiros 29 segundos</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: Economia ilustrada
+
+Um objeto do dia a dia revela como uma empresa lucra. Inspiração · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**Cerca de 36 mil novos inscritos em um mês**)
+
+- **Visual**: Produtos ganham vida em páginas ilustradas com preços e gráficos.
+- **Indicado para**: Custos ocultos e modelos de negócio.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: A impressora de 9 dólares</th>
+    <th width="50%" align="center">Exemplo 2: A garrafa de 1 dólar</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="Exemplo 1: A impressora de 9 dólares"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="Exemplo 2: A garrafa de 1 dólar"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Tinta · Custo real</td>
+    <td align="center">Depósito · Margem de lucro</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: Em breve…
 
 Novos estilos Code Engine e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 

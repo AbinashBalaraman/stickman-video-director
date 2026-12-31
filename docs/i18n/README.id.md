@@ -10,13 +10,13 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
-Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Codex & lainnya
+Naskah, voiceover, subtitle & suara · 25 gaya teruji · Untuk Claude Code, Codex & lainnya
 
 💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
 **Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**
 
-[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeri](https://doorlessai.github.io/stickman-video-director/#id) · [FAQ](#faq) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Galeri](https://doorlessai.github.io/stickman-video-director/#id) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
 
 *⭐ Berikan Star pada repositori ini untuk mendapatkan rilis gaya dan fitur terbaru.*
 
@@ -144,6 +144,47 @@ Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Code
 <a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Keseharian" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
+</tr>
+<tr>
+<!-- b11:hero:start -->
+<td width="50%" align="center">
+<b>B11-</b><strong>Adu pikiran</strong><br>
+<a href="#b11"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="90%" alt="B11-Adu pikiran"></a>
+</td>
+<!-- b11:hero:end -->
+<!-- b12:hero:start -->
+<td width="50%" align="center">
+<b>B12-</b><strong>Animasi paralaks</strong><br>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animasi paralaks"></a>
+</td>
+<!-- b12:hero:end -->
+</tr>
+<tr>
+<!-- b13:hero:start -->
+<td width="50%" align="center">
+<b>B13-</b><strong>Sejarah dengan humor datar</strong><br>
+<a href="#b13"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="90%" alt="B13-Sejarah dengan humor datar"></a>
+</td>
+<!-- b13:hero:end -->
+<!-- b14:hero:start -->
+<td width="50%" align="center">
+<b>B14-</b><strong>Bertahan dari hari ke hari</strong><br>
+<a href="#b14"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="90%" alt="B14-Bertahan dari hari ke hari"></a>
+</td>
+<!-- b14:hero:end -->
+</tr>
+<tr>
+<!-- b15:hero:start -->
+<td width="50%" align="center">
+<b>B15-</b><strong>Ekonomi bergambar</strong><br>
+<a href="#b15"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="90%" alt="B15-Ekonomi bergambar"></a>
+</td>
+<!-- b15:hero:end -->
+<!-- b16:hero:start -->
+<td width="50%" align="center" valign="middle">
+<b>B16-</b><strong>Coming Soon…</strong>
+</td>
+<!-- b16:hero:end -->
 </tr>
 </table>
 
@@ -761,9 +802,154 @@ Gangguan dan pilihan sehari-hari menjadi cerita pendek dengan konsekuensi yang t
 
 ---
 
+<!-- b11:section:start -->
 <a id="b11"></a>
 
-### B11: Segera hadir…
+### B11: Adu pikiran
+
+Sekilas tatapan membocorkan niat tersembunyi. Inspirasi · [@PaperBillionsTV](https://www.youtube.com/@PaperBillionsTV) (**30 ribu pelanggan dalam sebulan**)
+
+- **Ciri visual**: Sorot hangat dan dingin menonjolkan ekspresi sebelum kamera memperlihatkan petunjuk di sekitar tokoh.
+- **Cocok untuk**: Gertakan, persaingan kantor, dan komedi gelap.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Semua menang</th>
+    <th width="50%" align="center">Contoh 2: Titik data terakhir</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-1.gif" width="360" alt="Contoh 1: Semua menang"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b11/b11-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b11-2.gif" width="360" alt="Contoh 2: Titik data terakhir"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Cahaya · Reaksi</td>
+    <td align="center">Grafik · Pergeseran tatapan</td>
+  </tr>
+</table>
+
+<!-- b11:section:end -->
+
+---
+
+<!-- b12:section:start -->
+<a id="b12"></a>
+
+### B12: Animasi paralaks
+
+Kamera menyusuri latar yang digambar tangan. Inspirasi · [@MelvinWontDie](https://www.youtube.com/@MelvinWontDie) (**Lebih dari satu juta penayangan dalam waktu kurang dari dua bulan**)
+
+- **Ciri visual**: Tiap lapisan bergerak dengan kecepatan berbeda dan suara menandakan bahaya.
+- **Cocok untuk**: Ketegangan tanpa dialog dan kisah bertahan hidup.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Pengiriman jam beker</th>
+    <th width="50%" align="center">Contoh 2: Giliran malam di mercusuar</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Contoh 1: Pengiriman jam beker"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Contoh 2: Giliran malam di mercusuar"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Kejar-kejaran · Tangkapan di udara</td>
+    <td align="center">Sinyal di laut · Sorot cahaya</td>
+  </tr>
+</table>
+
+<!-- b12:section:end -->
+
+---
+
+<!-- b13:section:start -->
+<a id="b13"></a>
+
+### B13: Sejarah dengan humor datar
+
+Nada serius narator mengungkap sisi konyol sejarah. Inspirasi · [@OverSimplified](https://www.youtube.com/@OverSimplified) (**33 video dan lebih dari 1,45 miliar penayangan**)
+
+- **Ciri visual**: Jeda singkat dan reaksi orang banyak memperkuat lelucon.
+- **Cocok untuk**: Kisah sejarah dan satire.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Pajak jendela</th>
+    <th width="50%" align="center">Contoh 2: Sampanye antipecah</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-1.gif" width="360" alt="Contoh 1: Pajak jendela"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b13/b13-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b13-2.gif" width="360" alt="Contoh 2: Sampanye antipecah"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Istana · Dampak tak terduga</td>
+    <td align="center">Pelabuhan · Reaksi bersama</td>
+  </tr>
+</table>
+
+<!-- b13:section:end -->
+
+---
+
+<!-- b14:section:start -->
+<a id="b14"></a>
+
+### B14: Bertahan dari hari ke hari
+
+Kamu menentukan cara bertahan satu hari lagi. Inspirasi · [@NobodyGetsIn](https://www.youtube.com/@NobodyGetsIn) (**47 ribu pelanggan dalam dua minggu lebih sedikit**)
+
+- **Ciri visual**: Hitungan hari dan perubahan lingkungan memperlihatkan menipisnya persediaan.
+- **Cocok untuk**: Tantangan bertahan hidup dan skenario imajinatif.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Akuarium setelah tutup</th>
+    <th width="50%" align="center">Contoh 2: Bertahan hidup di IKEA</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-1.gif" width="360" alt="Contoh 1: Akuarium setelah tutup"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b14/b14-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b14-2.gif" width="360" alt="Contoh 2: Bertahan hidup di IKEA"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Air naik · Pilihan</td>
+    <td align="center">Zombi · 29 detik pertama</td>
+  </tr>
+</table>
+
+<!-- b14:section:end -->
+
+---
+
+<!-- b15:section:start -->
+<a id="b15"></a>
+
+### B15: Ekonomi bergambar
+
+Barang sehari-hari menunjukkan cara bisnis meraih laba. Inspirasi · [@Crayon_Capital](https://www.youtube.com/@Crayon_Capital) (**Sekitar 36 ribu pelanggan baru dalam sebulan**)
+
+- **Ciri visual**: Produk yang bisa bicara, label harga, dan grafik tampil seperti buku cerita.
+- **Cocok untuk**: Biaya tersembunyi dan model bisnis.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Printer 9 dolar</th>
+    <th width="50%" align="center">Contoh 2: Botol 1 dolar</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-1.gif" width="360" alt="Contoh 1: Printer 9 dolar"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b15/b15-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b15-2.gif" width="360" alt="Contoh 2: Botol 1 dolar"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Tinta · Biaya nyata</td>
+    <td align="center">Uang jaminan · Selisih laba</td>
+  </tr>
+</table>
+
+<!-- b15:section:end -->
+
+---
+
+<a id="b16"></a>
+
+### B16: Segera hadir…
 
 Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
 

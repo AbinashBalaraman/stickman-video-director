@@ -55,7 +55,7 @@ def check(pages=None):
     films = json.JSONDecoder().raw_decode(home.split('const films=', 1)[1])[0]
     sources = json.JSONDecoder().raw_decode(home.split('const sources=', 1)[1])[0]
     ids = {film['key'] for film in films}
-    assert {f'{mode}{i}' for mode in 'AB' for i in range(1, 11)} <= ids
+    assert {f'{mode}{i}' for mode, count in [('A', 10), ('B', 15)] for i in range(1, count + 1)} == ids
     assert len(ids) == len(films) and set(sources) <= ids
     assert 'src="gallery/showreel.mp4"' in home
     for film in films:

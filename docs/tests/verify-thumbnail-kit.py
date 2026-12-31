@@ -13,7 +13,7 @@ kit = source.split(start, 1)[1].split(end, 1)[0]
 assert "## 🖼️ YouTube Thumbnails & Publishing Kit" in kit
 assert source.index('<a id="b2"></a>') < source.index(start) < source.index('<a id="faq"></a>')
 assert "[Publishing Kit](#thumbnail-publishing-kit)" not in source
-assert "[Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Community](#community)" in source
+assert "[Gallery](https://doorlessai.github.io/stickman-video-director/) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)" in source
 assert "Mix any art style (A/B) with any layout (T)." in kit
 assert "By default, the cover keeps your video’s art style." in kit
 assert '### What the kit delivers:' in kit
@@ -134,8 +134,8 @@ for locale, gallery_label in gallery_labels.items():
         assert '[视频发布包](#thumbnail-publishing-kit)' in finishing_link, filename
     assert text.count('<a id="thumbnail-publishing-kit"></a>') == localized.count('<a id="thumbnail-publishing-kit"></a>') == 1, filename
     targets = re.findall(r'\]\(([^)]+)\)', nav)
-    assert targets == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', gallery, '#faq', '#community'], (filename, targets)
-    assert '](#road-to-10000-stars--creator-ecosystem)' not in nav and nav.endswith('](#community)'), filename
+    assert targets == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', gallery, '#faq', '#road-to-10000-stars--creator-ecosystem', '#community'], (filename, targets)
+    assert nav.count('](#road-to-10000-stars--creator-ecosystem)') == 1 and nav.endswith('](#community)'), filename
     if locale != 'en':
         assert 'Your video is only as good as the click.' not in localized, filename
         assert '### What the kit delivers:' not in localized, filename
