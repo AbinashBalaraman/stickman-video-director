@@ -155,7 +155,7 @@ Guion, voz en off, subtítulos y sonido · 25 estilos probados · Para Claude Co
 <!-- b12:hero:start -->
 <td width="50%" align="center">
 <b>B12-</b><strong>Animación con paralaje</strong><br>
-<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animación con paralaje"></a>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animación con paralaje"></a>
 </td>
 <!-- b12:hero:end -->
 </tr>
@@ -846,7 +846,7 @@ La cámara recorre escenarios dibujados a mano. Inspiración · [@MelvinWontDie]
     <th width="50%" align="center">Ejemplo 2: Turno de noche en el faro</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="Ejemplo 1: La entrega del despertador"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Ejemplo 1: La entrega del despertador"></a></td>
     <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Ejemplo 2: Turno de noche en el faro"></a></td>
   </tr>
   <tr>

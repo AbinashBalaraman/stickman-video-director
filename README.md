@@ -155,7 +155,7 @@ Script, voiceover, captions & sound · 25 battle-tested styles · For Claude Cod
 <!-- b12:hero:start -->
 <td width="50%" align="center">
 <b>B12-</b><strong>Parallax Animation</strong><br>
-<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Parallax Animation"></a>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Parallax Animation"></a>
 </td>
 <!-- b12:hero:end -->
 </tr>
@@ -849,7 +849,7 @@ The camera moves through layers of hand-drawn scenery, bringing the viewer along
     <th width="50%" align="center">Example 2: Night Shift at the Lighthouse</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="Example 1: The Alarm Clock Delivery"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Example 1: The Alarm Clock Delivery"></a></td>
     <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Example 2: Night Shift at the Lighthouse"></a></td>
   </tr>
   <tr>

@@ -155,7 +155,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 25 stil · Claude Code, 
 <!-- b12:hero:start -->
 <td width="50%" align="center">
 <b>B12-</b><strong>Paralaks animasyonu</strong><br>
-<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Paralaks animasyonu"></a>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Paralaks animasyonu"></a>
 </td>
 <!-- b12:hero:end -->
 </tr>
@@ -847,7 +847,7 @@ Kamera elle çizilmiş sahnelerin içinde ilerler. İlham kaynağı · [@MelvinW
     <th width="50%" align="center">Örnek 2: Deniz fenerinde gece nöbeti</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="Örnek 1: Çalar saat teslimatı"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Örnek 1: Çalar saat teslimatı"></a></td>
     <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Örnek 2: Deniz fenerinde gece nöbeti"></a></td>
   </tr>
   <tr>

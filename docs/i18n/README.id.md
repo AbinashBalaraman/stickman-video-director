@@ -155,7 +155,7 @@ Naskah, voiceover, subtitle & suara · 25 gaya teruji · Untuk Claude Code, Code
 <!-- b12:hero:start -->
 <td width="50%" align="center">
 <b>B12-</b><strong>Animasi paralaks</strong><br>
-<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animasi paralaks"></a>
+<a href="#b12"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="90%" alt="B12-Animasi paralaks"></a>
 </td>
 <!-- b12:hero:end -->
 </tr>
@@ -847,7 +847,7 @@ Kamera menyusuri latar yang digambar tangan. Inspirasi · [@MelvinWontDie](https
     <th width="50%" align="center">Contoh 2: Giliran malam di mercusuar</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-1.gif" width="360" alt="Contoh 1: Pengiriman jam beker"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@30a8d51fb62263ed5cefc7ff90b4d4bb0b5b8726/assets/readme/previews/b12-1.gif" width="360" alt="Contoh 1: Pengiriman jam beker"></a></td>
     <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b12/b12-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ff65d727838611eb4ecede8f865e01e85774e750/assets/readme/previews/b12-2.gif" width="360" alt="Contoh 2: Giliran malam di mercusuar"></a></td>
   </tr>
   <tr>

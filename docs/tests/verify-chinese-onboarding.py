@@ -218,7 +218,7 @@ for name in ("b4-dispatch", "b4-death-clock"):
 for a6_name in ("flow", "mcp"):
     assert f"assets/readme/previews/style-6-amber-noir-{a6_name}.gif" in previews
 preview_budgets = {
-    "assets/readme/previews/b12-1.gif": 7_000_000,
+    "assets/readme/previews/b12-1.gif": 5_000_000,
     "assets/readme/previews/b12-2.gif": 5_000_000,
     "assets/readme/previews/style-7-rubber-hose.gif": 5_000_000,
     "assets/readme/previews/style-7-rubber-hose-2.gif": 5_000_000,
